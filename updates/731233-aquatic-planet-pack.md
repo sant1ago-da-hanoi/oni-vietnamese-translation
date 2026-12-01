@@ -343,92 +343,92 @@ Không có đăng ký hay ghi danh để trở thành open tester. Nếu bạn s
 
 ## Thuật ngữ tổng hợp
 
-| English | Tiếng Việt | 中文 (tham khảo) | Ngữ cảnh |
-|---------|-----------|----------------|----------|
-| Aquatic Planet Pack | Gói Hành tinh Thủy sinh | 水生行星包 | Tên DLC |
-| Beach | Bãi biển | 沙滩 | Quần xã |
-| Reef | Rạn san hô | 珊瑚 | Quần xã |
-| Kelp Forest | Rừng tảo bẹ | 藻林 | Quần xã |
-| Abyss | Vực thẳm | 深渊 | Quần xã |
-| Biome | Quần xã sinh vật | 生态 | Sinh thái |
-| Swimming | Bơi lội | 游泳 | Kỹ năng |
-| Basic Swimming | Bơi cơ bản | 基础游泳 | Kỹ năng |
-| Divemaster | Thợ lặn | 潜水大师 | Kỹ năng |
-| Fine Dining | Ẩm thực cao cấp | 精致餐食 | Kỹ năng |
-| Enhanced Seasoning | Gia vị nâng cao | 增强香料 | Kỹ năng |
-| Incapacitated | Bất tỉnh | 失去行动能力 | Trạng thái đệ |
-| CPR | Hô hấp nhân tạo | 心肺复苏 | Hành động |
-| Happiness | Hạnh phúc | 幸福度 | Chỉ số sinh vật |
-| Wildness | Thuần tính hoang dã | 野性 | Chỉ số sinh vật |
-| Tame | Thuần hóa | 驯化 | Trạng thái |
-| Reproduction | Sinh sản | 繁殖 | Cơ chế |
-| Overcrowding | Quá tải | 拥挤 | Cơ chế |
-| Bubble | Bong bóng | 气泡 | Cơ chế |
-| Natural Backwall | Tường nền tự nhiên | 天然背景墙 | Thế giới |
-| Submersible | Chìm | 可潜水 | Loại công trình |
-| Gasket | Gioăng | 密封圈 | Vật phẩm |
-| Vulcanizer | Máy lưu hóa | 硫化器 | Công trình |
-| Tidal Turbine | Tuabin thủy triều | 潮汐涡轮机 | Công trình |
-| Marine Drill | Khoan biển | 海洋钻机 | Công trình |
-| Aquatic | Thủy sinh | 水生 | Tiền tố |
-| Hydroponic | Thủy canh | 液培 | Nông nghiệp |
-| Insulated | Cách nhiệt | 绝缘 | Dây dẫn |
-| Conductive | Dẫn điện | 导线 | Dây dẫn |
-| Grooming Station | Trạm chải chuốt | 梳理站 | Chăm sóc sinh vật |
-| Shearing Station | Trạm xén lông | 修剪站 | Chăm sóc sinh vật |
-| Milking Station | Trạm vắt sữa | 挤奶站 | Chăm sóc sinh vật |
-| Fishing Station | Trạm câu cá | — | Chăm sóc sinh vật |
-| Fish Fillet | Phi lê cá | 鱼片 | Thức ăn |
-| Soggy Feet | Chân ướt | 双脚湿透 | Hiệu ứng |
-| Sopping Wet | Ướt sũng | 浑身湿透 | Hiệu ứng |
-| Eye Irritation | Kích ứng mắt | 眼部刺激 | Hiệu ứng |
-| Flatulent | Đầy hơi | 胃肠胀气 | Đặc điểm đệ |
-| Glowy | Dạ quang | — | Hạng mục vật liệu |
-| Glassy | Dạng kính | 玻璃状 | Hạng mục vật liệu |
-| Tidal Spring | Suối thủy triều | 潮汐泉 | Mạch phun |
-| Thermal Gas Fissure | Khe nứt khí nóng | 热气裂缝 | Mạch phun |
-| Polluted Brine Vent | Mạch nước muối ô nhiễm | 污染浓盐水喷孔 | Mạch phun |
-| Gum Palm | Cọ kẹo cao su | 粘胶棕榈 | Cây |
-| Sodicane | Mía Soda | 咸蔗 | Cây |
-| Mussel Sprouts | Mầm trai | 贻贝芽 | Cây |
-| Tower Kelp | Tảo bẹ tháp | 塔藻 | Cây |
-| Flue Coral | San hô ống khói | 烟囱珊瑚 | Cây |
-| Clampum | Trai Kẹp | 巨钳蚌 | Cây |
-| Starnacle | Sao Hà | 藤壶星 | Cây |
-| Petta Pouf | Liễu Bông | 蓬茸柳 | Cây |
-| Tublia | Rong Ống | 管虫 | Cây |
-| Pinpoket | Túi Gai | 针胆团 | Cây |
-| Bulbloom | Hoa Bóng Đèn | 灯泡花 | Cây |
-| Husha Cups | Cốc Tĩnh | 静杯花 | Cây |
-| Pearl | Ngọc trai | 珍珠 | Nguyên tố |
-| Rubber | Cao su | 橡胶 | Nguyên tố |
-| Siltstone | Đá phù sa | 粉砂岩 | Nguyên tố |
-| Zinc | Kẽm | 锌 | Nguyên tố |
-| Corallium | Đá San Hô | 珊瑚质 | Nguyên tố |
-| Coquina | Đá Vỏ Sò | 壳灰岩 | Nguyên tố |
-| Basalt | Đá bazan | 玄武岩 | Nguyên tố |
-| Gum Wood | Gỗ cao su | 粘胶木材 | Nguyên tố |
-| Latex | Nhựa mủ | 胶乳 | Nguyên tố |
-| Ovolene | Dầu Trứng | 卵浆 | Nguyên tố |
-| Ink | Mực | 鱿鱼墨汁 | Nguyên tố |
-| Polluted Brine | Nước muối ô nhiễm | 污染浓盐水 | Nguyên tố |
-| Galena | Quặng Chì | 方铅矿 | Nguyên tố |
-| Slogo | Ốc Lười | 缓螺 | Sinh vật |
-| Blowter | Cá Phồng | 鼓气鱼 | Sinh vật |
-| Beakon | Cá Đuốc | 灯喙鱼 | Sinh vật |
-| Seaquine | Cá Ngựa | 海马 | Sinh vật |
-| Orehull | Cua Quặng | 矿甲龟 | Sinh vật |
-| Kelpole | Rong Con | 藻蝌蚪 | Sinh vật |
-| Glo Squid | Mực Phát Quang | 彩斑鱿 | Sinh vật |
-| Gildgo | Sên Vàng | 金螺 | Sinh vật |
-| Edamame | Đậu Nành Non | 毛豆 | Thức ăn |
-| Tobiko | Trứng Cá Chuồn | 鱼子酱 | Thức ăn |
-| Nigiri | Cơm Nắm | 握寿司 | Thức ăn |
-| Sushi Roll | Sushi Cuộn | 寿司卷 | Thức ăn |
-| Uni | Nhím Biển | 针胆黄 | Thức ăn |
-| Nori | Rong Nori | 海苔 | Thức ăn |
-| Mussel Tongue | Lưỡi Trai | 贻贝舌 | Thức ăn |
-| Calamari | Mực Chiên | 鱿鱼肉 | Thức ăn |
+| English             | Tiếng Việt              | 中文 (tham khảo) | Ngữ cảnh          |
+|---------------------|-------------------------|------------------|-------------------|
+| Aquatic Planet Pack | Gói Hành tinh Thủy sinh | 水生行星包        | Tên DLC           |
+| Beach               | Bãi biển                | 沙滩             | Quần xã           |
+| Reef                | Rạn san hô              | 珊瑚             | Quần xã           |
+| Kelp Forest         | Rừng tảo bẹ             | 藻林             | Quần xã           |
+| Abyss               | Vực thẳm                | 深渊             | Quần xã           |
+| Biome               | Quần xã sinh vật        | 生态             | Sinh thái         |
+| Swimming            | Bơi lội                 | 游泳             | Kỹ năng           |
+| Basic Swimming      | Bơi cơ bản              | 基础游泳         | Kỹ năng           |
+| Divemaster          | Thợ lặn                 | 潜水大师         | Kỹ năng           |
+| Fine Dining         | Ẩm thực cao cấp         | 精致餐食         | Kỹ năng           |
+| Enhanced Seasoning  | Gia vị nâng cao         | 增强香料         | Kỹ năng           |
+| Incapacitated       | Bất tỉnh                | 失去行动能力     | Trạng thái đệ     |
+| CPR                 | Hô hấp nhân tạo         | 心肺复苏         | Hành động         |
+| Happiness           | Hạnh phúc               | 幸福度           | Chỉ số sinh vật   |
+| Wildness            | Thuần tính hoang dã     | 野性             | Chỉ số sinh vật   |
+| Tame                | Thuần hóa               | 驯化             | Trạng thái        |
+| Reproduction        | Sinh sản                | 繁殖             | Cơ chế            |
+| Overcrowding        | Quá tải                 | 拥挤             | Cơ chế            |
+| Bubble              | Bong bóng               | 气泡             | Cơ chế            |
+| Natural Backwall    | Tường nền tự nhiên      | 天然背景墙       | Thế giới          |
+| Submersible         | Chìm                    | 可潜水           | Loại công trình   |
+| Gasket              | Gioăng                  | 密封圈           | Vật phẩm          |
+| Vulcanizer          | Máy lưu hóa             | 硫化器           | Công trình        |
+| Tidal Turbine       | Tuabin thủy triều       | 潮汐涡轮机       | Công trình        |
+| Marine Drill        | Khoan biển              | 海洋钻机         | Công trình        |
+| Aquatic             | Thủy sinh               | 水生             | Tiền tố           |
+| Hydroponic          | Thủy canh               | 液培             | Nông nghiệp       |
+| Insulated           | Cách nhiệt              | 绝缘             | Dây dẫn           |
+| Conductive          | Dẫn điện                | 导线             | Dây dẫn           |
+| Grooming Station    | Trạm chải chuốt         | 梳理站           | Chăm sóc sinh vật |
+| Shearing Station    | Trạm xén lông           | 修剪站           | Chăm sóc sinh vật |
+| Milking Station     | Trạm vắt sữa            | 挤奶站           | Chăm sóc sinh vật |
+| Fishing Station     | Trạm câu cá             | —                | Chăm sóc sinh vật |
+| Fish Fillet         | Phi lê cá               | 鱼片             | Thức ăn           |
+| Soggy Feet          | Chân ướt                | 双脚湿透         | Hiệu ứng          |
+| Sopping Wet         | Ướt sũng                | 浑身湿透         | Hiệu ứng          |
+| Eye Irritation      | Kích ứng mắt            | 眼部刺激         | Hiệu ứng          |
+| Flatulent           | Đầy hơi                 | 胃肠胀气         | Đặc điểm đệ       |
+| Glowy               | Dạ quang                | —                | Hạng mục vật liệu |
+| Glassy              | Dạng kính               | 玻璃状           | Hạng mục vật liệu |
+| Tidal Spring        | Suối thủy triều         | 潮汐泉           | Mạch phun         |
+| Thermal Gas Fissure | Khe nứt khí nóng        | 热气裂缝         | Mạch phun         |
+| Polluted Brine Vent | Mạch nước muối ô nhiễm  | 污染浓盐水喷孔   | Mạch phun         |
+| Gum Palm            | Cọ kẹo cao su           | 粘胶棕榈         | Cây               |
+| Sodicane            | Mía Soda                | 咸蔗             | Cây               |
+| Mussel Sprouts      | Mầm trai                | 贻贝芽           | Cây               |
+| Tower Kelp          | Tảo bẹ tháp             | 塔藻             | Cây               |
+| Flue Coral          | San hô ống khói         | 烟囱珊瑚         | Cây               |
+| Clampum             | Trai Kẹp                | 巨钳蚌           | Cây               |
+| Starnacle           | Sao Hà                  | 藤壶星           | Cây               |
+| Petta Pouf          | Liễu Bông               | 蓬茸柳           | Cây               |
+| Tublia              | Rong Ống                | 管虫             | Cây               |
+| Pinpoket            | Túi Gai                 | 针胆团           | Cây               |
+| Bulbloom            | Hoa Bóng Đèn            | 灯泡花           | Cây               |
+| Husha Cups          | Cốc Tĩnh                | 静杯花           | Cây               |
+| Pearl               | Ngọc trai               | 珍珠             | Nguyên tố         |
+| Rubber              | Cao su                  | 橡胶             | Nguyên tố         |
+| Siltstone           | Đá phù sa               | 粉砂岩           | Nguyên tố         |
+| Zinc                | Kẽm                     | 锌               | Nguyên tố         |
+| Corallium           | Đá San Hô               | 珊瑚质           | Nguyên tố         |
+| Coquina             | Đá Vỏ Sò                | 壳灰岩           | Nguyên tố         |
+| Basalt              | Đá bazan                | 玄武岩           | Nguyên tố         |
+| Gum Wood            | Gỗ cao su               | 粘胶木材         | Nguyên tố         |
+| Latex               | Nhựa mủ                 | 胶乳             | Nguyên tố         |
+| Ovolene             | Dầu Trứng               | 卵浆             | Nguyên tố         |
+| Ink                 | Mực                     | 鱿鱼墨汁         | Nguyên tố         |
+| Polluted Brine      | Nước muối ô nhiễm       | 污染浓盐水       | Nguyên tố         |
+| Galena              | Quặng Chì               | 方铅矿           | Nguyên tố         |
+| Slogo               | Ốc Lười                 | 缓螺             | Sinh vật          |
+| Blowter             | Cá Phồng                | 鼓气鱼           | Sinh vật          |
+| Beakon              | Cá Đuốc                 | 灯喙鱼           | Sinh vật          |
+| Seaquine            | Cá Ngựa                 | 海马             | Sinh vật          |
+| Orehull             | Cua Quặng               | 矿甲龟           | Sinh vật          |
+| Kelpole             | Rong Con                | 藻蝌蚪           | Sinh vật          |
+| Glo Squid           | Mực Phát Quang          | 彩斑鱿           | Sinh vật          |
+| Gildgo              | Sên Vàng                | 金螺             | Sinh vật          |
+| Edamame             | Đậu Nành Non            | 毛豆             | Thức ăn           |
+| Tobiko              | Trứng Cá Chuồn          | 鱼子酱           | Thức ăn           |
+| Nigiri              | Cơm Nắm                 | 握寿司           | Thức ăn           |
+| Sushi Roll          | Sushi Cuộn              | 寿司卷           | Thức ăn           |
+| Uni                 | Nhím Biển               | 针胆黄           | Thức ăn           |
+| Nori                | Rong Nori               | 海苔             | Thức ăn           |
+| Mussel Tongue       | Lưỡi Trai               | 贻贝舌           | Thức ăn           |
+| Calamari            | Mực Chiên               | 鱿鱼肉           | Thức ăn           |
 
 ---
 
