@@ -58130,6 +58130,10 @@ msgid ""
 "As an added thanks for all our efforts, the survivor has also gifted us a "
 "friendly Merpip and an unusual trinket!"
 msgstr ""
+"\n"
+"\n"
+"Để cảm ơn chúng ta vì những nỗ lực vừa qua, người sống sót còn tặng chúng ta "
+"một Merpip hiền lành và một món đồ lạ!"
 
 #. STRINGS.COLONY_ACHIEVEMENTS.FINDING_MINNOW.POPUPS.POPUP_COMPLETE_POI_A_DESCRIPTION
 msgctxt "STRINGS.COLONY_ACHIEVEMENTS.FINDING_MINNOW.POPUPS.POPUP_COMPLETE_POI_A_DESCRIPTION"
