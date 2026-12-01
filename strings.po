@@ -423,12 +423,12 @@ msgstr "Bộ đồ câu cá"
 #. STRINGS.BLUEPRINTS.PERMIT_ALGAE_DISTILLERY_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ALGAE_DISTILLERY_PUFT.DESC"
 msgid "Whose job is it to clean out these slimy pipes?"
-msgstr ""
+msgstr "Ai sẽ chịu trách nhiệm làm sạch mấy đường ống nhớp nháp này?"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ALGAE_DISTILLERY_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ALGAE_DISTILLERY_PUFT.NAME"
 msgid "<link=\"ALGAEDISTILLERY\">Puft Algae Distiller</link>"
-msgstr ""
+msgstr "<link=\"ALGAEDISTILLERY\">Máy chưng cất tảo Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_3TONE_PURPLE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_3TONE_PURPLE.DESC"
@@ -508,12 +508,12 @@ msgstr "Đai lưng dưỡng khí phao nổi"
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_HATCH.DESC"
 msgid ""
 "A light purple atmo belt with buttons that have become darkened with use."
-msgstr ""
+msgstr "Đai dưỡng khí màu tím nhạt, với những chiếc nút đã sẫm màu do sử dụng."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_HATCH.NAME"
 msgid "Hatch Atmo Belt"
-msgstr ""
+msgstr "Đai dưỡng khí Dế than"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_NEUTRONIUM.DESC"
@@ -538,24 +538,24 @@ msgstr "Đai lưng dưỡng khí Cá hàm sắt"
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_PIP.DESC"
 msgid "A deep green atmo belt for Duplicants who want to match their Pip pals."
-msgstr ""
+msgstr "Đai dưỡng khí màu xanh lục đậm dành cho các đệ muốn phối đồ với những người bạn Pip."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_PIP.NAME"
 msgid "Pip Atmo Belt"
-msgstr ""
+msgstr "Đai dưỡng khí Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_PUFT.DESC"
 msgid ""
 "It looks like a critter's posterior trunk. Fortunately, it doesn't smell "
 "like one."
-msgstr ""
+msgstr "Nó trông như vòi phía sau của một sinh vật. May là nó không có mùi như vậy."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_PUFT.NAME"
 msgid "Puft Atmo Belt"
-msgstr ""
+msgstr "Đai dưỡng khí Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_RAPTOR.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_BELT_RAPTOR.DESC"
@@ -643,12 +643,12 @@ msgstr "Găng tay dưỡng khí điện"
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_HATCH.DESC"
 msgid "What are these made of, stone?"
-msgstr ""
+msgstr "Mấy cái này làm bằng đá hay sao?"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_HATCH.NAME"
 msgid "Hatch Atmo Gloves"
-msgstr ""
+msgstr "Găng dưỡng khí Dế than"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_NEUTRONIUM.DESC"
@@ -678,12 +678,12 @@ msgstr "Găng tay dưỡng khí Cá hàm sắt"
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PIP.DESC"
 msgid ""
 "Carefully constructed to allow the dexterity required for petting critters."
-msgstr ""
+msgstr "Được chế tạo cẩn thận để đủ khéo léo vuốt ve sinh vật."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PIP.NAME"
 msgid "Pip Atmo Gloves"
-msgstr ""
+msgstr "Găng dưỡng khí Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PLUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PLUM.DESC"
@@ -698,12 +698,12 @@ msgstr "Găng tay dưỡng khí mận"
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PUFT.DESC"
 msgid "They have a distinctly rubbery feel to them."
-msgstr ""
+msgstr "Chúng có cảm giác cao su rất rõ rệt."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_PUFT.NAME"
 msgid "Puft Atmo Gloves"
-msgstr ""
+msgstr "Găng dưỡng khí Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_RAPTOR.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_GLOVES_RAPTOR.DESC"
@@ -804,12 +804,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_HATCH.DESC"
 msgid ""
 "The teeth help divide the visor into four quadrants. They are all slightly "
 "different sizes."
-msgstr ""
+msgstr "Những chiếc răng giúp chia tấm kính nhìn thành bốn phần. Kích thước của chúng hơi khác nhau."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_HATCH.NAME"
 msgid "Hatch Atmo Helmet"
-msgstr ""
+msgstr "Mũ dưỡng khí Dế than"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_NEUTRONIUM.DESC"
@@ -838,22 +838,22 @@ msgstr "Mũ dưỡng khí Cá hàm sắt"
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_PIP.DESC"
 msgid "Enables Duplicants to cosplay as critters, anywhere in the cosmos!"
-msgstr ""
+msgstr "Cho phép các đệ hóa trang thành sinh vật ở bất cứ đâu trong vũ trụ!"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_PIP.NAME"
 msgid "Pip Atmo Helmet"
-msgstr ""
+msgstr "Mũ dưỡng khí Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_PUFT.DESC"
 msgid "It's a great way to give coworkers a nice jumpscare."
-msgstr ""
+msgstr "Đây là cách tuyệt vời để làm đồng nghiệp giật mình."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_PUFT.NAME"
 msgid "Puft Atmo Helmet"
-msgstr ""
+msgstr "Mũ dưỡng khí Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_RAPTOR.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_HELMET_RAPTOR.DESC"
@@ -974,12 +974,12 @@ msgstr "Giày dưỡng khí cổ điển"
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_HATCH.DESC"
 msgid "Heavyweight boots for industrious space colonists."
-msgstr ""
+msgstr "Ủng nặng dành cho những người khai phá không gian chăm chỉ."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_HATCH.NAME"
 msgid "Hatch Atmo Boots"
-msgstr ""
+msgstr "Ủng dưỡng khí Dế than"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_NEUTRONIUM.DESC"
@@ -1006,24 +1006,24 @@ msgstr "Giày dưỡng khí Cá hàm sắt"
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_PIP.DESC"
 msgid "Soft leather-lined boots for Duplicants' little back paws."
-msgstr ""
+msgstr "Ủng lót da mềm cho đôi chân sau nhỏ nhắn của các đệ."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_PIP.NAME"
 msgid "Pip Atmo Boots"
-msgstr ""
+msgstr "Ủng dưỡng khí Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_PUFT.DESC"
 msgid ""
 "Reinforced knee paneling protects Duplicants from sharp corners in hostile "
 "environments."
-msgstr ""
+msgstr "Các tấm gia cố ở đầu gối bảo vệ các đệ khỏi góc nhọn trong môi trường khắc nghiệt."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_PUFT.NAME"
 msgid "Puft Atmo Boots"
-msgstr ""
+msgstr "Ủng dưỡng khí Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_RAPTOR.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMO_SHOES_RAPTOR.DESC"
@@ -1132,12 +1132,12 @@ msgstr "Đồ dưỡng khí cổ điển"
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_HATCH.DESC"
 msgid ""
 "Perfect for when the monotony of colony life has you feeling a little dotty."
-msgstr ""
+msgstr "Hoàn hảo khi cuộc sống đơn điệu ở thuộc địa khiến đệ thấy hơi hoa mắt."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_HATCH.NAME"
 msgid "Hatch Atmo Suit"
-msgstr ""
+msgstr "Bộ đồ dưỡng khí Dế than"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_NEUTRONIUM.DESC"
@@ -1166,22 +1166,22 @@ msgstr "Đồ dưỡng khí Cá hàm sắt"
 #. STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_PIP.DESC"
 msgid "A green ombre suit with subtle detailing at the outer extremities."
-msgstr ""
+msgstr "Bộ đồ chuyển sắc xanh lục, với các chi tiết tinh tế ở phần ngoài cùng."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_PIP.NAME"
 msgid "Pip Atmo Suit"
-msgstr ""
+msgstr "Bộ đồ dưỡng khí Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_PUFT.DESC"
 msgid "Enables Duplicants to go undercover as their favorite flatulent fauna."
-msgstr ""
+msgstr "Cho phép các đệ cải trang thành loài động vật sinh khí yêu thích của mình."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_PUFT.NAME"
 msgid "Puft Atmo Suit"
-msgstr ""
+msgstr "Bộ đồ dưỡng khí Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_RAPTOR.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ATMOSUIT_RAPTOR.DESC"
@@ -1309,12 +1309,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_BED_HATCH.DESC"
 msgid ""
 "The lumps in this extra-extra-extra firm mattress are strategically placed "
 "to prevent oversleeping."
-msgstr ""
+msgstr "Các cục u trên chiếc nệm siêu siêu siêu cứng này được đặt có chủ ý để ngăn ngủ quên."
 
 #. STRINGS.BLUEPRINTS.PERMIT_BED_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_BED_HATCH.NAME"
 msgid "<link=\"BEDHATCH\">Dura-Cot</link>"
-msgstr ""
+msgstr "<link=\"BEDHATCH\">Nệm Bền Dế</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_BED_JORGE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_BED_JORGE.DESC"
@@ -1331,24 +1331,24 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_BED_PIP.DESC"
 msgid ""
 "The Pip-shaped pillow doubles as a huggable comfort object for sleepy "
 "Duplicants."
-msgstr ""
+msgstr "Chiếc gối hình Pip cũng là món đồ êm ái để các đệ buồn ngủ ôm vào lòng."
 
 #. STRINGS.BLUEPRINTS.PERMIT_BED_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_BED_PIP.NAME"
 msgid "<link=\"BEDPIP\">Woodsy Cot</link>"
-msgstr ""
+msgstr "<link=\"BEDPIP\">Nôi Rừng Xanh</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_BED_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_BED_PUFT.DESC"
 msgid ""
 "The Puft-shaped pillow emits a silent puff of fragrant air every time a "
 "Duplicant lays their head upon it."
-msgstr ""
+msgstr "Chiếc gối hình Puft phả ra một luồng khí thơm không tiếng động mỗi khi một đệ đặt đầu lên."
 
 #. STRINGS.BLUEPRINTS.PERMIT_BED_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_BED_PUFT.NAME"
 msgid "<link=\"BEDPUFT\">Puff Cot</link>"
-msgstr ""
+msgstr "<link=\"BEDPUFT\">Nôi Phồng</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_BED_ROCK.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_BED_ROCK.DESC"
@@ -1528,63 +1528,63 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_HATCH.DESC"
 msgid ""
 "An industrial light so solidly built, dropping it might put a hole in the "
 "floor tile."
-msgstr ""
+msgstr "Một chiếc đèn công nghiệp chắc đến mức nếu làm rơi, nó có thể đục thủng viên gạch sàn."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_HATCH.NAME"
 msgid "<link=\"CEILINGLIGHT\">Hatch Ceiling Light</link>"
-msgstr ""
+msgstr "<link=\"CEILINGLIGHT\">Đèn trần Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_PIP.DESC"
 msgid ""
 "It gives off just as much light as bulbs that aren't adorably overgrown."
-msgstr ""
+msgstr "Nó tỏa sáng chẳng kém những bóng đèn không bị phát triển quá mức một cách đáng yêu."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_PIP.NAME"
 msgid "<link=\"CEILINGLIGHT\">Pip Ceiling Light</link>"
-msgstr ""
+msgstr "<link=\"CEILINGLIGHT\">Đèn trần Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_PUFT.DESC"
 msgid "Remember to dust behind the teeth!"
-msgstr ""
+msgstr "Nhớ phủi bụi phía sau những chiếc răng!"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CEILINGLIGHT_PUFT.NAME"
 msgid "<link=\"CEILINGLIGHT\">Puft Ceiling Light</link>"
-msgstr ""
+msgstr "<link=\"CEILINGLIGHT\">Đèn trần Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_HATCH.DESC"
 msgid "It rattles more than it probably should."
-msgstr ""
+msgstr "Nó kêu lạch cạch nhiều hơn mức đáng ra phải có."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_HATCH.NAME"
 msgid "<link=\"ASTRONAUTTRAININGCENTER\">Clunker Coaster</link>"
-msgstr ""
+msgstr "<link=\"ASTRONAUTTRAININGCENTER\">Tàu lắc Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_PIP.DESC"
 msgid "Step right up and experience the thrill of zoomies firsthand!"
-msgstr ""
+msgstr "Mời bước lên và tự mình trải nghiệm cảm giác phóng vù vù!"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_PIP.NAME"
 msgid "<link=\"ASTRONAUTTRAININGCENTER\">Pipster Zipster</link>"
-msgstr ""
+msgstr "<link=\"ASTRONAUTTRAININGCENTER\">Pip Phóng Vút</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_PUFT.DESC"
 msgid "Round and round and round it goes, it never thinks, and never knows."
-msgstr ""
+msgstr "Nó quay vòng vòng vòng, chẳng bao giờ suy nghĩ, cũng chẳng bao giờ biết gì."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CENTRIFUGE_PUFT.NAME"
 msgid "<link=\"ASTRONAUTTRAININGCENTER\">The Mindless Loop</link>"
-msgstr ""
+msgstr "<link=\"ASTRONAUTTRAININGCENTER\">Vòng Lặp Vô Tri</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CO2SCRUBBER_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CO2SCRUBBER_NEUTRONIUM.DESC"
@@ -1624,12 +1624,12 @@ msgstr "<link=\"GOURMETCOOKINGSTATION\">Lò nướng gas mộc mạc</link>"
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_HATCH.DESC"
 msgid ""
 "It actually took a lot of expertise to make this look so cobbled-together."
-msgstr ""
+msgstr "Thật ra phải rất am hiểu mới làm cho nó trông chắp vá đến thế."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_HATCH.NAME"
 msgid "<link=\"CORNERMOULDING\">Hatch Corner Trim</link>"
-msgstr ""
+msgstr "<link=\"CORNERMOULDING\">Viền góc Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_NEUTRONIUM.DESC"
@@ -1649,22 +1649,22 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_PIP.DESC"
 msgid ""
 "Rough-hewn planks of lumber assembled and painted to resemble a beloved "
 "critter's mane."
-msgstr ""
+msgstr "Những tấm gỗ đẽo thô được ghép lại và sơn để trông giống bờm của một sinh vật được yêu mến."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_PIP.NAME"
 msgid "<link=\"CORNERMOULDING\">Pip Corner Trim</link>"
-msgstr ""
+msgstr "<link=\"CORNERMOULDING\">Viền góc Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_PUFT.DESC"
 msgid "Makes ceiling corner extra expressive."
-msgstr ""
+msgstr "Khiến góc trần thêm phần biểu cảm."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_PUFT.NAME"
 msgid "<link=\"CORNERMOULDING\">Puft Corner Trim</link>"
-msgstr ""
+msgstr "<link=\"CORNERMOULDING\">Viền góc Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_RETRO_NAUTICAL.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CORNER_TILE_RETRO_NAUTICAL.DESC"
@@ -1693,46 +1693,46 @@ msgstr "Bàn chế tạo LED Retro"
 #. STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_AIRBORNE_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_AIRBORNE_PIP.DESC"
 msgid "A homey holiday nest for flying critters."
-msgstr ""
+msgstr "Một chiếc tổ nghỉ dưỡng ấm cúng cho các sinh vật bay."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_AIRBORNE_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_AIRBORNE_PIP.NAME"
 msgid "<link=\"AIRBORNECRITTERCONDO\">Pip Airborne Critter Condo</link>"
-msgstr ""
+msgstr "<link=\"AIRBORNECRITTERCONDO\">Nhà chung sinh vật bay Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_HATCH.DESC"
 msgid ""
 "The thick plush walls and floor make this building's interior feel like a "
 "big cozy hug."
-msgstr ""
+msgstr "Tường và sàn bọc nệm dày khiến bên trong công trình có cảm giác như một cái ôm lớn ấm áp."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_HATCH.NAME"
 msgid "<link=\"CRITTERCONDO\">Hatch Critter Condo</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCONDO\">Nhà chung sinh vật Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_PUFT.DESC"
 msgid ""
 "The architect poured their heart and soul into making this building really "
 "aaagh-some."
-msgstr ""
+msgstr "Kiến trúc sư đã dồn hết tâm huyết để biến công trình này thành một nơi thật tuyệt cú mèo."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CRITTER_CONDO_PUFT.NAME"
 msgid "<link=\"CRITTERCONDO\">Puft Critter Condo</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCONDO\">Nhà chung sinh vật Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_HATCH.DESC"
 msgid "For colonies that like to embrace their jagged edges."
-msgstr ""
+msgstr "Dành cho những thuộc địa thích trân trọng các cạnh lởm chởm của mình."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_HATCH.NAME"
 msgid "<link=\"CROWNMOULDING\">Hatch Ceiling Trim</link>"
-msgstr ""
+msgstr "<link=\"CROWNMOULDING\">Viền trần Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_NEUTRONIUM.DESC"
@@ -1753,24 +1753,24 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_PIP.DESC"
 msgid ""
 "Faux greenery and floral vining transform ceilings into celebrations of "
 "nature."
-msgstr ""
+msgstr "Cây xanh giả và dây hoa biến trần nhà thành lời ca ngợi thiên nhiên."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_PIP.NAME"
 msgid "<link=\"CROWNMOULDING\">Pip Ceiling Trim</link>"
-msgstr ""
+msgstr "<link=\"CROWNMOULDING\">Viền trần Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_PUFT.DESC"
 msgid ""
 "Sure, it looks a little weird on its own. But it looks even weirder when "
 "built across the whole ceiling."
-msgstr ""
+msgstr "Đúng là để riêng thì nó hơi kỳ. Nhưng xây kín cả trần nhà còn kỳ hơn nữa."
 
 #. STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_PUFT.NAME"
 msgid "<link=\"CROWNMOULDING\">Puft Ceiling Trim</link>"
-msgstr ""
+msgstr "<link=\"CROWNMOULDING\">Viền trần Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_RETRO_NAUTICAL.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_CROWN_MOULDING_RETRO_NAUTICAL.DESC"
@@ -1787,44 +1787,44 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_DESALINATOR_HATCH.DESC"
 msgid ""
 "Some Duplicants believe there's a giant Hatch tongue inside that's gone numb "
 "from all the salt."
-msgstr ""
+msgstr "Một số đệ tin rằng bên trong có một chiếc lưỡi Dế than khổng lồ đã tê cứng vì quá nhiều muối."
 
 #. STRINGS.BLUEPRINTS.PERMIT_DESALINATOR_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_DESALINATOR_HATCH.NAME"
 msgid "<link=\"DESALINATOR\">Hatch Desalinator</link>"
-msgstr ""
+msgstr "<link=\"DESALINATOR\">Máy khử muối Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_DOOR_EXTERNAL_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_DOOR_EXTERNAL_PUFT.DESC"
 msgid "The bottom \"teeth\" are a bit of a tripping hazard."
-msgstr ""
+msgstr "Những \"chiếc răng\" ở phía dưới hơi dễ khiến người ta vấp ngã."
 
 #. STRINGS.BLUEPRINTS.PERMIT_DOOR_EXTERNAL_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_DOOR_EXTERNAL_PUFT.NAME"
 msgid "<link=\"PRESSUREDOOR\">Puft Mechanized Airlock Door</link>"
-msgstr ""
+msgstr "<link=\"PRESSUREDOOR\">Cửa khóa khí cơ giới Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_DOOR_INTERNAL_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_DOOR_INTERNAL_PIP.DESC"
 msgid "It took someone a very long time to weave all those vines."
-msgstr ""
+msgstr "Ai đó đã phải mất rất nhiều thời gian để đan hết những dây leo kia."
 
 #. STRINGS.BLUEPRINTS.PERMIT_DOOR_INTERNAL_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_DOOR_INTERNAL_PIP.NAME"
 msgid "<link=\"DOOR\">Pip Pneumatic Door</link>"
-msgstr ""
+msgstr "<link=\"DOOR\">Cửa khí nén Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_DOOR_MANUAL_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_DOOR_MANUAL_HATCH.DESC"
 msgid ""
 "It sure would be hard to tell if there was a Hatch trapped between its "
 "panels."
-msgstr ""
+msgstr "Chắc sẽ rất khó nhận ra nếu có một con Dế than bị kẹt giữa các tấm của nó."
 
 #. STRINGS.BLUEPRINTS.PERMIT_DOOR_MANUAL_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_DOOR_MANUAL_HATCH.NAME"
 msgid "<link=\"MANUALPRESSUREDOOR\">Hatch Manual Airlock Door</link>"
-msgstr ""
+msgstr "<link=\"MANUALPRESSUREDOOR\">Cửa khóa khí thủ công Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_DRESS_FUTURESPACE_BLUE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_DRESS_FUTURESPACE_BLUE.DESC"
@@ -1882,12 +1882,12 @@ msgstr "<link=\"LUXURYBED\">Giường Dế than</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PIP_C2.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PIP_C2.DESC"
 msgid "For Duplicants who don't like to sleep alone."
-msgstr ""
+msgstr "Dành cho những đệ không thích ngủ một mình."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PIP_C2.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PIP_C2.NAME"
 msgid "<link=\"LUXURYBED\">Pip Plushies Bed</link>"
-msgstr ""
+msgstr "<link=\"LUXURYBED\">Giường thú bông Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PIPSQUEAK.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PIPSQUEAK.DESC"
@@ -1902,12 +1902,12 @@ msgstr "<link=\"LUXURYBED\">Giường Pipsqueak</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PUFT.DESC"
 msgid "A comfy, if somewhat 'fragrant', place to sleep."
-msgstr ""
+msgstr "Một chỗ ngủ êm ái, dù hơi 'thơm'."
 
 #. STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_PUFT.NAME"
 msgid "<link=\"LUXURYBED\">Puft Bed</link>"
-msgstr ""
+msgstr "<link=\"LUXURYBED\">Giường Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_SUBMARINE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ELEGANTBED_SUBMARINE.DESC"
@@ -1924,32 +1924,32 @@ msgstr "<link=\"LUXURYBED\">Giường tàu ngầm</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_FARMTILEHYDROPONICROTATING_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FARMTILEHYDROPONICROTATING_PIP.DESC"
 msgid "This design takes a leaf out of the critter's book, so to speak."
-msgstr ""
+msgstr "Thiết kế này, nói theo nghĩa bóng, học theo cách của sinh vật."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FARMTILEHYDROPONICROTATING_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FARMTILEHYDROPONICROTATING_PIP.NAME"
 msgid "<link=\"HYDROPONICFARM\">Pip Hydroponic Farm</link>"
-msgstr ""
+msgstr "<link=\"HYDROPONICFARM\">Trang trại thủy canh Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FARMTILEROTATING_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FARMTILEROTATING_PIP.DESC"
 msgid "For farms that are ready to really branch out."
-msgstr ""
+msgstr "Dành cho những trang trại sẵn sàng vươn cành thật xa."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FARMTILEROTATING_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FARMTILEROTATING_PIP.NAME"
 msgid "<link=\"FARMTILE\">Pip Farm Tile</link>"
-msgstr ""
+msgstr "<link=\"FARMTILE\">Gạch trồng trọt Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FILTER_GAS_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FILTER_GAS_PUFT.DESC"
 msgid "It looks so very pleased with itself."
-msgstr ""
+msgstr "Trông nó có vẻ rất hài lòng về bản thân."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FILTER_GAS_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FILTER_GAS_PUFT.NAME"
 msgid "<link=\"GASFILTER\">Puft Gas Filter</link>"
-msgstr ""
+msgstr "<link=\"GASFILTER\">Bộ lọc khí Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOORLAMP_COTTAGE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOORLAMP_COTTAGE.DESC"
@@ -1966,141 +1966,131 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_HATCH.DESC"
 msgid ""
 "A hanging flower pot made from a single piece of stone, carved and painted. "
 "It's quite heavy."
-msgstr ""
+msgstr "Một chậu hoa treo làm từ một khối đá duy nhất, được chạm khắc và sơn màu. Nó khá nặng."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_HATCH.NAME"
 msgid "<link=\"FLOWERVASEHANGING\">Hatch Hanging Pot</link>"
-msgstr ""
+msgstr "<link=\"FLOWERVASEHANGING\">Chậu treo Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_PIP.DESC"
 msgid "A hanging flower pot made from dense layers of compressed foliage."
-msgstr ""
+msgstr "Một chậu hoa treo làm từ những lớp lá cây dày được nén chặt."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_PIP.NAME"
 msgid "<link=\"FLOWERVASEHANGING\">Pip Hanging Pot</link>"
-msgstr ""
+msgstr "<link=\"FLOWERVASEHANGING\">Chậu treo Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_PUFT.DESC"
 msgid ""
 "A hanging flower pot that looks like a Puft curled up for a nap near the "
 "ceiling. Aw!"
-msgstr ""
+msgstr "Một chậu hoa treo trông như Puft cuộn tròn ngủ gần trần nhà. Ôi!"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_BASIC_PUFT.NAME"
 msgid "<link=\"FLOWERVASEHANGING\">Puft Hanging Pot</link>"
-msgstr ""
+msgstr "<link=\"FLOWERVASEHANGING\">Chậu treo Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_HATCH.DESC"
 msgid ""
 "Naming it after a critter helped turn this pot's blotchy coloring into a "
 "selling point."
-msgstr ""
+msgstr "Đặt tên nó theo một sinh vật đã biến màu loang lổ của chiếc chậu thành điểm bán hàng."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_HATCH.NAME"
 msgid "<link=\"FLOWERVASEHANGINGFANCY\">Hatch Aero Pot</link>"
-msgstr ""
+msgstr "<link=\"FLOWERVASEHANGINGFANCY\">Chậu khí Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_HATCH_C2.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_HATCH_C2.DESC"
 msgid "A thick, transparent plant container that's heavier than it looks."
-msgstr ""
+msgstr "Một chậu cây dày, trong suốt và nặng hơn vẻ ngoài."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_HATCH_C2.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_HATCH_C2.NAME"
 msgid "<link=\"FLOWERVASEHANGINGFANCY\">Crystal Hatch Aero Pot</link>"
-msgstr ""
+msgstr "<link=\"FLOWERVASEHANGINGFANCY\">Chậu khí pha lê Dế than</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PIP.DESC"
 msgid ""
 "The deep all-over etching makes this pot exceedingly fragile, but look how "
 "pretty!"
-msgstr ""
+msgstr "Các đường chạm khắc sâu khắp chậu khiến nó cực kỳ dễ vỡ, nhưng nhìn xem, đẹp quá!"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PIP.NAME"
 msgid "<link=\"FLOWERVASEHANGINGFANCY\">Pip Aero Pot</link>"
-msgstr ""
+msgstr "<link=\"FLOWERVASEHANGINGFANCY\">Chậu khí Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PIP_C2.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PIP_C2.DESC"
 msgid "Cheers up overworked Duplicants, no matter how tired they are."
-msgstr ""
+msgstr "Làm các đệ làm việc quá sức vui lên, dù họ mệt đến đâu."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PIP_C2.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PIP_C2.NAME"
 msgid "<link=\"FLOWERVASEHANGINGFANCY\">Crystal Pip Aero Pot</link>"
-msgstr ""
+msgstr "<link=\"FLOWERVASEHANGINGFANCY\">Chậu khí pha lê Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PUFT.DESC"
 msgid ""
 "Delicate glass tinted with iron polysulfides gives this pot a distinctive "
 "Puft hue."
-msgstr ""
-
+msgstr "Kính thủy tinh mỏng pha polysulfide sắt tạo cho chậu sắc xanh đặc trưng của Puft."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PUFT.NAME"
 msgid "<link=\"FLOWERVASEHANGINGFANCY\">Puft Aero Pot</link>"
-msgstr ""
-
+msgstr "<link=\"FLOWERVASEHANGINGFANCY\">Chậu khí động Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PUFT_C2.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PUFT_C2.DESC"
 msgid "It lingers in the air, just like a real Puft."
-msgstr ""
-
+msgstr "Nó lơ lửng trong không khí, hệt như Puft thật."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PUFT_C2.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HANGING_PUFT_C2.NAME"
 msgid "<link=\"FLOWERVASEHANGINGFANCY\">Crystal Puft Aero Pot</link>"
-msgstr ""
-
+msgstr "<link=\"FLOWERVASEHANGINGFANCY\">Chậu khí động Puft pha lê</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HATCH.DESC"
 msgid "A container for decorative plants, painted to look like a Hatch."
-msgstr ""
-
+msgstr "Một vật chứa cây cảnh được sơn giống Hatch."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_HATCH.NAME"
 msgid "<link=\"FLOWERVASE\">Hatch Flower Pot</link>"
-msgstr ""
-
+msgstr "<link=\"FLOWERVASE\">Chậu hoa Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_PIP.DESC"
 msgid "A container for decorative plants, carefully wrapped in fake leaves."
-msgstr ""
-
+msgstr "Một vật chứa cây cảnh được bọc kỹ bằng lá giả."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_PIP.NAME"
 msgid "<link=\"FLOWERVASE\">Pip Flower Pot</link>"
-msgstr ""
-
+msgstr "<link=\"FLOWERVASE\">Chậu hoa Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_PUFT.DESC"
 msgid ""
 "A container for decorative plants, with Puft-inspired sgraffito detailing."
-msgstr ""
-
+msgstr "Một vật chứa cây cảnh với họa tiết khắc kiểu sgraffito lấy cảm hứng từ Puft."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FLOWERVASE_PUFT.NAME"
 msgid "<link=\"FLOWERVASE \">Puft Flower Pot</link>"
-msgstr ""
-
+msgstr "<link=\"FLOWERVASE \">Chậu hoa Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FOSSILSCULPTURE_IDLE_JAWBO.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FOSSILSCULPTURE_IDLE_JAWBO.DESC"
@@ -2159,14 +2149,12 @@ msgstr "Những tấm gai nhọn"
 #. STRINGS.BLUEPRINTS.PERMIT_FRIDGE_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FRIDGE_HATCH.DESC"
 msgid "Keeps perishables cold and out of reach of real critters."
-msgstr ""
-
+msgstr "Giữ đồ dễ hỏng lạnh và tránh xa những critter thật."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FRIDGE_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FRIDGE_HATCH.NAME"
 msgid "<link=\"REFRIGERATOR\">Hatch Refrigerator</link>"
-msgstr ""
-
+msgstr "<link=\"REFRIGERATOR\">Tủ lạnh Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FRIDGE_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FRIDGE_NEUTRONIUM.DESC"
@@ -2184,27 +2172,23 @@ msgstr "<link=\"REFRIGERATOR\">Tủ lạnh neutronium hoàng gia</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_FRIDGE_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FRIDGE_PIP.DESC"
 msgid "Mmm, smells woodsy!"
-msgstr ""
-
+msgstr "Ừm, thơm mùi rừng!"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FRIDGE_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FRIDGE_PIP.NAME"
 msgid "<link=\"REFRIGERATOR\">Pip Refrigerator</link>"
-msgstr ""
-
+msgstr "<link=\"REFRIGERATOR\">Tủ lạnh Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FRIDGE_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FRIDGE_PUFT.DESC"
 msgid ""
 "You can almost hear it saying \"om nom nom\" whenever new items are added."
-msgstr ""
-
+msgstr "Gần như có thể nghe nó nói “om nom nom” mỗi khi có đồ mới được cho vào."
 
 #. STRINGS.BLUEPRINTS.PERMIT_FRIDGE_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FRIDGE_PUFT.NAME"
 msgid "<link=\"REFRIGERATOR\">Puft Refrigerator</link>"
-msgstr ""
-
+msgstr "<link=\"REFRIGERATOR\">Tủ lạnh Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_FRIDGE_STRIPES_NAUTICAL.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_FRIDGE_STRIPES_NAUTICAL.DESC"
@@ -2249,14 +2233,12 @@ msgstr "<link=\"GASRESERVOIR\">Bồn khí Lumb</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_GASSTORAGE_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GASSTORAGE_PUFT.DESC"
 msgid "When you think \"gas,\" think Puft!"
-msgstr ""
-
+msgstr "Nhắc đến “khí” là phải nghĩ đến Puft!"
 
 #. STRINGS.BLUEPRINTS.PERMIT_GASSTORAGE_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GASSTORAGE_PUFT.NAME"
 msgid "<link=\"GASRESERVOIR\">Puft Gas Reservoir</link>"
-msgstr ""
-
+msgstr "<link=\"GASRESERVOIR\">Bình chứa khí Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_GASSTORAGE_STRIPES_NAUTICAL.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GASSTORAGE_STRIPES_NAUTICAL.DESC"
@@ -2322,14 +2304,12 @@ msgstr "<link=\"MANUALGENERATOR\">Máy phát điện thủ công LED Retro</link
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_HATCH.DESC"
 msgid "It's extraordinarily clunky."
-msgstr ""
-
+msgstr "Nó cồng kềnh một cách phi thường."
 
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_HATCH.NAME"
 msgid "<link=\"GENERATORMANUALHATCH\">Hatch Manual Generator</link>"
-msgstr ""
-
+msgstr "<link=\"GENERATORMANUALHATCH\">Máy phát điện thủ công Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_NAUTICAL.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_NAUTICAL.DESC"
@@ -2362,26 +2342,22 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_PIP.DESC"
 msgid ""
 "It's a wonder that Duplicants don't get tangled up in the decorative vines "
 "more often."
-msgstr ""
-
+msgstr "Thật kỳ diệu là các đệ không thường xuyên bị những dây leo trang trí quấn vào người."
 
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_PIP.NAME"
 msgid "<link=\"MANUALGENERATOR\">Pip Manual Generator</link>"
-msgstr ""
-
+msgstr "<link=\"MANUALGENERATOR\">Máy phát điện thủ công Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_PUFT.DESC"
 msgid "This power-generating building is truly eye-conic."
-msgstr ""
-
+msgstr "Công trình phát điện này đúng là có hình con mắt."
 
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_PUFT.NAME"
 msgid "<link=\"GENERATORMANUALPUFT\">Puft Manual Generator</link>"
-msgstr ""
-
+msgstr "<link=\"GENERATORMANUALPUFT\">Máy phát điện thủ công Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_ROCK.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORMANUAL_ROCK.DESC"
@@ -2412,14 +2388,12 @@ msgstr "<link=\"MANUALGENERATOR\">Máy phát điện thủ công gợn sóng</li
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORPHOS_HATCH.DESC"
 msgid ""
 "It really feels as though it could walk right out of the room at any moment."
-msgstr ""
-
+msgstr "Cứ như thể nó có thể tự bước ra khỏi phòng bất cứ lúc nào."
 
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORPHOS_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORPHOS_HATCH.NAME"
 msgid "<link=\"GENERATOR\">Hatch Coal Generator</link>"
-msgstr ""
-
+msgstr "<link=\"GENERATOR\">Máy phát điện than Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_GENERATORPHOS_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GENERATORPHOS_NEUTRONIUM.DESC"
@@ -2800,14 +2774,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_GLOVES_SHORT_SCUM.DESC"
 msgid ""
 "Environmentally responsible gloves made from reconstituted pond scum. "
 "They're so silky!"
-msgstr ""
-
+msgstr "Găng tay thân thiện với môi trường, làm từ cặn ao tái chế. Chúng mượt như lụa!"
 
 #. STRINGS.BLUEPRINTS.PERMIT_GLOVES_SHORT_SCUM.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GLOVES_SHORT_SCUM.NAME"
 msgid "Scum Gloves"
-msgstr ""
-
+msgstr "Găng tay cặn ao"
 
 #. STRINGS.BLUEPRINTS.PERMIT_GLOVES_SNAPJACKET_BRINE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_GLOVES_SNAPJACKET_BRINE.DESC"
@@ -2879,14 +2851,12 @@ msgstr "Găng bay sao"
 #. STRINGS.BLUEPRINTS.PERMIT_HATCH_ATMO_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HATCH_ATMO_OUTFIT.NAME"
 msgid "Hatch Atmo Outfit"
-msgstr ""
-
+msgstr "Bộ đồ Atmo Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_HATCH_JETSUIT_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HATCH_JETSUIT_OUTFIT.NAME"
 msgid "Hatch Jet Outfit"
-msgstr ""
-
+msgstr "Bộ đồ Jet Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_HEADQUARTERS_CERES.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HEADQUARTERS_CERES.DESC"
@@ -2936,14 +2906,12 @@ msgstr "<link=\"HEADQUARTERS\">Máy in sinh học bị lãng quên</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_HQBASE_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HQBASE_HATCH.DESC"
 msgid "It's got a real appetite for printing."
-msgstr ""
-
+msgstr "Nó thật sự rất ham in ấn."
 
 #. STRINGS.BLUEPRINTS.PERMIT_HQBASE_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HQBASE_HATCH.NAME"
 msgid "<link=\"HEADQUARTERS\">Hatch Printing Pod</link>"
-msgstr ""
-
+msgstr "<link=\"HEADQUARTERS\">Khoang in Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_HQBASE_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HQBASE_NEUTRONIUM.DESC"
@@ -2962,26 +2930,22 @@ msgstr "<link=\"HEADQUARTERS\">Máy in sinh học neutronium hoàng gia</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_HQBASE_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HQBASE_PIP.DESC"
 msgid "It really should have been called a \"Pip-ting\" Pod."
-msgstr ""
-
+msgstr "Đáng lẽ nó phải được gọi là khoang “Pip-ting” mới đúng."
 
 #. STRINGS.BLUEPRINTS.PERMIT_HQBASE_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HQBASE_PIP.NAME"
 msgid "<link=\"HEADQUARTERS\">Pip Printing Pod</link>"
-msgstr ""
-
+msgstr "<link=\"HEADQUARTERS\">Khoang in Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_HQBASE_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HQBASE_PUFT.DESC"
 msgid "Prints everything with a mildly gassy odor."
-msgstr ""
-
+msgstr "In mọi thứ với mùi hơi nồng nhẹ."
 
 #. STRINGS.BLUEPRINTS.PERMIT_HQBASE_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_HQBASE_PUFT.NAME"
 msgid "<link=\"HEADQUARTERS\">Puft Printing Pod</link>"
-msgstr ""
-
+msgstr "<link=\"HEADQUARTERS\">Khoang in Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_ICESCULPTURE_AMAZING_IDLE_BAMMOTH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ICESCULPTURE_AMAZING_IDLE_BAMMOTH.DESC"
@@ -3030,14 +2994,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_HATCH.DESC"
 msgid ""
 "Triple-layered throughout, for long-lasting protection from pointy sharp "
 "things."
-msgstr ""
-
+msgstr "Gia cố ba lớp khắp nơi, bảo vệ lâu dài trước những thứ nhọn hoắt."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_HATCH.NAME"
 msgid "Hatch Jet Gloves"
-msgstr ""
-
+msgstr "Găng tay Jet Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_NEUTRONIUM.DESC"
@@ -3076,28 +3038,24 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_PIP.DESC"
 msgid ""
 "The palm side of the glove features tiny sensors to enable gentle handling "
 "of delicate objects."
-msgstr ""
-
+msgstr "Mặt lòng găng tay có các cảm biến nhỏ giúp cầm nhẹ nhàng những vật mỏng manh."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_PIP.NAME"
 msgid "Pip Jet Gloves"
-msgstr ""
-
+msgstr "Găng tay Jet Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_PUFT.DESC"
 msgid ""
 "Made out of a rubbery material that definitely wasn't sourced from expired "
 "critter parts."
-msgstr ""
-
+msgstr "Làm từ vật liệu cao su chắc chắn không lấy từ các bộ phận critter hết hạn."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_GLOVES_PUFT.NAME"
 msgid "Puft Jet Gloves"
-msgstr ""
-
+msgstr "Găng tay Jet Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_00_ATOMIC_GLOOM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_00_ATOMIC_GLOOM.DESC"
@@ -3191,14 +3149,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_HATCH.DESC"
 msgid ""
 "Streamlined industrial-grade construction, for the utilitarian with a sense "
 "of whimsy."
-msgstr ""
-
+msgstr "Kết cấu công nghiệp tinh gọn, dành cho người thực dụng nhưng vẫn có khiếu hài hước."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_HATCH.NAME"
 msgid "Hatch Jet Helmet"
-msgstr ""
-
+msgstr "Mũ bảo hiểm Jet Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_NEUTRONIUM.DESC"
@@ -3218,26 +3174,22 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_PIP.DESC"
 msgid ""
 "For some Duplicants, flying around in a jet suit is just part of their "
 "nature."
-msgstr ""
-
+msgstr "Với một số đệ, bay vòng vòng trong bộ đồ Jet vốn đã là bản tính của họ."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_PIP.NAME"
 msgid "Pip Jet Helmet"
-msgstr ""
-
+msgstr "Mũ bảo hiểm Jet Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_PUFT.DESC"
 msgid "It's very difficult to take someone seriously when they're wearing it."
-msgstr ""
-
+msgstr "Rất khó nghiêm túc với ai đó khi họ đang mặc nó."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_HELMET_PUFT.NAME"
 msgid "Puft Jet Helmet"
-msgstr ""
-
+msgstr "Mũ bảo hiểm Jet Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_BASIC_BLACK.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_BASIC_BLACK.DESC"
@@ -3264,14 +3216,12 @@ msgstr "Giày phản lực trắng"
 #. STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_HATCH.DESC"
 msgid "Durable design and a bit too much compression, to be honest."
-msgstr ""
-
+msgstr "Thiết kế bền chắc và bó hơi quá chặt, nói thật đấy."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_HATCH.NAME"
 msgid "Hatch Jet Boots"
-msgstr ""
-
+msgstr "Ủng Jet Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_NEUTRONIUM.DESC"
@@ -3290,28 +3240,24 @@ msgstr "Giày phản lực neutronium hoàng gia"
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_PIP.DESC"
 msgid ""
 "Protective little feeties, made entirely out of biodegradable materials."
-msgstr ""
-
+msgstr "Đôi chân nhỏ được bảo vệ, làm hoàn toàn từ vật liệu phân hủy sinh học."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_PIP.NAME"
 msgid "Pip Jet Boots"
-msgstr ""
-
+msgstr "Ủng Jet Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_PUFT.DESC"
 msgid ""
 "The intentionally scuffed texture guarantees no one will ever know whether "
 "they're clean or dirty."
-msgstr ""
-
+msgstr "Bề mặt cố tình trầy xước bảo đảm chẳng ai biết chúng sạch hay bẩn."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JET_SHOES_PUFT.NAME"
 msgid "Puft Jet Boots"
-msgstr ""
-
+msgstr "Ủng Jet Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JETSUIT_BLACK_HATCHSTONE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_BLACK_HATCHSTONE.DESC"
@@ -3372,14 +3318,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_HATCH.DESC"
 msgid ""
 "Lined with quadruple-layered interfacing that provides unmatched textile "
 "strength."
-msgstr ""
-
+msgstr "Lót bằng bốn lớp vải liên kết, cho độ bền dệt may không gì sánh được."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JETSUIT_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_HATCH.NAME"
 msgid "Hatch Jet Suit"
-msgstr ""
-
+msgstr "Bộ đồ Jet Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JETSUIT_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_NEUTRONIUM.DESC"
@@ -3400,28 +3344,24 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_PIP.DESC"
 msgid ""
 "This vegetable-dyed ombre suit looks right at home while jetting around a "
 "farm <i>or</i> the sky."
-msgstr ""
-
+msgstr "Bộ đồ ombre nhuộm bằng rau này trông hợp cảnh dù bay vút quanh nông trại <i>hay</i> trên trời."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JETSUIT_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_PIP.NAME"
 msgid "Pip Jet Suit"
-msgstr ""
-
+msgstr "Bộ đồ Jet Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JETSUIT_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_PUFT.DESC"
 msgid ""
 "Let he who has never dreamed of flying alongside the magnificent Puft throw "
 "the first ore chunk."
-msgstr ""
-
+msgstr "Ai chưa từng mơ được bay cạnh Puft vĩ đại thì hãy ném cục quặng đầu tiên."
 
 #. STRINGS.BLUEPRINTS.PERMIT_JETSUIT_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_PUFT.NAME"
 msgid "Puft Jet Suit"
-msgstr ""
-
+msgstr "Bộ đồ Jet Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_JETSUIT_WHITE_ATOMIC.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_JETSUIT_WHITE_ATOMIC.DESC"
@@ -3481,51 +3421,43 @@ msgstr "Đồ bay khí động học"
 #. STRINGS.BLUEPRINTS.PERMIT_KILN_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_KILN_HATCH.DESC"
 msgid "Inspired by the digestive system of the colony's favorite totumvore."
-msgstr ""
-
+msgstr "Lấy cảm hứng từ hệ tiêu hóa của loài ăn tạp được cả căn cứ yêu thích."
 
 #. STRINGS.BLUEPRINTS.PERMIT_KILN_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_KILN_HATCH.NAME"
 msgid "<link=\"KILN\">Hatch Kiln</link>"
-msgstr ""
-
+msgstr "<link=\"KILN\">Lò nung Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_HATCH.DESC"
 msgid "Overengineered for extreme sturdiness."
-msgstr ""
-
+msgstr "Thiết kế thừa thãi để đạt độ chắc chắn cực cao."
 
 #. STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_HATCH.NAME"
 msgid "<link=\"BOTTLEEMPTIER\">Hatch Bottle Emptier</link>"
-msgstr ""
-
+msgstr "<link=\"BOTTLEEMPTIER\">Máy đổ chai Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_PIP.DESC"
 msgid "Makes the whole bottle emptying experience feel quite organic."
-msgstr ""
-
+msgstr "Khiến cả trải nghiệm đổ chai trở nên khá tự nhiên."
 
 #. STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_PIP.NAME"
 msgid "<link=\"BOTTLEEMPTIER\">Pip Bottle Emptier</link>"
-msgstr ""
-
+msgstr "<link=\"BOTTLEEMPTIER\">Máy đổ chai Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_PUFT.DESC"
 msgid ""
 "Duplicants can't help but giggle every time they watch this building work."
-msgstr ""
-
+msgstr "Các đệ không thể nhịn cười mỗi lần xem công trình này hoạt động."
 
 #. STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_LIQUIDATOR_PUFT.NAME"
 msgid "<link=\"BOTTLEEMPTIER\">Puft Bottle Emptier</link>"
-msgstr ""
-
+msgstr "<link=\"BOTTLEEMPTIER\">Máy đổ chai Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_LIQUIDCONDITIONER_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_LIQUIDCONDITIONER_NEUTRONIUM.DESC"
@@ -3992,14 +3924,12 @@ msgstr "<link=\"MECHANICALSURFBOARD\">Máy lướt sóng cá dữ</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_METALREFINERY_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_METALREFINERY_HATCH.DESC"
 msgid "Spits out a nice, shiny version of whatever it's been \"fed.\""
-msgstr ""
-
+msgstr "Phun ra phiên bản sáng bóng của bất cứ thứ gì nó được “cho ăn”."
 
 #. STRINGS.BLUEPRINTS.PERMIT_METALREFINERY_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_METALREFINERY_HATCH.NAME"
 msgid "<link=\"METALREFINERY\">Hatch Metal Refinery</link>"
-msgstr ""
-
+msgstr "<link=\"METALREFINERY\">Máy tinh luyện kim loại Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_METALREFINERY_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_METALREFINERY_NEUTRONIUM.DESC"
@@ -4030,14 +3960,12 @@ msgstr "<link=\"MILKPRESS\">Máy nghiền thực vật Lumb</link>"
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_HATCH.DESC"
 msgid ""
 "Unlike its critter namesake, this building cannot, in fact, consume rocks."
-msgstr ""
-
+msgstr "Không giống loài critter trùng tên, công trình này thật ra không thể ăn đá."
 
 #. STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_HATCH.NAME"
 msgid "<link=\"MINERALDEOXIDIXER\">Hatch Oxygen Diffuser</link>"
-msgstr ""
-
+msgstr "<link=\"MINERALDEOXIDIXER\">Máy khuếch tán oxy Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_NEUTRONIUM.DESC"
@@ -4057,27 +3985,23 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_PIP.DESC"
 msgid ""
 "Designed to make this oxygen source blend seamlessly into natural "
 "environments."
-msgstr ""
-
+msgstr "Được thiết kế để nguồn oxy này hòa vào môi trường tự nhiên một cách liền mạch."
 
 #. STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_PIP.NAME"
 msgid "<link=\"MINERALDEOXIDIXERHATCH\">Pip Oxygen Diffuser</link>"
-msgstr ""
-
+msgstr "<link=\"MINERALDEOXIDIXERHATCH\">Máy khuếch tán oxy Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_PUFT.DESC"
 msgid ""
 "It adds some much-needed levity to the serious matter of breathable air."
-msgstr ""
-
+msgstr "Thêm chút nhẹ nhõm rất cần thiết cho chuyện nghiêm túc là hít thở không khí."
 
 #. STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_MINERALDEOXIDIZER_PUFT.NAME"
 msgid "<link=\"MINERALDEOXIDIXER\">Puft Oxygen Diffuser</link>"
-msgstr ""
-
+msgstr "<link=\"MINERALDEOXIDIXER\">Máy khuếch tán oxy Puft</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_MINNOW_SWIM_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_MINNOW_SWIM_OUTFIT.NAME"
@@ -4433,26 +4357,22 @@ msgstr "Đầu Liam"
 #. STRINGS.BLUEPRINTS.PERMIT_OUTHOUSE_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_OUTHOUSE_PIP.DESC"
 msgid "A natural place to answer Nature's call."
-msgstr ""
-
+msgstr "Một nơi tự nhiên để giải quyết tiếng gọi của Thiên nhiên."
 
 #. STRINGS.BLUEPRINTS.PERMIT_OUTHOUSE_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_OUTHOUSE_PIP.NAME"
 msgid "<link=\"OUTHOUSE\">Pip Outhouse</link>"
-msgstr ""
-
+msgstr "<link=\"OUTHOUSE\">Nhà xí Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_OXYLITE_REFINERY_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_OXYLITE_REFINERY_HATCH.DESC"
 msgid "Burps up a portable chunk of a life-sustaining bubbly compound."
-msgstr ""
-
+msgstr "Ợ ra một cục hợp chất sủi bọt nhỏ gọn giúp duy trì sự sống."
 
 #. STRINGS.BLUEPRINTS.PERMIT_OXYLITE_REFINERY_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_OXYLITE_REFINERY_HATCH.NAME"
 msgid "<link=\"OXYLITEREFINERY\">Hatch Oxylite Refinery</link>"
-msgstr ""
-
+msgstr "<link=\"OXYLITEREFINERY\">Máy tinh luyện Oxylite Hatch</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PAINTING_ART_AQUATIC.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PAINTING_ART_AQUATIC.DESC"
@@ -4609,14 +4529,12 @@ msgstr "Quần lội nước câu cá"
 #. STRINGS.BLUEPRINTS.PERMIT_PARKSIGN_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PARKSIGN_PIP.DESC"
 msgid "It's a very good sign."
-msgstr ""
-
+msgstr "Đúng là một dấu hiệu rất tốt."
 
 #. STRINGS.BLUEPRINTS.PERMIT_PARKSIGN_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PARKSIGN_PIP.NAME"
 msgid "<link=\"PARKSIGN\">Pip Park Sign</link>"
-msgstr ""
-
+msgstr "<link=\"PARKSIGN\">Biển hiệu công viên Pip</link>"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PEDESTAL_ARCADE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PEDESTAL_ARCADE.DESC"
@@ -4687,50 +4605,42 @@ msgstr "<link=\"ITEMPEDESTAL\">Bệ trưng bày chrome</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_HATCH_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_HATCH_OUTFIT.NAME"
 msgid "Hatch Jammies Outfit"
-msgstr ""
-
+msgstr "Bộ đồ ngủ Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PIP_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PIP_OUTFIT.NAME"
 msgid "Pip Jammies Outfit"
-msgstr ""
-
+msgstr "Bộ đồ ngủ Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PLUSH_HATCH_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PLUSH_HATCH_OUTFIT.NAME"
 msgid "Hatch Onesie Outfit"
-msgstr ""
-
+msgstr "Bộ đồ liền thân Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PLUSH_PIP_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PLUSH_PIP_OUTFIT.NAME"
 msgid "Pip Onesie Outfit"
-msgstr ""
-
+msgstr "Bộ đồ liền thân Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PLUSH_PUFT_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PLUSH_PUFT_OUTFIT.NAME"
 msgid "Puft Onesie Outfit"
-msgstr ""
-
+msgstr "Bộ đồ liền thân Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PUFT_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PERMIT_PJ_PUFT_OUTFIT.NAME"
 msgid "Puft Jammies Outfit"
-msgstr ""
-
+msgstr "Bộ đồ ngủ Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PIP_ATMO_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PIP_ATMO_OUTFIT.NAME"
 msgid "Pip Atmo Outfit"
-msgstr ""
-
+msgstr "Bộ đồ Atmo Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PIP_JETSUIT_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PIP_JETSUIT_OUTFIT.NAME"
 msgid "Pip Jet Outfit"
-msgstr ""
-
+msgstr "Bộ đồ Jet Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_BIOCIRCUIT_WILDBERRY.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_BIOCIRCUIT_WILDBERRY.DESC"
@@ -4783,98 +4693,88 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_HATCH.DESC"
 msgid ""
 "The perfect sleepwear for indiscriminate snackers who need to camouflage "
 "food stains."
-msgstr ""
-
+msgstr "Đồ ngủ hoàn hảo cho những kẻ ăn vặt không kén thứ gì và cần ngụy trang vết thức ăn."
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_HATCH.NAME"
 msgid "Hatch Jammies"
-msgstr ""
-
+msgstr "Đồ ngủ Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PIP.DESC"
 msgid ""
 "Sleepwear for the Duplicant who likes to stash seeds in their pockets \"for "
 "later.\""
-msgstr ""
-
+msgstr "Đồ ngủ cho đệ thích giấu hạt trong túi “để dành”."
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PIP.NAME"
 msgid "Pip Jammies"
-msgstr ""
-
+msgstr "Đồ ngủ Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_HATCH.DESC"
 msgid "An ultra-cozy hooded Hatch suit made from thick bioengineered fleece."
-msgstr ""
-
+msgstr "Bộ đồ Hatch có mũ siêu ấm áp, làm từ lông cừu sinh học dày."
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_HATCH.NAME"
 msgid "Hatch Onesie"
-msgstr ""
-
+msgstr "Bộ đồ liền thân Hatch"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_PIP.DESC"
 msgid ""
 "This plush one-piece suit immediately makes its wearer appear 10 times more "
 "adorable than usual."
-msgstr ""
-
+msgstr "Bộ đồ liền thân mềm mại này khiến người mặc trông đáng yêu hơn bình thường gấp 10 lần."
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_PIP.NAME"
 msgid "Pip Onesie"
-msgstr ""
-
+msgstr "Bộ đồ liền thân Pip"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_PUFT.DESC"
 msgid "A comfy pull-on suit with an unfortunately functional posterior trunk."
-msgstr ""
-
+msgstr "Bộ đồ kéo mặc thoải mái với phần đuôi phía sau hoạt động không may rất hiệu quả."
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PLUSH_PUFT.NAME"
 msgid "Puft Onesie"
-msgstr ""
-
+msgstr "Bộ đồ liền thân Puft"
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PUFT.DESC"
 msgid "The buttons are quite eye-catching."
-msgstr "Các nút áo rất bắt mắt."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PJ_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PJ_PUFT.NAME"
 msgid "Puft Jammies"
-msgstr "Đồ ngủ Puft"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PLANTERBOX_PIP_C2.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PLANTERBOX_PIP_C2.DESC"
 msgid "A box that blooms, whether or not its contents have wilted."
-msgstr "Chiếc hộp vẫn nở hoa, dù cây bên trong đã héo hay chưa."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PLANTERBOX_PIP_C2.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PLANTERBOX_PIP_C2.NAME"
 msgid "<link=\"PLANTERBOX\">Pip Planter Box</link>"
-msgstr "<link=\"PLANTERBOX\">Hộp trồng cây Pip</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PLANTTENDER_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PLANTTENDER_PIP.DESC"
 msgid ""
 "It's much more effective than trying to train critters to handle "
 "micronutrient fertilizer responsibly."
-msgstr "Hiệu quả hơn nhiều so với việc cố huấn luyện sinh vật chăm bón phân vi lượng cho đúng cách."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PLANTTENDER_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PLANTTENDER_PIP.NAME"
 msgid "<link=\"FARMSTATION\">Pip Farm Station</link>"
-msgstr "<link=\"FARMSTATION\">Trạm nông nghiệp Pip</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_AQUATIC.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_AQUATIC.DESC"
@@ -4911,12 +4811,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_HATCH.DESC"
 msgid ""
 "Sometimes, Duplicants will close their eyes and try to remember how many "
 "spots it has."
-msgstr "Thỉnh thoảng, các đệ nhắm mắt và cố nhớ xem nó có bao nhiêu đốm."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_HATCH.NAME"
 msgid "<link=\"EXOBASEHEADQUARTERS\">Hatch Mini-Pod</link>"
-msgstr "<link=\"EXOBASEHEADQUARTERS\">Khoang mini Hatch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_ICE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_ICE.DESC"
@@ -4948,54 +4848,54 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PIP.DESC"
 msgid ""
 "No one talks about how hard it is for the janitor to keep all these textured "
 "surfaces clean."
-msgstr "Chẳng ai nói việc lao công phải giữ sạch từng bề mặt sần sùi này khó đến mức nào."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PIP.NAME"
 msgid "<link=\"EXOBASEHEADQUARTERS\">Pip Mini-Pod</link>"
-msgstr "<link=\"EXOBASEHEADQUARTERS\">Khoang mini Pip</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PUFT.DESC"
 msgid ""
 "Duplicants can be a bit squeamish about touching the eyeball knob on the "
 "lever."
-msgstr "Các đệ hơi ngại chạm vào núm cần gạt hình nhãn cầu."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PUFT.NAME"
 msgid "<link=\"EXOBASEHEADQUARTERS\">Puft Mini-Pod</link>"
-msgstr "<link=\"EXOBASEHEADQUARTERS\">Khoang mini Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PUFT_ATMO_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PUFT_ATMO_OUTFIT.NAME"
 msgid "Puft Atmo Outfit"
-msgstr "Bộ đồ Atmo Puft"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PUFT_JETSUIT_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PUFT_JETSUIT_OUTFIT.NAME"
 msgid "Puft Jet Outfit"
-msgstr "Bộ đồ phản lực Puft"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PUMPGAS_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PUMPGAS_PUFT.DESC"
 msgid "Deep in the bowels of a colony, this building pumps away faithfully."
-msgstr "Nằm sâu trong lòng căn cứ, công trình này vẫn trung thành bơm mãi."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PUMPGAS_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PUMPGAS_PUFT.NAME"
 msgid "<link=\"GASPUMP\">Puft Gas Pump</link>"
-msgstr "<link=\"GASPUMP\">Máy bơm khí Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PUMPLIQUID_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PUMPLIQUID_PUFT.DESC"
 msgid "Pulls liquids in, pumps them out. Or rather, \"pufts\" them out."
-msgstr "Hút chất lỏng vào rồi bơm ra. Hay đúng hơn là “puft” ra."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_PUMPLIQUID_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_PUMPLIQUID_PUFT.NAME"
 msgid "<link=\"LIQUIDPUMP\">Puft Liquid Pump</link>"
-msgstr "<link=\"LIQUIDPUMP\">Máy bơm chất lỏng Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_COTTAGE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_COTTAGE.DESC"
@@ -5025,12 +4925,12 @@ msgstr "<link=\"RANCHSTATION\">Trạm chải lông cây leo</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_HATCH.DESC"
 msgid "Makes even the most rough-and-tumble critters feel special."
-msgstr "Khiến cả những sinh vật lấm lem, xù xì nhất cũng thấy mình đặc biệt."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_HATCH.NAME"
 msgid "<link=\"RANCHSTATION\">Hatch Grooming Station</link>"
-msgstr "<link=\"RANCHSTATION\">Trạm chải lông Hatch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_NEUTRONIUM.DESC"
@@ -5047,22 +4947,22 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PIP.DESC"
 msgid ""
 "The little Pip plushie keeps critters company while they're getting fussed "
 "over."
-msgstr "Món đồ chơi Pip nhỏ xinh bầu bạn với sinh vật trong lúc chúng được chăm sóc."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PIP.NAME"
 msgid "<link=\"RANCHSTATION\">Pip Grooming Station</link>"
-msgstr "<link=\"RANCHSTATION\">Trạm chải lông Pip</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PUFT.DESC"
 msgid "It's impossible to miss!"
-msgstr "Không thể nào không thấy nó!"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PUFT.NAME"
 msgid "<link=\"RANCHSTATION\">Puft Grooming Station</link>"
-msgstr "<link=\"RANCHSTATION\">Trạm chải lông Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_RESEARCH_CENTER_CYBERPUNK.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_RESEARCH_CENTER_CYBERPUNK.DESC"
@@ -5099,12 +4999,12 @@ msgstr ""
 #. STRINGS.BLUEPRINTS.PERMIT_ROCKREFINERY_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ROCKREFINERY_HATCH.DESC"
 msgid "It just can't get enough of that cronchy cronch."
-msgstr "Nó không bao giờ ngán món giòn rụm đó."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_ROCKREFINERY_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_ROCKREFINERY_HATCH.NAME"
 msgid "<link=\"ROCKCRUSHER\">Hatch Rock Crusher</link>"
-msgstr "<link=\"ROCKCRUSHER\">Máy nghiền đá Hatch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_SCULPTURE_MARBLE_ATLAS_HAUL.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_SCULPTURE_MARBLE_ATLAS_HAUL.DESC"
@@ -5344,12 +5244,12 @@ msgstr "Giày buộc dây dã ngoại"
 #. STRINGS.BLUEPRINTS.PERMIT_SHOES_SCOUT_SCUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_SHOES_SCOUT_SCUM.DESC"
 msgid "Sturdy boots paired with warm, machine-knitted crew socks."
-msgstr "Đôi ủng chắc chắn đi cùng tất len ấm được dệt bằng máy."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_SHOES_SCOUT_SCUM.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_SHOES_SCOUT_SCUM.NAME"
 msgid "Lace-up Boots"
-msgstr "Ủng buộc dây"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_SHOES_SWIM_BLUE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_SHOES_SWIM_BLUE.DESC"
@@ -5449,12 +5349,12 @@ msgstr "Quần short thám hiểm"
 #. STRINGS.BLUEPRINTS.PERMIT_SHORTS_SCOUT_HATCHSTONE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_SHORTS_SCOUT_HATCHSTONE.DESC"
 msgid "A comfy pair of shorts perfectly suited for animal husbandry work."
-msgstr "Quần short êm ái, hoàn hảo cho công việc chăn nuôi."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_SHORTS_SCOUT_HATCHSTONE.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_SHORTS_SCOUT_HATCHSTONE.NAME"
 msgid "Ranger Shorts"
-msgstr "Quần short kiểm lâm"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_SMARTSTORAGELOCKER_GRAVITAS.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_SMARTSTORAGELOCKER_GRAVITAS.DESC"
@@ -5676,7 +5576,7 @@ msgstr "Đồng phục neutronium hoàng gia"
 #. STRINGS.BLUEPRINTS.PERMIT_STANDARD_SCOUT_OUTFIT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STANDARD_SCOUT_OUTFIT.NAME"
 msgid "Ranger Outfit"
-msgstr "Bộ đồ kiểm lâm"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_STANDARD_SWIM_OUTFIT_BLUE.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STANDARD_SWIM_OUTFIT_BLUE.NAME"
@@ -5713,12 +5613,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_HATCH_C2.DESC"
 msgid ""
 "The purple patches soldered onto its exterior reinforce the structure in "
 "illogical areas."
-msgstr "Những mảng tím hàn bên ngoài gia cố kết cấu ở những chỗ chẳng theo logic nào."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_HATCH_C2.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_HATCH_C2.NAME"
 msgid "<link=\"STORAGELOCKER\">Hatch Storage Bin</link>"
-msgstr "<link=\"STORAGELOCKER\">Thùng chứa đồ Hatch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_NEUTRONIUM.DESC"
@@ -5733,23 +5633,23 @@ msgstr "<link=\"STORAGELOCKER\">Thùng chứa đồ neutronium hoàng gia</link>
 #. STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PIP_C2.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PIP_C2.DESC"
 msgid "Storing items here feels like feeding a small, sentient tree."
-msgstr "Cất đồ ở đây có cảm giác như đang cho một cái cây nhỏ biết suy nghĩ ăn."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PIP_C2.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PIP_C2.NAME"
 msgid "<link=\"STORAGELOCKER\">Pip Storage Bin</link>"
-msgstr "<link=\"STORAGELOCKER\">Thùng chứa đồ Pip</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PUFT_C2.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PUFT_C2.DESC"
 msgid ""
 "It has a permanently grumpy expression, no matter what gets stored inside."
-msgstr "Dù cất gì bên trong, nó vẫn giữ vẻ cau có vĩnh viễn."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PUFT_C2.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PUFT_C2.NAME"
 msgid "<link=\"STORAGELOCKER\">Puft Storage Bin</link>"
-msgstr "<link=\"STORAGELOCKER\">Thùng chứa đồ Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_STRIPES_NAUTICAL.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_STRIPES_NAUTICAL.DESC"
@@ -5798,22 +5698,22 @@ msgstr "Đồ bơi sóng vỗ"
 #. STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_HATCH.DESC"
 msgid "An industrial-grade toilet for Duplicants with serious blockages."
-msgstr "Nhà vệ sinh cấp công nghiệp cho các đệ bị tắc nghẽn nghiêm trọng."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_HATCH.NAME"
 msgid "<link=\"TOILETFLUSH\">Hatch Lavatory</link>"
-msgstr "<link=\"TOILETFLUSH\">Nhà vệ sinh Hatch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_PUFT.DESC"
 msgid "Why is the toilet paper so...textured?"
-msgstr "Sao giấy vệ sinh lại... sần sùi thế này?"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_PUFT.NAME"
 msgid "<link=\"FLUSHTOILET\">Puft Lavatory</link>"
-msgstr "<link=\"FLUSHTOILET\">Nhà vệ sinh Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_TOP_FLANNEL_BLACK.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_TOP_FLANNEL_BLACK.DESC"
@@ -6196,12 +6096,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_TOP_SCOUT_HATCHSTONE.DESC"
 msgid ""
 "It's paired with a tungsten-fiber neckerchief that can hold the weight of "
 "four adult critters in an emergency."
-msgstr "Nó đi cùng khăn quàng cổ sợi tungsten, có thể chịu sức nặng của 4 sinh vật trưởng thành khi khẩn cấp."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_TOP_SCOUT_HATCHSTONE.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_TOP_SCOUT_HATCHSTONE.NAME"
 msgid "Ranger Shirt"
-msgstr "Áo kiểm lâm"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_TOP_SCOUT_WHITE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_TOP_SCOUT_WHITE.DESC"
@@ -6393,22 +6293,22 @@ msgstr "Cầu dây cao áp tinh chế Leach"
 #. STRINGS.BLUEPRINTS.PERMIT_VENTGAS_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_VENTGAS_PUFT.DESC"
 msgid "Usually not an exit that workers would enjoy lingering next to."
-msgstr "Thường chẳng phải lối ra mà công nhân muốn đứng cạnh lâu."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_VENTGAS_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_VENTGAS_PUFT.NAME"
 msgid "<link=\"GASVENT\">Puft Gas Vent</link>"
-msgstr "<link=\"GASVENT\">Van khí Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_VENTLIQUID_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_VENTLIQUID_PUFT.DESC"
 msgid "It's like a waterpark slide exit for liquids!"
-msgstr "Giống như lối ra của cầu trượt công viên nước dành cho chất lỏng!"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_VENTLIQUID_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_VENTLIQUID_PUFT.NAME"
 msgid "<link=\"LIQUIDVENT\">Puft Liquid Vent</link>"
-msgstr "<link=\"LIQUIDVENT\">Van chất lỏng Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_AQUA_BEAKER.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_AQUA_BEAKER.DESC"
@@ -6702,12 +6602,12 @@ msgstr "<link=\"EXTERIORWALL\">Chạm khắc Lumb</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_HATCH.DESC"
 msgid "An all-over print featuring the Hatch's familiar monochromatic spots."
-msgstr "Họa tiết phủ kín với những đốm đơn sắc quen thuộc của Hatch."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_HATCH.NAME"
 msgid "<link=\"EXTERIORWALL\">Hatchspot</link>"
-msgstr "<link=\"EXTERIORWALL\">Hatchspot</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_IGLOO.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_IGLOO.DESC"
@@ -6734,12 +6634,12 @@ msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_PIP.DESC"
 msgid ""
 "An all-over print that zooms into the leaf-like texture of a Pip's swishy "
 "mane."
-msgstr "Họa tiết phủ kín, phóng lớn bề mặt như lá trên chiếc bờm đung đưa của Pip."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_PIP.NAME"
 msgid "<link=\"EXTERIORWALL\">Pipleaf</link>"
-msgstr "<link=\"EXTERIORWALL\">Pipleaf</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_PLUS_BLUE_NAUTICAL_WHITE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_PLUS_BLUE_NAUTICAL_WHITE.DESC"
@@ -6754,12 +6654,12 @@ msgstr "<link=\"EXTERIORWALL\">Pixel thủy thủ</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_PUFT.DESC"
 msgid "Faux-fur walls for the true Puft connoisseur. So fluffy!"
-msgstr "Tường lông giả cho người sành Puft đích thực. Bông xù quá đi!"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_PUFT.NAME"
 msgid "<link=\"EXTERIORWALL\">Puftpuff</link>"
-msgstr "<link=\"EXTERIORWALL\">Puftpuff</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_RAPTOR.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_RAPTOR.DESC"
@@ -6932,218 +6832,218 @@ msgstr "<link=\"EXTERIORWALL\">Sọc thủy thủ</link>"
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE.DESC"
 msgid "Undulating lines in alternating shades of slippery algae."
-msgstr "Những đường uốn lượn với các sắc độ xen kẽ của tảo trơn tuột."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE.NAME"
 msgid "<link=\"EXTERIORWALL\">Algae Ripple</link>"
-msgstr "<link=\"EXTERIORWALL\">Gợn sóng tảo</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE_TOP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE_TOP.DESC"
 msgid "Warm-hued stones with a small heap of algae in the foreground."
-msgstr "Đá màu ấm với một đống tảo nhỏ ở tiền cảnh."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE_TOP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE_TOP.NAME"
 msgid "<link=\"EXTERIORWALL\">Sandstone Algae Ripple</link>"
-msgstr "<link=\"EXTERIORWALL\">Gợn sóng tảo sa thạch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_BOTTOM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_BOTTOM.DESC"
 msgid "A cactus stem firmly planted in a mound of algae."
-msgstr "Thân cây xương rồng cắm chắc trong một mô đất tảo."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_BOTTOM.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_BOTTOM.NAME"
 msgid "<link=\"EXTERIORWALL\">Spiky Base</link>"
-msgstr "<link=\"EXTERIORWALL\">Gốc gai</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_CURVE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_CURVE.DESC"
 msgid "A cactus stem that took a 90-degree turn."
-msgstr "Thân cây xương rồng đã rẽ một góc 90 độ."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_CURVE.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_CURVE.NAME"
 msgid "<link=\"EXTERIORWALL\">Spiky Curve</link>"
-msgstr "<link=\"EXTERIORWALL\">Khúc cong gai</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_MIDDLE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_MIDDLE.DESC"
 msgid "These arms weren't made for hugging."
-msgstr "Những nhánh này không sinh ra để ôm."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_MIDDLE.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_MIDDLE.NAME"
 msgid "<link=\"EXTERIORWALL\">Spiky Stem</link>"
-msgstr "<link=\"EXTERIORWALL\">Thân gai</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_PIP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_PIP.DESC"
 msgid ""
 "A guileless Pip clings to a spiky stem, oblivious to the plant's many spikes."
-msgstr "Một Pip ngây thơ bám vào thân cây đầy gai, chẳng hay biết cây có bao nhiêu gai."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_PIP.NAME"
 msgid "<link=\"EXTERIORWALL\">Spike Climber</link>"
-msgstr "<link=\"EXTERIORWALL\">Kẻ leo gai</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP.DESC"
 msgid "The spiky top end of a prickly plant."
-msgstr "Đầu nhọn của một loài cây gai góc."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP.NAME"
 msgid "<link=\"EXTERIORWALL\">Spiky Top</link>"
-msgstr "<link=\"EXTERIORWALL\">Ngọn gai</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP_FLOWER.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP_FLOWER.DESC"
 msgid ""
 "Is it a symbol of hope blooming in prickly circumstances, or just a cool "
 "little plant hat?"
-msgstr "Đó là hy vọng nở hoa giữa nghịch cảnh gai góc, hay chỉ là chiếc mũ cây nhỏ ngầu thôi?"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP_FLOWER.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP_FLOWER.NAME"
 msgid "<link=\"EXTERIORWALL\">Spiky Bloom Top</link>"
-msgstr "<link=\"EXTERIORWALL\">Ngọn hoa gai</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_GRASS.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_GRASS.DESC"
 msgid "A trio of grass blades sprouts from a small heap of algae."
-msgstr "Ba lá cỏ mọc lên từ một đống tảo nhỏ."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_GRASS.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_GRASS.NAME"
 msgid "<link=\"EXTERIORWALL\">Grassy Algae</link>"
-msgstr "<link=\"EXTERIORWALL\">Tảo cỏ</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_A.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_A.DESC"
 msgid "A perpetually hungry critter makes an unexpected entrance."
-msgstr "Một sinh vật luôn đói bất ngờ xuất hiện."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_A.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_A.NAME"
 msgid "<link=\"EXTERIORWALL\">Hello, Hatch</link>"
-msgstr "<link=\"EXTERIORWALL\">Chào Hatch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_B.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_B.DESC"
 msgid "This wallpaper features a critter with perfect posture."
-msgstr "Hình nền này có một sinh vật với tư thế hoàn hảo."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_B.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_B.NAME"
 msgid "<link=\"EXTERIORWALL\">Hatch Upright</link>"
-msgstr "<link=\"EXTERIORWALL\">Hatch đứng thẳng</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_C.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_C.DESC"
 msgid "A toothsome critter at rest."
-msgstr "Một sinh vật đầy răng đang nghỉ ngơi."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_C.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_C.NAME"
 msgid "<link=\"EXTERIORWALL\">Hatch Sploot</link>"
-msgstr "<link=\"EXTERIORWALL\">Hatch nằm bẹt</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_D.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_D.DESC"
 msgid "These little legs are no match for gravity."
-msgstr "Đôi chân nhỏ này chẳng thể chống lại trọng lực."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_D.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_D.NAME"
 msgid "<link=\"EXTERIORWALL\">Downward Hatch</link>"
-msgstr "<link=\"EXTERIORWALL\">Hatch rũ xuống</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_A.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_A.DESC"
 msgid "Masterfully hidden, this Pip evades notice entirely."
-msgstr "Được giấu tài tình, Pip này hoàn toàn tránh được ánh mắt người khác."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_A.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_A.NAME"
 msgid "<link=\"EXTERIORWALL\">Invisible Pip</link>"
-msgstr "<link=\"EXTERIORWALL\">Pip tàng hình</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_B.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_B.DESC"
 msgid ""
 "A cheerful critter with its four feet firmly planted on the ground...for now."
-msgstr "Một sinh vật vui vẻ đứng vững trên cả bốn chân... ít nhất là lúc này."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_B.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_B.NAME"
 msgid "<link=\"EXTERIORWALL\">Grounded Pip</link>"
-msgstr "<link=\"EXTERIORWALL\">Pip đứng vững</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_C.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_C.DESC"
 msgid "The serenity of a perfectly curled Pip cannot be overstated."
-msgstr "Sự thanh thản của một Pip cuộn tròn hoàn hảo thật không thể diễn tả hết."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_C.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_C.NAME"
 msgid "<link=\"EXTERIORWALL\">Sleeping Pip</link>"
-msgstr "<link=\"EXTERIORWALL\">Pip đang ngủ</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_E.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_E.DESC"
 msgid "A cheerful critter posed against a sandstone-y backdrop."
-msgstr "Một sinh vật vui vẻ tạo dáng trước phông nền sa thạch."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_E.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_E.NAME"
 msgid "<link=\"EXTERIORWALL\">Simply Pip</link>"
-msgstr "<link=\"EXTERIORWALL\">Pip giản dị</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_A.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_A.DESC"
 msgid ""
 "A mouth-breathing critter hovers against a sandstone-y backdrop. It has no "
 "thoughts."
-msgstr "Một sinh vật thở bằng miệng lơ lửng trước phông nền sa thạch. Nó chẳng nghĩ gì cả."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_A.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_A.NAME"
 msgid "<link=\"EXTERIORWALL\">Simply Puft</link>"
-msgstr "<link=\"EXTERIORWALL\">Puft giản dị</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_B.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_B.DESC"
 msgid "This airborne critter zigged when it should have zagged."
-msgstr "Sinh vật bay này đã rẽ trái khi đáng ra phải rẽ phải."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_B.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_B.NAME"
 msgid "<link=\"EXTERIORWALL\">Puft Crash</link>"
-msgstr "<link=\"EXTERIORWALL\">Puft va tường</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_C.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_C.DESC"
 msgid "This critter's single braincell is on standby right now."
-msgstr "Tế bào não duy nhất của sinh vật này hiện đang ở chế độ chờ."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_C.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_C.NAME"
 msgid "<link=\"EXTERIORWALL\">Surprised Puft</link>"
-msgstr "<link=\"EXTERIORWALL\">Puft kinh ngạc</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_SANDSTONE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_SANDSTONE.DESC"
 msgid "Warm-hued stones dotted with bubbles."
-msgstr "Đá màu ấm lấm tấm bong bóng."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_T_SANDSTONE.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_SANDSTONE.NAME"
 msgid "<link=\"EXTERIORWALL\">Sandstone Bubbles</link>"
-msgstr "<link=\"EXTERIORWALL\">Bong bóng sa thạch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WALLS_TRIANGLE_CHARCOAL_WHITE.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WALLS_TRIANGLE_CHARCOAL_WHITE.DESC"
@@ -7554,32 +7454,32 @@ msgstr "<link=\"EXTERIORWALL\">Chữ X phản quang</link>"
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WASH_BASIN_PIP.DESC"
 msgid ""
 "The perfect place to wash up after countless cycles spent working the farm."
-msgstr "Nơi hoàn hảo để rửa ráy sau vô số ngày làm việc ngoài trang trại."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WASH_BASIN_PIP.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WASH_BASIN_PIP.NAME"
 msgid "<link=\"WASHBASIN\">Pip Wash Basin</link>"
-msgstr "<link=\"WASHBASIN\">Chậu rửa Pip</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_HATCH.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_HATCH.DESC"
 msgid "How clean can one's hands possibly be after washing up here?"
-msgstr "Sau khi rửa ở đây, tay người ta có thể sạch đến mức nào nữa?"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_HATCH.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_HATCH.NAME"
 msgid "<link=\"WASHSINK\">Hatch Sink</link>"
-msgstr "<link=\"WASHSINK\">Bồn rửa Hatch</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_PUFT.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_PUFT.DESC"
 msgid "Patting the eyeballs does <i>not</i> help wet hands dry any faster."
-msgstr "Vỗ vào nhãn cầu <i>không</i> giúp tay ướt khô nhanh hơn đâu."
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_PUFT.NAME
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_PUFT.NAME"
 msgid "<link=\"WASHSINK\">Puft Sink</link>"
-msgstr "<link=\"WASHSINK\">Bồn rửa Puft</link>"
+msgstr ""
 
 #. STRINGS.BLUEPRINTS.PERMIT_WATERPUMP_NEUTRONIUM.DESC
 msgctxt "STRINGS.BLUEPRINTS.PERMIT_WATERPUMP_NEUTRONIUM.DESC"
