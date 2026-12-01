@@ -96411,7 +96411,7 @@ msgstr "Lau chùi"
 #. STRINGS.INPUT_BINDINGS.ROOT.MOVERELOCATETO
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.MOVERELOCATETO"
 msgid "Move To/Relocate To"
-msgstr ""
+msgstr "Di chuyển đến/Di dời đến"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.NAME
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.NAME"
@@ -96551,7 +96551,7 @@ msgstr ""
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN16
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN16"
 msgid "Radiation Build Menu"
-msgstr ""
+msgstr "Menu xây dựng bức xạ"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN2
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN2"
