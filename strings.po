@@ -112210,67 +112210,67 @@ msgstr "CO2, Carbon Dioxide, khí cacbonic, Cacbon đioxit"
 #. STRINGS.SEARCH_TERMS.COFFEE
 msgctxt "STRINGS.SEARCH_TERMS.COFFEE"
 msgid "Coffee, "
-msgstr ""
+msgstr "Coffee, cà phê, "
 
 #. STRINGS.SEARCH_TERMS.COLOUR.BLACK
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.BLACK"
 msgid "Black, Charcoal, Ebony, Onyx"
-msgstr ""
+msgstr "Black, Charcoal, Ebony, Onyx, đen, than, mun, mã não"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.BLUE
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.BLUE"
 msgid "Blue, Azure, Cobalt, Navy, Cyan"
-msgstr ""
+msgstr "Blue, Azure, Cobalt, Navy, Cyan, xanh dương, xanh da trời, xanh cô-ban, xanh navy, xanh lơ"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.BROWN
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.BROWN"
 msgid "Brown, Tan, Beige, Bronze"
-msgstr ""
+msgstr "Brown, Tan, Beige, Bronze, nâu, nâu vàng, be, đồng"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.GRAY
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.GRAY"
 msgid "Gray, Grey, Silver, Slate, Ash"
-msgstr ""
+msgstr "Gray, Grey, Silver, Slate, Ash, xám, bạc, đá phiến, tro"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.GREEN
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.GREEN"
 msgid "Green, Emerald, Lime, Olive"
-msgstr ""
+msgstr "Green, Emerald, Lime, Olive, xanh lá, lục bảo, xanh chanh, ô liu"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.NEON
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.NEON"
 msgid "Neon, Fluorescent, LED"
-msgstr ""
+msgstr "Neon, Fluorescent, LED, neon, huỳnh quang, đèn LED"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.ORANGE
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.ORANGE"
 msgid "Orange, Amber, Tangerine"
-msgstr ""
+msgstr "Orange, Amber, Tangerine, cam, hổ phách, quýt"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.PINK
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.PINK"
 msgid "Pink, Rose, Fuchsia, Flamingo"
-msgstr ""
+msgstr "Pink, Rose, Fuchsia, Flamingo, hồng, hồng hoa hồng, hồng cánh sen, hồng hạc"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.PURPLE
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.PURPLE"
 msgid "Purple, Violet, Magenta, Grape"
-msgstr ""
+msgstr "Purple, Violet, Magenta, Grape, tím, tím violet, tím magenta, tím nho"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.RED
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.RED"
 msgid "Red, Crimson, Scarlet, Ruby"
-msgstr ""
+msgstr "Red, Crimson, Scarlet, Ruby, đỏ, đỏ thẫm, đỏ tươi, đỏ ruby"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.WHITE
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.WHITE"
 msgid "White, Ivory, Cream, Snow"
-msgstr ""
+msgstr "White, Ivory, Cream, Snow, trắng, ngà, kem, tuyết"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.YELLOW
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.YELLOW"
 msgid "Yellow, Gold, Golden, Lemon"
-msgstr ""
+msgstr "Yellow, Gold, Golden, Lemon, vàng, vàng kim, vàng óng, vàng chanh"
 
 #. STRINGS.SEARCH_TERMS.CRITTER
 msgctxt "STRINGS.SEARCH_TERMS.CRITTER"
@@ -112295,27 +112295,27 @@ msgstr "Dinosaur, Fossil, khủng long, hóa thạch"
 #. STRINGS.SEARCH_TERMS.DLC.AQUATIC
 msgctxt "STRINGS.SEARCH_TERMS.DLC.AQUATIC"
 msgid "Aquatic, Water"
-msgstr ""
+msgstr "Aquatic, Water, thủy sinh, nước"
 
 #. STRINGS.SEARCH_TERMS.DLC.FROSTY
 msgctxt "STRINGS.SEARCH_TERMS.DLC.FROSTY"
 msgid "Frosty, Ceres"
-msgstr ""
+msgstr "Frosty, Ceres, băng giá, Ceres"
 
 #. STRINGS.SEARCH_TERMS.DLC.NEUTRONIUM
 msgctxt "STRINGS.SEARCH_TERMS.DLC.NEUTRONIUM"
 msgid "Neutronium, Regal"
-msgstr ""
+msgstr "Neutronium, Regal, Neutronium, vương giả"
 
 #. STRINGS.SEARCH_TERMS.DLC.PREHISTORIC
 msgctxt "STRINGS.SEARCH_TERMS.DLC.PREHISTORIC"
 msgid "Prehistoric, Demolior"
-msgstr ""
+msgstr "Prehistoric, Demolior, tiền sử, Demolior"
 
 #. STRINGS.SEARCH_TERMS.DLC.SPACED_OUT
 msgctxt "STRINGS.SEARCH_TERMS.DLC.SPACED_OUT"
 msgid "Spaced, SO!"
-msgstr ""
+msgstr "Spaced, SO!, ngoài không gian, SO!"
 
 #. STRINGS.SEARCH_TERMS.FARM
 msgctxt "STRINGS.SEARCH_TERMS.FARM"
@@ -112387,42 +112387,42 @@ msgstr "Oxygen, Air, Oxy, không khí"
 #. STRINGS.SEARCH_TERMS.PATTERN.CHEVRON
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.CHEVRON"
 msgid "Chevron, Zigzag, Herringbone"
-msgstr ""
+msgstr "Chevron, Zigzag, Herringbone, chữ V, zích zắc, xương cá"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.CROSS
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.CROSS"
 msgid "Cross, Crosshatch, Plaid, Checker, Checkered"
-msgstr ""
+msgstr "Cross, Crosshatch, Plaid, Checker, Checkered, chữ thập, caro đan chéo, kẻ sọc caro, ô vuông, ca rô"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.DOTS
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.DOTS"
 msgid "Dots, Dotted, Polka, Spots, Spotted"
-msgstr ""
+msgstr "Dots, Dotted, Polka, Spots, Spotted, chấm, chấm bi, đốm"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.FLORAL
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.FLORAL"
 msgid "Floral, Flower, Flowers, Botanical"
-msgstr ""
+msgstr "Floral, Flower, Flowers, Botanical, hoa, hoa lá, thực vật"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.SOLID
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.SOLID"
 msgid "Solid, Plain"
-msgstr ""
+msgstr "Solid, Plain, đặc, trơn"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.STRIPES
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.STRIPES"
 msgid "Stripes, Striped, Lines, Bars"
-msgstr ""
+msgstr "Stripes, Striped, Lines, Bars, sọc, kẻ sọc, đường kẻ, thanh"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.TRIANGLE
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.TRIANGLE"
 msgid "Triangle, Triangles, Geometric"
-msgstr ""
+msgstr "Triangle, Triangles, Geometric, tam giác, hình học"
 
 #. STRINGS.SEARCH_TERMS.PLANT
 msgctxt "STRINGS.SEARCH_TERMS.PLANT"
 msgid "Plant, Flora, Foliage, Botanical"
-msgstr ""
+msgstr "Plant, Flora, Foliage, Botanical, cây, thực vật, tán lá"
 
 #. STRINGS.SEARCH_TERMS.POWER
 msgctxt "STRINGS.SEARCH_TERMS.POWER"
@@ -112477,77 +112477,77 @@ msgstr "của, nhưng, cho, và, là, các, những"
 #. STRINGS.SEARCH_TERMS.THEME.BALLOON
 msgctxt "STRINGS.SEARCH_TERMS.THEME.BALLOON"
 msgid "Balloon, Inflatable"
-msgstr ""
+msgstr "Balloon, Inflatable, bóng bay, bơm hơi"
 
 #. STRINGS.SEARCH_TERMS.THEME.DICE
 msgctxt "STRINGS.SEARCH_TERMS.THEME.DICE"
 msgid "Dice"
-msgstr ""
+msgstr "Dice, xúc xắc"
 
 #. STRINGS.SEARCH_TERMS.THEME.DUPLICANT
 msgctxt "STRINGS.SEARCH_TERMS.THEME.DUPLICANT"
 msgid "Duplicant, Dupe"
-msgstr ""
+msgstr "Duplicant, Dupe, đệ"
 
 #. STRINGS.SEARCH_TERMS.THEME.FORMAL
 msgctxt "STRINGS.SEARCH_TERMS.THEME.FORMAL"
 msgid "Formal, Fancy"
-msgstr ""
+msgstr "Formal, Fancy, trang trọng, cầu kỳ"
 
 #. STRINGS.SEARCH_TERMS.THEME.FUTURISTIC
 msgctxt "STRINGS.SEARCH_TERMS.THEME.FUTURISTIC"
 msgid "Futuristic"
-msgstr ""
+msgstr "Futuristic, tương lai"
 
 #. STRINGS.SEARCH_TERMS.THEME.HANDS
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HANDS"
 msgid "Hands"
-msgstr ""
+msgstr "Hands, bàn tay"
 
 #. STRINGS.SEARCH_TERMS.THEME.HOCKEY
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HOCKEY"
 msgid "Hockey"
-msgstr ""
+msgstr "Hockey, khúc côn cầu"
 
 #. STRINGS.SEARCH_TERMS.THEME.HOLIDAY
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HOLIDAY"
 msgid "Holiday, Vacation"
-msgstr ""
+msgstr "Holiday, Vacation, ngày lễ, kỳ nghỉ"
 
 #. STRINGS.SEARCH_TERMS.THEME.LAB
 msgctxt "STRINGS.SEARCH_TERMS.THEME.LAB"
 msgid "Science, Lab, Research"
-msgstr ""
+msgstr "Science, Lab, Research, khoa học, phòng thí nghiệm, nghiên cứu"
 
 #. STRINGS.SEARCH_TERMS.THEME.NAUTICAL
 msgctxt "STRINGS.SEARCH_TERMS.THEME.NAUTICAL"
 msgid "Nautical"
-msgstr ""
+msgstr "Nautical, hàng hải"
 
 #. STRINGS.SEARCH_TERMS.THEME.RETRO
 msgctxt "STRINGS.SEARCH_TERMS.THEME.RETRO"
 msgid "Retro"
-msgstr ""
+msgstr "Retro, hoài cổ"
 
 #. STRINGS.SEARCH_TERMS.THEME.SPACE
 msgctxt "STRINGS.SEARCH_TERMS.THEME.SPACE"
 msgid "Space, Planet, Cosmos, Star"
-msgstr ""
+msgstr "Space, Planet, Cosmos, Star, không gian, hành tinh, vũ trụ, ngôi sao"
 
 #. STRINGS.SEARCH_TERMS.THEME.SPORTS
 msgctxt "STRINGS.SEARCH_TERMS.THEME.SPORTS"
 msgid "Sports, Athletic"
-msgstr ""
+msgstr "Sports, Athletic, thể thao, điền kinh"
 
 #. STRINGS.SEARCH_TERMS.THEME.SUMMER
 msgctxt "STRINGS.SEARCH_TERMS.THEME.SUMMER"
 msgid "Summer, Hot"
-msgstr ""
+msgstr "Summer, Hot, mùa hè, nóng"
 
 #. STRINGS.SEARCH_TERMS.THEME.WINTER
 msgctxt "STRINGS.SEARCH_TERMS.THEME.WINTER"
 msgid "Winter, Cold"
-msgstr ""
+msgstr "Winter, Cold, mùa đông, lạnh"
 
 #. STRINGS.SEARCH_TERMS.TILE
 msgctxt "STRINGS.SEARCH_TERMS.TILE"
