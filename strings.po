@@ -95721,7 +95721,7 @@ msgstr "Phím BACKSPACE"
 #. STRINGS.INPUT.CAPS_LOCK
 msgctxt "STRINGS.INPUT.CAPS_LOCK"
 msgid "Caps Lock"
-msgstr ""
+msgstr "Phím CAPS LOCK"
 
 #. STRINGS.INPUT.CTRL
 msgctxt "STRINGS.INPUT.CTRL"
@@ -95766,17 +95766,17 @@ msgstr "Chuột"
 #. STRINGS.INPUT.MOUSE_LEFT
 msgctxt "STRINGS.INPUT.MOUSE_LEFT"
 msgid "Left Mouse"
-msgstr ""
+msgstr "Chuột trái"
 
 #. STRINGS.INPUT.MOUSE_MIDDLE
 msgctxt "STRINGS.INPUT.MOUSE_MIDDLE"
 msgid "Middle Mouse"
-msgstr ""
+msgstr "Chuột giữa"
 
 #. STRINGS.INPUT.MOUSE_RIGHT
 msgctxt "STRINGS.INPUT.MOUSE_RIGHT"
 msgid "Right Mouse"
-msgstr ""
+msgstr "Chuột phải"
 
 #. STRINGS.INPUT.MOUSE_SCROLL_DOWN
 msgctxt "STRINGS.INPUT.MOUSE_SCROLL_DOWN"
