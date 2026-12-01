@@ -1,0 +1,507 @@
+[
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PJ_PUFT.DESC",
+    "msgid": "The buttons are quite eye-catching.",
+    "msgstr": "Các nút áo rất bắt mắt."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PJ_PUFT.NAME",
+    "msgid": "Puft Jammies",
+    "msgstr": "Đồ ngủ Puft"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PLANTERBOX_PIP_C2.DESC",
+    "msgid": "A box that blooms, whether or not its contents have wilted.",
+    "msgstr": "Chiếc hộp vẫn nở hoa, dù cây bên trong đã héo hay chưa."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PLANTERBOX_PIP_C2.NAME",
+    "msgid": "<link=\"PLANTERBOX\">Pip Planter Box</link>",
+    "msgstr": "<link=\"PLANTERBOX\">Hộp trồng cây Pip</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PLANTTENDER_PIP.DESC",
+    "msgid": "It's much more effective than trying to train critters to handle micronutrient fertilizer responsibly.",
+    "msgstr": "Hiệu quả hơn nhiều so với việc cố huấn luyện sinh vật chăm bón phân vi lượng cho đúng cách."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PLANTTENDER_PIP.NAME",
+    "msgid": "<link=\"FARMSTATION\">Pip Farm Station</link>",
+    "msgstr": "<link=\"FARMSTATION\">Trạm nông nghiệp Pip</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_HATCH.DESC",
+    "msgid": "Sometimes, Duplicants will close their eyes and try to remember how many spots it has.",
+    "msgstr": "Thỉnh thoảng, các đệ nhắm mắt và cố nhớ xem nó có bao nhiêu đốm."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_HATCH.NAME",
+    "msgid": "<link=\"EXOBASEHEADQUARTERS\">Hatch Mini-Pod</link>",
+    "msgstr": "<link=\"EXOBASEHEADQUARTERS\">Khoang mini Hatch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PIP.DESC",
+    "msgid": "No one talks about how hard it is for the janitor to keep all these textured surfaces clean.",
+    "msgstr": "Chẳng ai nói việc lao công phải giữ sạch từng bề mặt sần sùi này khó đến mức nào."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PIP.NAME",
+    "msgid": "<link=\"EXOBASEHEADQUARTERS\">Pip Mini-Pod</link>",
+    "msgstr": "<link=\"EXOBASEHEADQUARTERS\">Khoang mini Pip</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PUFT.DESC",
+    "msgid": "Duplicants can be a bit squeamish about touching the eyeball knob on the lever.",
+    "msgstr": "Các đệ hơi ngại chạm vào núm cần gạt hình nhãn cầu."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PORTA_POD_Y_PUFT.NAME",
+    "msgid": "<link=\"EXOBASEHEADQUARTERS\">Puft Mini-Pod</link>",
+    "msgstr": "<link=\"EXOBASEHEADQUARTERS\">Khoang mini Puft</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PUFT_ATMO_OUTFIT.NAME",
+    "msgid": "Puft Atmo Outfit",
+    "msgstr": "Bộ đồ Atmo Puft"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PUFT_JETSUIT_OUTFIT.NAME",
+    "msgid": "Puft Jet Outfit",
+    "msgstr": "Bộ đồ phản lực Puft"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PUMPGAS_PUFT.DESC",
+    "msgid": "Deep in the bowels of a colony, this building pumps away faithfully.",
+    "msgstr": "Nằm sâu trong lòng căn cứ, công trình này vẫn trung thành bơm mãi."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PUMPGAS_PUFT.NAME",
+    "msgid": "<link=\"GASPUMP\">Puft Gas Pump</link>",
+    "msgstr": "<link=\"GASPUMP\">Máy bơm khí Puft</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PUMPLIQUID_PUFT.DESC",
+    "msgid": "Pulls liquids in, pumps them out. Or rather, \"pufts\" them out.",
+    "msgstr": "Hút chất lỏng vào rồi bơm ra. Hay đúng hơn là “puft” ra."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_PUMPLIQUID_PUFT.NAME",
+    "msgid": "<link=\"LIQUIDPUMP\">Puft Liquid Pump</link>",
+    "msgstr": "<link=\"LIQUIDPUMP\">Máy bơm chất lỏng Puft</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_HATCH.DESC",
+    "msgid": "Makes even the most rough-and-tumble critters feel special.",
+    "msgstr": "Khiến cả những sinh vật lấm lem, xù xì nhất cũng thấy mình đặc biệt."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_HATCH.NAME",
+    "msgid": "<link=\"RANCHSTATION\">Hatch Grooming Station</link>",
+    "msgstr": "<link=\"RANCHSTATION\">Trạm chải lông Hatch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PIP.DESC",
+    "msgid": "The little Pip plushie keeps critters company while they're getting fussed over.",
+    "msgstr": "Món đồ chơi Pip nhỏ xinh bầu bạn với sinh vật trong lúc chúng được chăm sóc."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PIP.NAME",
+    "msgid": "<link=\"RANCHSTATION\">Pip Grooming Station</link>",
+    "msgstr": "<link=\"RANCHSTATION\">Trạm chải lông Pip</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PUFT.DESC",
+    "msgid": "It's impossible to miss!",
+    "msgstr": "Không thể nào không thấy nó!"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_RANCHERSTATION_PUFT.NAME",
+    "msgid": "<link=\"RANCHSTATION\">Puft Grooming Station</link>",
+    "msgstr": "<link=\"RANCHSTATION\">Trạm chải lông Puft</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_ROCKREFINERY_HATCH.DESC",
+    "msgid": "It just can't get enough of that cronchy cronch.",
+    "msgstr": "Nó không bao giờ ngán món giòn rụm đó."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_ROCKREFINERY_HATCH.NAME",
+    "msgid": "<link=\"ROCKCRUSHER\">Hatch Rock Crusher</link>",
+    "msgstr": "<link=\"ROCKCRUSHER\">Máy nghiền đá Hatch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_SHOES_SCOUT_SCUM.DESC",
+    "msgid": "Sturdy boots paired with warm, machine-knitted crew socks.",
+    "msgstr": "Đôi ủng chắc chắn đi cùng tất len ấm được dệt bằng máy."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_SHOES_SCOUT_SCUM.NAME",
+    "msgid": "Lace-up Boots",
+    "msgstr": "Ủng buộc dây"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_SHORTS_SCOUT_HATCHSTONE.DESC",
+    "msgid": "A comfy pair of shorts perfectly suited for animal husbandry work.",
+    "msgstr": "Quần short êm ái, hoàn hảo cho công việc chăn nuôi."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_SHORTS_SCOUT_HATCHSTONE.NAME",
+    "msgid": "Ranger Shorts",
+    "msgstr": "Quần short kiểm lâm"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_STANDARD_SCOUT_OUTFIT.NAME",
+    "msgid": "Ranger Outfit",
+    "msgstr": "Bộ đồ kiểm lâm"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_HATCH_C2.DESC",
+    "msgid": "The purple patches soldered onto its exterior reinforce the structure in illogical areas.",
+    "msgstr": "Những mảng tím hàn bên ngoài gia cố kết cấu ở những chỗ chẳng theo logic nào."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_HATCH_C2.NAME",
+    "msgid": "<link=\"STORAGELOCKER\">Hatch Storage Bin</link>",
+    "msgstr": "<link=\"STORAGELOCKER\">Thùng chứa đồ Hatch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PIP_C2.DESC",
+    "msgid": "Storing items here feels like feeding a small, sentient tree.",
+    "msgstr": "Cất đồ ở đây có cảm giác như đang cho một cái cây nhỏ biết suy nghĩ ăn."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PIP_C2.NAME",
+    "msgid": "<link=\"STORAGELOCKER\">Pip Storage Bin</link>",
+    "msgstr": "<link=\"STORAGELOCKER\">Thùng chứa đồ Pip</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PUFT_C2.DESC",
+    "msgid": "It has a permanently grumpy expression, no matter what gets stored inside.",
+    "msgstr": "Dù cất gì bên trong, nó vẫn giữ vẻ cau có vĩnh viễn."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_STORAGELOCKER_PUFT_C2.NAME",
+    "msgid": "<link=\"STORAGELOCKER\">Puft Storage Bin</link>",
+    "msgstr": "<link=\"STORAGELOCKER\">Thùng chứa đồ Puft</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_HATCH.DESC",
+    "msgid": "An industrial-grade toilet for Duplicants with serious blockages.",
+    "msgstr": "Nhà vệ sinh cấp công nghiệp cho các đệ bị tắc nghẽn nghiêm trọng."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_HATCH.NAME",
+    "msgid": "<link=\"TOILETFLUSH\">Hatch Lavatory</link>",
+    "msgstr": "<link=\"TOILETFLUSH\">Nhà vệ sinh Hatch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_PUFT.DESC",
+    "msgid": "Why is the toilet paper so...textured?",
+    "msgstr": "Sao giấy vệ sinh lại... sần sùi thế này?"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_TOILETFLUSH_PUFT.NAME",
+    "msgid": "<link=\"FLUSHTOILET\">Puft Lavatory</link>",
+    "msgstr": "<link=\"FLUSHTOILET\">Nhà vệ sinh Puft</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_TOP_SCOUT_HATCHSTONE.DESC",
+    "msgid": "It's paired with a tungsten-fiber neckerchief that can hold the weight of four adult critters in an emergency.",
+    "msgstr": "Nó đi cùng khăn quàng cổ sợi tungsten, có thể chịu sức nặng của 4 sinh vật trưởng thành khi khẩn cấp."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_TOP_SCOUT_HATCHSTONE.NAME",
+    "msgid": "Ranger Shirt",
+    "msgstr": "Áo kiểm lâm"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_VENTGAS_PUFT.DESC",
+    "msgid": "Usually not an exit that workers would enjoy lingering next to.",
+    "msgstr": "Thường chẳng phải lối ra mà công nhân muốn đứng cạnh lâu."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_VENTGAS_PUFT.NAME",
+    "msgid": "<link=\"GASVENT\">Puft Gas Vent</link>",
+    "msgstr": "<link=\"GASVENT\">Van khí Puft</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_VENTLIQUID_PUFT.DESC",
+    "msgid": "It's like a waterpark slide exit for liquids!",
+    "msgstr": "Giống như lối ra của cầu trượt công viên nước dành cho chất lỏng!"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_VENTLIQUID_PUFT.NAME",
+    "msgid": "<link=\"LIQUIDVENT\">Puft Liquid Vent</link>",
+    "msgstr": "<link=\"LIQUIDVENT\">Van chất lỏng Puft</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_HATCH.DESC",
+    "msgid": "An all-over print featuring the Hatch's familiar monochromatic spots.",
+    "msgstr": "Họa tiết phủ kín với những đốm đơn sắc quen thuộc của Hatch."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_HATCH.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Hatchspot</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Hatchspot</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_PIP.DESC",
+    "msgid": "An all-over print that zooms into the leaf-like texture of a Pip's swishy mane.",
+    "msgstr": "Họa tiết phủ kín, phóng lớn bề mặt như lá trên chiếc bờm đung đưa của Pip."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_PIP.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Pipleaf</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Pipleaf</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_PUFT.DESC",
+    "msgid": "Faux-fur walls for the true Puft connoisseur. So fluffy!",
+    "msgstr": "Tường lông giả cho người sành Puft đích thực. Bông xù quá đi!"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_PUFT.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Puftpuff</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Puftpuff</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE.DESC",
+    "msgid": "Undulating lines in alternating shades of slippery algae.",
+    "msgstr": "Những đường uốn lượn với các sắc độ xen kẽ của tảo trơn tuột."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Algae Ripple</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Gợn sóng tảo</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE_TOP.DESC",
+    "msgid": "Warm-hued stones with a small heap of algae in the foreground.",
+    "msgstr": "Đá màu ấm với một đống tảo nhỏ ở tiền cảnh."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_ALGAE_TOP.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Sandstone Algae Ripple</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Gợn sóng tảo sa thạch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_BOTTOM.DESC",
+    "msgid": "A cactus stem firmly planted in a mound of algae.",
+    "msgstr": "Thân cây xương rồng cắm chắc trong một mô đất tảo."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_BOTTOM.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Spiky Base</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Gốc gai</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_CURVE.DESC",
+    "msgid": "A cactus stem that took a 90-degree turn.",
+    "msgstr": "Thân cây xương rồng đã rẽ một góc 90 độ."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_CURVE.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Spiky Curve</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Khúc cong gai</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_MIDDLE.DESC",
+    "msgid": "These arms weren't made for hugging.",
+    "msgstr": "Những nhánh này không sinh ra để ôm."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_MIDDLE.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Spiky Stem</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Thân gai</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_PIP.DESC",
+    "msgid": "A guileless Pip clings to a spiky stem, oblivious to the plant's many spikes.",
+    "msgstr": "Một Pip ngây thơ bám vào thân cây đầy gai, chẳng hay biết cây có bao nhiêu gai."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_PIP.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Spike Climber</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Kẻ leo gai</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP.DESC",
+    "msgid": "The spiky top end of a prickly plant.",
+    "msgstr": "Đầu nhọn của một loài cây gai góc."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Spiky Top</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Ngọn gai</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP_FLOWER.DESC",
+    "msgid": "Is it a symbol of hope blooming in prickly circumstances, or just a cool little plant hat?",
+    "msgstr": "Đó là hy vọng nở hoa giữa nghịch cảnh gai góc, hay chỉ là chiếc mũ cây nhỏ ngầu thôi?"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_CACTUS_TOP_FLOWER.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Spiky Bloom Top</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Ngọn hoa gai</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_GRASS.DESC",
+    "msgid": "A trio of grass blades sprouts from a small heap of algae.",
+    "msgstr": "Ba lá cỏ mọc lên từ một đống tảo nhỏ."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_GRASS.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Grassy Algae</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Tảo cỏ</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_A.DESC",
+    "msgid": "A perpetually hungry critter makes an unexpected entrance.",
+    "msgstr": "Một sinh vật luôn đói bất ngờ xuất hiện."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_A.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Hello, Hatch</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Chào Hatch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_B.DESC",
+    "msgid": "This wallpaper features a critter with perfect posture.",
+    "msgstr": "Hình nền này có một sinh vật với tư thế hoàn hảo."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_B.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Hatch Upright</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Hatch đứng thẳng</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_C.DESC",
+    "msgid": "A toothsome critter at rest.",
+    "msgstr": "Một sinh vật đầy răng đang nghỉ ngơi."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_C.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Hatch Sploot</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Hatch nằm bẹt</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_D.DESC",
+    "msgid": "These little legs are no match for gravity.",
+    "msgstr": "Đôi chân nhỏ này chẳng thể chống lại trọng lực."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_HATCH_D.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Downward Hatch</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Hatch rũ xuống</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_A.DESC",
+    "msgid": "Masterfully hidden, this Pip evades notice entirely.",
+    "msgstr": "Được giấu tài tình, Pip này hoàn toàn tránh được ánh mắt người khác."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_A.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Invisible Pip</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Pip tàng hình</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_B.DESC",
+    "msgid": "A cheerful critter with its four feet firmly planted on the ground...for now.",
+    "msgstr": "Một sinh vật vui vẻ đứng vững trên cả bốn chân... ít nhất là lúc này."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_B.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Grounded Pip</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Pip đứng vững</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_C.DESC",
+    "msgid": "The serenity of a perfectly curled Pip cannot be overstated.",
+    "msgstr": "Sự thanh thản của một Pip cuộn tròn hoàn hảo thật không thể diễn tả hết."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_C.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Sleeping Pip</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Pip đang ngủ</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_E.DESC",
+    "msgid": "A cheerful critter posed against a sandstone-y backdrop.",
+    "msgstr": "Một sinh vật vui vẻ tạo dáng trước phông nền sa thạch."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PIP_E.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Simply Pip</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Pip giản dị</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_A.DESC",
+    "msgid": "A mouth-breathing critter hovers against a sandstone-y backdrop. It has no thoughts.",
+    "msgstr": "Một sinh vật thở bằng miệng lơ lửng trước phông nền sa thạch. Nó chẳng nghĩ gì cả."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_A.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Simply Puft</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Puft giản dị</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_B.DESC",
+    "msgid": "This airborne critter zigged when it should have zagged.",
+    "msgstr": "Sinh vật bay này đã rẽ trái khi đáng ra phải rẽ phải."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_B.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Puft Crash</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Puft va tường</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_C.DESC",
+    "msgid": "This critter's single braincell is on standby right now.",
+    "msgstr": "Tế bào não duy nhất của sinh vật này hiện đang ở chế độ chờ."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_PUFT_C.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Surprised Puft</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Puft kinh ngạc</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_SANDSTONE.DESC",
+    "msgid": "Warm-hued stones dotted with bubbles.",
+    "msgstr": "Đá màu ấm lấm tấm bong bóng."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WALLS_T_SANDSTONE.NAME",
+    "msgid": "<link=\"EXTERIORWALL\">Sandstone Bubbles</link>",
+    "msgstr": "<link=\"EXTERIORWALL\">Bong bóng sa thạch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WASH_BASIN_PIP.DESC",
+    "msgid": "The perfect place to wash up after countless cycles spent working the farm.",
+    "msgstr": "Nơi hoàn hảo để rửa ráy sau vô số ngày làm việc ngoài trang trại."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WASH_BASIN_PIP.NAME",
+    "msgid": "<link=\"WASHBASIN\">Pip Wash Basin</link>",
+    "msgstr": "<link=\"WASHBASIN\">Chậu rửa Pip</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_HATCH.DESC",
+    "msgid": "How clean can one's hands possibly be after washing up here?",
+    "msgstr": "Sau khi rửa ở đây, tay người ta có thể sạch đến mức nào nữa?"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_HATCH.NAME",
+    "msgid": "<link=\"WASHSINK\">Hatch Sink</link>",
+    "msgstr": "<link=\"WASHSINK\">Bồn rửa Hatch</link>"
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_PUFT.DESC",
+    "msgid": "Patting the eyeballs does <i>not</i> help wet hands dry any faster.",
+    "msgstr": "Vỗ vào nhãn cầu <i>không</i> giúp tay ướt khô nhanh hơn đâu."
+  },
+  {
+    "msgctxt": "STRINGS.BLUEPRINTS.PERMIT_WASH_SINK_PUFT.NAME",
+    "msgid": "<link=\"WASHSINK\">Puft Sink</link>",
+    "msgstr": "<link=\"WASHSINK\">Bồn rửa Puft</link>"
+  }
+]
