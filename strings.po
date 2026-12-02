@@ -50293,12 +50293,12 @@ msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.DESCRIPTION"
 msgid ""
 "Edible single-serving plants that my Duplicants can discover by exploring "
 "the world. Forageable plants do not produce seeds, and cannot be farmed."
-msgstr "Các loài cây cho một phần ăn mà các đệ có thể phát hiện khi khám phá thế giới. Cây hái được không tạo hạt giống và không thể trồng trong nông trại."
+msgstr "Các loài cây ăn được, mỗi cây chỉ cho một phần, mà các đệ có thể tìm thấy khi khám phá thế giới. Chúng không tạo hạt giống và không thể trồng trong nông trại."
 
 #. STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.TITLE"
 msgid "<link=\"PLANTCATEGORYFORAGEONLY\">Forageable</link>"
-msgstr "<link=\"PLANTCATEGORYFORAGEONLY\">Có thể hái</link>"
+msgstr "<link=\"PLANTCATEGORYFORAGEONLY\">Cây mọc hoang</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.HOSTILE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.HOSTILE.DESCRIPTION"
