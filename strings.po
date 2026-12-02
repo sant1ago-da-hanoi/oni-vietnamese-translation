@@ -30701,12 +30701,12 @@ msgstr "<link=\"RUSTDEOXIDIZER\">Máy khử gỉ sắt</link>"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.ART_QUALITY
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.ART_QUALITY"
 msgid "Art Quality"
-msgstr "Chất lượng nghệ thuật"
+msgstr "Độ tinh xảo"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.DESC"
 msgid "Sand art is naturally unstable and will eventually collapse."
-msgstr "Nghệ thuật trên cát vốn không ổn định và cuối cùng sẽ sụp đổ."
+msgstr "Tác phẩm cát vốn mong manh, rồi sẽ đến lúc đổ sụp."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.EFFECT"
