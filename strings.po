@@ -75352,7 +75352,7 @@ msgid ""
 msgstr ""
 "Đệ thấy can đảm hơn sau chuyến tàu lượn đầy phấn khích\n"
 "\n"
-"Hoạt động giải trí làm tăng <style=\"KKeyword\">Morale</style> của các đệ"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP_DLC1
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP_DLC1"
@@ -75363,7 +75363,7 @@ msgid ""
 msgstr ""
 "Đệ thấy tỉnh táo sau chuyến \"bay thử\" gần đây\n"
 "\n"
-"Hoạt động giải trí làm tăng <style=\"KKeyword\">Morale</style> của các đệ"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.NAME"
@@ -75395,7 +75395,7 @@ msgid ""
 msgstr ""
 "Đệ vẫn còn lâng lâng sau chuyến đi ở tốc độ tối đa\n"
 "\n"
-"Hoạt động giải trí làm tăng <style=\"KKeyword\">Morale</style> của các đệ"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP_DLC1
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP_DLC1"
@@ -75404,9 +75404,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
-"Chuyến \"bay thử\" ở tốc độ tăng tốc khiến đệ muốn chơi tiếp\n"
+"Chuyến \"bay thử\" ở tốc độ turbo khiến đệ muốn chơi tiếp"
 "\n"
-"Hoạt động giải trí làm tăng <style=\"KKeyword\">Morale</style> của các đệ"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ATEFROZENFOOD.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ATEFROZENFOOD.NAME"
@@ -77670,7 +77670,7 @@ msgid ""
 msgstr ""
 "Đệ thấy vui như đang ở bãi biển sau khi xây tượng cát\n"
 "\n"
-"Hoạt động giải trí làm tăng <style=\"KKeyword\">Morale</style> của các đệ"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.POPPEDEARDRUMS.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.POPPEDEARDRUMS.NAME"
@@ -78737,9 +78737,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
-"Bước chân của đệ trở nên tung tăng sau khi nhún nhảy trên trampoline\n"
+"Bước chân của đệ trở nên tung tăng sau khi nhún nhảy trên bạt lò xo"
 "\n"
-"Hoạt động giải trí làm tăng <style=\"KKeyword\">Morale</style> của các đệ"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.UGLY_CRYING.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.UGLY_CRYING.NAME"
