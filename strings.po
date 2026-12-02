@@ -7764,7 +7764,7 @@ msgstr ""
 #. STRINGS.BUILDING.STATUSITEMS.BREATHINGSTATIONCHARGES.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BREATHINGSTATIONCHARGES.NAME"
 msgid "Breath Charges {Current}/{Max}"
-msgstr ""
+msgstr "Lượt thở {Current}/{Max}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BREATHINGSTATIONCHARGES.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BREATHINGSTATIONCHARGES.TOOLTIP"
@@ -7777,6 +7777,11 @@ msgid ""
 "Charges are automatically refilled via connected <style=\"KKeyword\">Gas "
 "Pipes</style>"
 msgstr ""
+"Công trình này chứa được tối đa {Max} lượt <style=\"KKeyword\">oxy</style>\n"
+"\n"
+"Đang chứa: {Current}/{Max}\n"
+"\n"
+"Các lượt thở được tự động nạp đầy qua <style=\"KKeyword\">ống khí</style> đã nối"
 
 #. STRINGS.BUILDING.STATUSITEMS.BROADCASTEROUTOFRANGE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BROADCASTEROUTOFRANGE.NAME"
@@ -7823,24 +7828,24 @@ msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.BOOST_LIN
 msgid ""
 "\n"
 "    • {BOOST_PROVIDER_NAME}: {BOOST_EFFECT}"
-msgstr ""
+msgstr "\n    • {BOOST_PROVIDER_NAME}: {BOOST_EFFECT}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.COUNT_TEXT
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.COUNT_TEXT"
 msgid "x{COUNT}"
-msgstr ""
+msgstr "x{COUNT}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.NAME"
 msgid "Optimized {COUNT_TEXT}"
-msgstr ""
+msgstr "Đã tối ưu {COUNT_TEXT}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.TOOLTIP"
 msgid ""
 "One or more support buildings are increasing this building's speed:"
 "{BOOSTS_LIST}"
-msgstr ""
+msgstr "Một hoặc nhiều công trình hỗ trợ đang tăng tốc độ của công trình này:{BOOSTS_LIST}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BUILDINGDISABLED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGDISABLED.NAME"
@@ -9288,7 +9293,7 @@ msgstr "Thu vào"
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPECONDENSEDDAMAGED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPECONDENSEDDAMAGED.NAME"
 msgid "Cold Damage"
-msgstr ""
+msgstr "Hư hại do lạnh"
 
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPECONDENSEDDAMAGED.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPECONDENSEDDAMAGED.TOOLTIP"
@@ -9298,6 +9303,9 @@ msgid ""
 "\n"
 "It requires repair"
 msgstr ""
+"<style=\"KKeyword\">Khí</style> trong ống này quá lạnh và đã gây hư hại\n"
+"\n"
+"Ống cần được sửa chữa"
 
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPEEMPTY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPEEMPTY.NAME"
@@ -9312,7 +9320,7 @@ msgstr "Không có <style=\"KKeyword\">khí</style> nào trong đường ống n
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPENETWORKNOSINK.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPENETWORKNOSINK.NAME"
 msgid "Pipe Network Requires Building Intake"
-msgstr ""
+msgstr "Mạng ống cần đầu hút của công trình"
 
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPENETWORKNOSINK.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPENETWORKNOSINK.TOOLTIP"
@@ -9323,6 +9331,10 @@ msgid ""
 "\n"
 "View intakes and outputs in the Ventilation Overlay {Hotkey/Overlay7}"
 msgstr ""
+"Mạng ống này phải nối với <style=\"KKeyword\">đầu hút của công trình</style> hoặc "
+"<style=\"KKeyword\">van</style> thì chất trong ống mới chảy được\n"
+"\n"
+"Xem các đầu hút và đầu ra trong sơ đồ thông khí {Hotkey/Overlay7}"
 
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPEOBSTRUCTED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPEOBSTRUCTED.NAME"
@@ -10097,7 +10109,7 @@ msgstr "Không thể chuyển nhiều hơn nữa"
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEBOILEDDAMAGED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEBOILEDDAMAGED.NAME"
 msgid "Boiling Damage"
-msgstr ""
+msgstr "Hư hại do sôi"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEBOILEDDAMAGED.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEBOILEDDAMAGED.TOOLTIP"
@@ -10107,6 +10119,9 @@ msgid ""
 "\n"
 "It requires repair"
 msgstr ""
+"<style=\"KKeyword\">Chất lỏng</style> trong ống này quá nóng và đã gây hư hại\n"
+"\n"
+"Ống cần được sửa chữa"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEEMPTY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEEMPTY.NAME"
@@ -10121,7 +10136,7 @@ msgstr "Không có <style=\"KKeyword\">chất lỏng</style> nào trong ống"
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEFROZENDAMAGED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEFROZENDAMAGED.NAME"
 msgid "Freezing Damage"
-msgstr ""
+msgstr "Hư hại do đóng băng"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEFROZENDAMAGED.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEFROZENDAMAGED.TOOLTIP"
@@ -10131,11 +10146,14 @@ msgid ""
 "\n"
 "It requires repair"
 msgstr ""
+"<style=\"KKeyword\">Chất lỏng</style> trong ống này quá lạnh và đã gây hư hại\n"
+"\n"
+"Ống cần được sửa chữa"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPENETWORKNOSINK.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPENETWORKNOSINK.NAME"
 msgid "Pipe Network Requires Building Intake"
-msgstr ""
+msgstr "Mạng ống cần đầu hút của công trình"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPENETWORKNOSINK.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPENETWORKNOSINK.TOOLTIP"
@@ -10146,6 +10164,10 @@ msgid ""
 "\n"
 "View intakes and outputs in the Plumbing Overlay {Hotkey/Overlay6}"
 msgstr ""
+"Mạng ống này phải nối với <style=\"KKeyword\">đầu hút của công trình</style> hoặc "
+"<style=\"KKeyword\">van</style> thì chất trong ống mới chảy được\n"
+"\n"
+"Xem các đầu hút và đầu ra trong sơ đồ đường ống {Hotkey/Overlay6}"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEOBSTRUCTED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEOBSTRUCTED.NAME"
@@ -11131,22 +11153,22 @@ msgstr "Công trình cần chất làm mát"
 #. STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDCRITTERS.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDCRITTERS.NAME"
 msgid "No Critters Discovered"
-msgstr ""
+msgstr "Chưa phát hiện sinh vật nào"
 
 #. STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDCRITTERS.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDCRITTERS.TOOLTIP"
 msgid "No eligible critters have been discovered yet"
-msgstr ""
+msgstr "Chưa phát hiện sinh vật phù hợp nào"
 
 #. STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDELEMENTS.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDELEMENTS.NAME"
 msgid "No Elements Discovered"
-msgstr ""
+msgstr "Chưa phát hiện nguyên tố nào"
 
 #. STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDELEMENTS.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDELEMENTS.TOOLTIP"
 msgid "No eligible resource types have been discovered yet"
-msgstr ""
+msgstr "Chưa phát hiện loại tài nguyên phù hợp nào"
 
 #. STRINGS.BUILDING.STATUSITEMS.NOFILTERELEMENTSELECTED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NOFILTERELEMENTSELECTED.NAME"
@@ -11617,7 +11639,7 @@ msgstr ""
 #. STRINGS.BUILDING.STATUSITEMS.OUTPUTPIPEFULL_LAVATORY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.OUTPUTPIPEFULL_LAVATORY.NAME"
 msgid "Output Pipe Full"
-msgstr ""
+msgstr "Ống đầu ra đầy"
 
 #. STRINGS.BUILDING.STATUSITEMS.OUTPUTPIPEFULL_LAVATORY.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.OUTPUTPIPEFULL_LAVATORY.TOOLTIP"
@@ -11627,6 +11649,10 @@ msgid ""
 "\n"
 "Blockage must be cleared before contents can be flushed"
 msgstr ""
+"<style=\"KKeyword\">Nước ô nhiễm</style> dư thừa từ những lần đệ sử dụng đã làm tắc "
+"<style=\"KKeyword\">ống</style> đầu ra này\n"
+"\n"
+"Phải dọn chỗ tắc thì chất trong ống mới xả ra được"
 
 #. STRINGS.BUILDING.STATUSITEMS.OUTPUTTILEBLOCKED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.OUTPUTTILEBLOCKED.NAME"
@@ -11827,7 +11853,7 @@ msgstr "Ống này đang nhận {Contents}"
 #. STRINGS.BUILDING.STATUSITEMS.PIPE.TOOLTIP_EMPTY
 msgctxt "STRINGS.BUILDING.STATUSITEMS.PIPE.TOOLTIP_EMPTY"
 msgid "This pipe is empty"
-msgstr ""
+msgstr "Ống này đang rỗng"
 
 #. STRINGS.BUILDING.STATUSITEMS.PIPECONTENTS.CONTENTS
 msgctxt "STRINGS.BUILDING.STATUSITEMS.PIPECONTENTS.CONTENTS"
@@ -12323,18 +12349,18 @@ msgstr "Tên lửa này đã hết nhiên liệu và không thể di chuyển"
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXLOOKINGSANDY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXLOOKINGSANDY.NAME"
 msgid "Beachy"
-msgstr ""
+msgstr "Không khí biển"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXLOOKINGSANDY.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXLOOKINGSANDY.TOOLTIP"
 msgid ""
 "This sculpture makes Duplicants feel like they're on vacation somewhere nice"
-msgstr ""
+msgstr "Tác phẩm điêu khắc này khiến các đệ có cảm giác đang nghỉ dưỡng ở một nơi tuyệt đẹp"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTURECOLLAPSED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTURECOLLAPSED.NAME"
 msgid "Collapsed Sand Art"
-msgstr ""
+msgstr "Tác phẩm cát đã sụp đổ"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTURECOLLAPSED.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTURECOLLAPSED.TOOLTIP"
@@ -12343,11 +12369,14 @@ msgid ""
 "\n"
 "Duplicants can resculpt it during their downtime"
 msgstr ""
+"Tác phẩm điêu khắc bằng cát này đã khô và sụp đổ\n"
+"\n"
+"Các đệ có thể tạc lại nó trong lúc rảnh"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTUREUNSTABLE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTUREUNSTABLE.NAME"
 msgid "Unstable Sand Art"
-msgstr ""
+msgstr "Tác phẩm cát chưa ổn định"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTUREUNSTABLE.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTUREUNSTABLE.TOOLTIP"
@@ -12356,6 +12385,9 @@ msgid ""
 "\n"
 "It will dry out and collapse in {TIME}"
 msgstr ""
+"Tác phẩm điêu khắc này làm bằng cát ướt\n"
+"\n"
+"Nó sẽ khô và sụp đổ sau {TIME}"
 
 #. STRINGS.BUILDING.STATUSITEMS.SKILL_POINTS_AVAILABLE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SKILL_POINTS_AVAILABLE.NAME"
@@ -12522,12 +12554,12 @@ msgstr "Chọn một công thức để bắt đầu chế tạo"
 #. STRINGS.BUILDING.STATUSITEMS.STEAMTURBINE_ACTIVE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.STEAMTURBINE_ACTIVE.NAME"
 msgid "Active"
-msgstr ""
+msgstr "Hoạt động"
 
 #. STRINGS.BUILDING.STATUSITEMS.STEAMTURBINE_ACTIVE.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.STEAMTURBINE_ACTIVE.TOOLTIP"
 msgid "This turbine is running"
-msgstr ""
+msgstr "Tuabin này đang chạy"
 
 #. STRINGS.BUILDING.STATUSITEMS.STORAGELOCKER.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.STORAGELOCKER.NAME"
@@ -12744,29 +12776,29 @@ msgstr ""
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGACTIVE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGACTIVE.NAME"
 msgid "Buildings optimized: {COUNT}"
-msgstr ""
+msgstr "Công trình đã tối ưu: {COUNT}"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGACTIVE.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGACTIVE.TOOLTIP"
 msgid ""
 "This support building is currently providing the {BOOST_NAME} effect to the "
 "following buildings:{BUILDING_LIST}"
-msgstr ""
+msgstr "Công trình hỗ trợ này đang cung cấp hiệu ứng {BOOST_NAME} cho các công trình sau:{BUILDING_LIST}"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGINACTIVE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGINACTIVE.NAME"
 msgid "Inactive"
-msgstr ""
+msgstr "Không hoạt động"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGINACTIVE.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGINACTIVE.TOOLTIP"
 msgid "This building will resume function once its requirements are met"
-msgstr ""
+msgstr "Công trình này sẽ hoạt động lại khi đáp ứng đủ yêu cầu"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGNORECEPTORS.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGNORECEPTORS.NAME"
 msgid "Idle"
-msgstr ""
+msgstr "Rảnh rỗi"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGNORECEPTORS.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGNORECEPTORS.TOOLTIP"
@@ -12775,6 +12807,9 @@ msgid ""
 "    • No compatible buildings nearby\n"
 "    • Compatible buildings are already optimized by another support building"
 msgstr ""
+"Công trình này đang rảnh vì một trong các lý do sau:\n"
+"    • Không có công trình tương thích nào ở gần\n"
+"    • Các công trình tương thích đã được một công trình hỗ trợ khác tối ưu"
 
 #. STRINGS.BUILDING.STATUSITEMS.SWITCHSTATUSACTIVE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SWITCHSTATUSACTIVE.NAME"
@@ -13004,7 +13039,7 @@ msgstr ""
 #. STRINGS.BUILDING.STATUSITEMS.TRAMPOLINEBOUNCESREMAINING.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.TRAMPOLINEBOUNCESREMAINING.NAME"
 msgid "{BouncesLeft} Visits Remaining"
-msgstr ""
+msgstr "Còn {BouncesLeft} lượt sử dụng"
 
 #. STRINGS.BUILDING.STATUSITEMS.TRAMPOLINEBOUNCESREMAINING.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.TRAMPOLINEBOUNCESREMAINING.TOOLTIP"
@@ -13012,6 +13047,8 @@ msgid ""
 "{BouncesLeft} more Duplicants can enjoy this amenity before its "
 "<style=\"KKeyword\">Rubber</style> surface will require maintenance"
 msgstr ""
+"Còn {BouncesLeft} đệ có thể tận hưởng tiện nghi này trước khi bề mặt "
+"<style=\"KKeyword\">cao su</style> cần bảo trì"
 
 #. STRINGS.BUILDING.STATUSITEMS.TRANSITTUBEENTRANCEWAXREADY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.TRANSITTUBEENTRANCEWAXREADY.NAME"
@@ -13199,6 +13236,11 @@ msgid ""
 "    • Duplicants who spend at least <b>{1}</b> of their ride in Turbo Mode "
 "gain extra <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Công trình này đang hoạt động với mức <style=\"KKeyword\">điện</style> tối đa\n"
+"\n"
+"    • Mức tiêu thụ <style=\"KKeyword\">điện</style>: <b>{0}</b>\n"
+"    • Đệ dành ít nhất <b>{1}</b> chuyến đi ở Chế độ tăng tốc sẽ nhận thêm "
+"<style=\"KKeyword\">tinh thần</style>"
 
 #. STRINGS.BUILDING.STATUSITEMS.UNASSIGNED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.UNASSIGNED.NAME"
