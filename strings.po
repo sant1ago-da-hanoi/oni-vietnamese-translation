@@ -41077,11 +41077,17 @@ msgid ""
 "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> and "
 "<link=\"CRITTERCATEGORYLAND\">Land</link>-based critters.\r\n"
 msgstr ""
+"Những sinh vật lơ lửng hoặc bay khắp thế giới. Phần lớn chúng hiền lành, nhưng một số loài "
+"<link=\"CRITTERCATEGORYHOSTILE\">hung dữ</link> nên cần đặc biệt thận trọng.\n"
+"\n"
+"Khi đánh giá mức độ <link=\"CREATURES::GUIDE::MOOD\">đông đúc</link> của môi trường, chúng "
+"tính cả sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">bay trên không</link> lẫn sinh vật "
+"<link=\"CRITTERCATEGORYLAND\">trên cạn</link>.\r\n"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AIRBORNE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AIRBORNE.TITLE"
 msgid "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.DESCRIPTION"
