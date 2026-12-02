@@ -16799,7 +16799,7 @@ msgid ""
 "\n"
 "Duplicants will not fabricate items unless recipes are queued and "
 "ingredients have been discovered."
-msgstr "Nghiền <link=\"REFINEDCARBON\">Carbon tinh luyện</link> thành <link=\"DIAMOND\">Kim cương</link>, và <link=\"COQUINA\">Coquina</link> thành <link=\"PEARL\">Ngọc trai</link>."
+msgstr "Nghiền <link=\"REFINEDCARBON\">Carbon tinh luyện</link> thành <link=\"DIAMOND\">Kim cương</link>, và <link=\"COQUINA\">đá vỏ sò</link> thành <link=\"PEARL\">Ngọc trai</link>."
 ""
 "Đệ sẽ không chế tạo vật phẩm nếu chưa xếp hàng công thức và phát hiện đủ nguyên liệu."
 
