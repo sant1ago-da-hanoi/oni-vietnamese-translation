@@ -41076,12 +41076,12 @@ msgid ""
 "environment is, they will consider both "
 "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> and "
 "<link=\"CRITTERCATEGORYLAND\">Land</link>-based critters.\r\n"
-msgstr "Các sinh vật bay lơ lửng hoặc di chuyển trên không trong thế giới này. Phần lớn chúng hiền lành, nhưng một số loài <link=\"CRITTERCATEGORYHOSTILE\">hung dữ</link> và cần được tiếp cận hết sức thận trọng.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">chật chội</link> của môi trường, chúng tính cả sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">bay lượn</link> và sinh vật <link=\"CRITTERCATEGORYLAND\">trên cạn</link>.\n"
+msgstr "Các sinh vật lơ lửng hoặc bay khắp thế giới. Phần lớn chúng hiền lành, nhưng một số loài <link=\"CRITTERCATEGORYHOSTILE\">hung dữ</link> và cần được tiếp cận hết sức thận trọng.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính cả sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link> và sinh vật <link=\"CRITTERCATEGORYLAND\">trên cạn</link>.\r\n"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AIRBORNE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AIRBORNE.TITLE"
 msgid "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link>"
-msgstr "<link=\"CRITTERCATEGORYAIRBORNE\">Bay lượn</link>"
+msgstr "<link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.DESCRIPTION"
@@ -41094,7 +41094,7 @@ msgid ""
 "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> and "
 "<link=\"CRITTERCATEGORYLAND\">Land</link>-based critters, and ignore "
 "<link=\"CRITTERCATEGORYAQUATIC\">Aquatic</link> species."
-msgstr "Nhóm sinh vật đa năng có thể sống thoải mái cả trên cạn lẫn trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">chật chội</link> của môi trường, chúng tính sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">bay lượn</link> và <link=\"CRITTERCATEGORYLAND\">trên cạn</link>, nhưng bỏ qua các loài <link=\"CRITTERCATEGORYAQUATIC\">dưới nước</link>."
+msgstr "Nhóm sinh vật đa năng có thể sống thoải mái cả trên cạn lẫn trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link> và <link=\"CRITTERCATEGORYLAND\">trên cạn</link>, nhưng bỏ qua các loài <link=\"CRITTERCATEGORYAQUATIC\">dưới nước</link>."
 
 #. STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.TITLE"
@@ -41111,7 +41111,7 @@ msgid ""
 "When calculating how <link=\"CREATURES::GUIDE::MOOD\">Crowded</link> their "
 "environment is, aquatic critters will consider only their fellow pool "
 "inhabitants."
-msgstr "Các sinh vật tiến hóa để phát triển mạnh trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>. Nếu bị đưa lên cạn, chúng sẽ quẫy đạp cho đến khi tìm được đường trở lại hồ nước.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">chật chội</link> của môi trường, sinh vật dưới nước chỉ tính những cư dân khác trong cùng hồ."
+msgstr "Các sinh vật tiến hóa để phát triển mạnh trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>. Nếu bị đưa lên cạn, chúng sẽ quẫy đạp cho đến khi tìm được đường trở lại hồ nước.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, sinh vật dưới nước chỉ tính những cư dân khác trong cùng hồ."
 
 #. STRINGS.CODEX.CRITTER_TYPES.AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AQUATIC.TITLE"
@@ -41126,7 +41126,7 @@ msgid ""
 "If carnivores feel that their habitat is too "
 "<link=\"CREATURES::GUIDE::MOOD\">Crowded</link>, they will cull excess prey "
 "critters until the population becomes tolerable once more."
-msgstr "Các sinh vật ăn những sinh vật nhỏ hơn trong môi trường sống.\n\nNếu cảm thấy nơi ở quá <link=\"CREATURES::GUIDE::MOOD\">chật chội</link>, sinh vật ăn thịt sẽ loại bớt con mồi cho đến khi số lượng trở lại mức chấp nhận được."
+msgstr "Các sinh vật ăn những sinh vật nhỏ hơn trong môi trường sống.\n\nNếu cảm thấy nơi ở quá <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link>, sinh vật ăn thịt sẽ loại bớt con mồi cho đến khi số lượng trở lại mức chấp nhận được."
 
 #. STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.TITLE"
@@ -41138,12 +41138,12 @@ msgctxt "STRINGS.CODEX.CRITTER_TYPES.CLEANSING.DESCRIPTION"
 msgid ""
 "Critters who eliminate or reduce <link=\"DISEASE\">Germs</link> from certain "
 "elements of their environments."
-msgstr "Các sinh vật loại bỏ hoặc làm giảm <link=\"DISEASE\">mầm bệnh</link> trong một số thành phần của môi trường sống."
+msgstr "Các sinh vật loại bỏ hoặc làm giảm <link=\"DISEASE\">vi khuẩn</link> trong một số thành phần của môi trường sống."
 
 #. STRINGS.CODEX.CRITTER_TYPES.CLEANSING.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CLEANSING.TITLE"
 msgid "<link=\"CRITTERCATEGORYCLEANSING\">Purifying</link>"
-msgstr "<link=\"CRITTERCATEGORYCLEANSING\">Làm sạch</link>"
+msgstr "<link=\"CRITTERCATEGORYCLEANSING\">Thanh lọc</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.DESCRIPTION"
@@ -41155,12 +41155,12 @@ msgid ""
 "\n"
 "Maintaining populations of these critters in the right areas can reduce the "
 "burden of farming or ranching work borne by my Duplicants."
-msgstr "Các sinh vật có tập tính tự nhiên phù hợp với việc trồng trọt và chăn nuôi, nếu được hướng dẫn đúng cách. Một số giúp ấp trứng, số khác gieo <link=\"PLANTS\">hạt giống</link> hoặc thu hoạch <link=\"PLANTCATEGORYMAKESORISFOOD\">nông sản</link>.\n\nDuy trì số lượng các sinh vật này ở đúng nơi có thể giảm bớt khối lượng công việc trồng trọt hoặc chăn nuôi cho các đệ của tôi."
+msgstr "Các sinh vật có tập tính tự nhiên phù hợp với việc trồng trọt và chăn nuôi, nếu được hướng dẫn đúng cách. Một số giúp ấp trứng, số khác gieo <link=\"PLANTS\">hạt giống</link> hoặc thu hoạch <link=\"PLANTCATEGORYMAKESORISFOOD\">cây trồng</link>.\n\nDuy trì số lượng các sinh vật này ở đúng nơi có thể giảm bớt khối lượng công việc trồng trọt hoặc chăn nuôi cho các đệ của tôi."
 
 #. STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.TITLE"
 msgid "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Farm-Friendly</link>"
-msgstr "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Hỗ trợ nông trại</link>"
+msgstr "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Thân thiện với nông trại</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.HOSTILE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.HOSTILE.DESCRIPTION"
@@ -41188,7 +41188,7 @@ msgid ""
 "When calculating how <link=\"CREATURES::GUIDE::MOOD\">Crowded</link> their "
 "environment is, they will consider both <link=\"CRITTERCATEGORYLAND\">Land</"
 "link>-based and <link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> critters."
-msgstr "Sinh vật sống trên cạn có thể sống sót trong thời gian ngắn ở các hồ <link=\"ELEMENTSLIQUID\">nước</link>, cho những <link=\"RANCHING1\">người chăn nuôi</link> tinh mắt cơ hội cứu chúng trước khi chết đuối.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">chật chội</link> của môi trường, chúng tính cả sinh vật <link=\"CRITTERCATEGORYLAND\">trên cạn</link> và <link=\"CRITTERCATEGORYAIRBORNE\">bay lượn</link>."
+msgstr "Sinh vật sống trên cạn có thể sống sót trong thời gian ngắn ở các hồ <link=\"ELEMENTSLIQUID\">nước</link>, cho những <link=\"RANCHING1\">người chăn nuôi</link> tinh mắt cơ hội cứu chúng trước khi chết đuối.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính cả sinh vật <link=\"CRITTERCATEGORYLAND\">trên cạn</link> và <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link>."
 
 #. STRINGS.CODEX.CRITTER_TYPES.LAND.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.LAND.TITLE"
@@ -50227,7 +50227,7 @@ msgid ""
 "Plants that produce <link=\"POLLENGERMS\">Floral Scent</link>, which is "
 "enjoyed by some Duplicants but will cause discomfort for those with the "
 "Allergies trait."
-msgstr "Các loài cây tạo ra <link=\"POLLENGERMS\">hương hoa</link>, được một số đệ yêu thích nhưng gây khó chịu cho những ai có phẩm chất Dị ứng."
+msgstr "Các loài cây tạo ra <link=\"POLLENGERMS\">hương hoa</link>, được một số đệ yêu thích nhưng gây khó chịu cho những ai có đặc điểm Dị ứng."
 
 #. STRINGS.CODEX.PLANT_TYPES.ALLERGEN.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.ALLERGEN.TITLE"
@@ -50268,7 +50268,7 @@ msgid ""
 "<link=\"STRESS\">Stress</link>\n"
 "\n"
 "Only decorative plant seeds can be planted in pots."
-msgstr "Các loài cây đẹp mắt nâng cao <link=\"DECOR\">điểm trang trí</link> trong môi trường, cải thiện <link=\"MORALE\">tinh thần</link> của đệ và giảm <link=\"STRESS\">stress</link>.\n\nChỉ hạt giống cây trang trí mới có thể trồng trong chậu."
+msgstr "Các loài cây đẹp mắt làm tăng <link=\"DECOR\">điểm trang trí</link> trong môi trường, cải thiện <link=\"MORALE\">tinh thần</link> của các đệ và giảm <link=\"STRESS\">căng thẳng</link>.\n\nChỉ hạt giống cây trang trí mới có thể trồng trong chậu."
 
 #. STRINGS.CODEX.PLANT_TYPES.DECORATIVE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.DECORATIVE.TITLE"
@@ -50281,7 +50281,7 @@ msgid ""
 "Plants that produce seeds which can be planted in <link=\"FARMTILE\">Farm "
 "Tiles</link> or other eligible <link=\"GROUPFARMBUILDING\">farm buildings</"
 "link> by Duplicants or <link=\"SQUIRRELSPECIES\">Pips</link>."
-msgstr "Các loài cây tạo ra hạt giống mà đệ hoặc <link=\"SQUIRRELSPECIES\">Pip</link> có thể trồng trong <link=\"FARMTILE\">Ô trồng trọt</link> hoặc các <link=\"GROUPFARMBUILDING\">công trình nông trại</link> phù hợp khác."
+msgstr "Các loài cây tạo ra hạt giống để các đệ hoặc <link=\"SQUIRRELSPECIES\">Pip</link> trồng trong <link=\"FARMTILE\">ô trồng trọt</link> hoặc các <link=\"GROUPFARMBUILDING\">công trình nông trại</link> phù hợp khác."
 
 #. STRINGS.CODEX.PLANT_TYPES.FARMABLE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FARMABLE.TITLE"
@@ -50293,7 +50293,7 @@ msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.DESCRIPTION"
 msgid ""
 "Edible single-serving plants that my Duplicants can discover by exploring "
 "the world. Forageable plants do not produce seeds, and cannot be farmed."
-msgstr "Các loài cây cho một phần ăn mà các đệ của tôi có thể phát hiện khi khám phá thế giới. Cây hái được không tạo hạt giống và không thể trồng trong nông trại."
+msgstr "Các loài cây cho một phần ăn mà các đệ có thể phát hiện khi khám phá thế giới. Cây hái được không tạo hạt giống và không thể trồng trong nông trại."
 
 #. STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.TITLE"
@@ -50305,7 +50305,7 @@ msgctxt "STRINGS.CODEX.PLANT_TYPES.HOSTILE.DESCRIPTION"
 msgid ""
 "Plants that pose a danger to my Duplicants. They are valuable to my colony, "
 "but should be approached with caution."
-msgstr "Các loài cây gây nguy hiểm cho các đệ của tôi. Chúng có giá trị với căn cứ, nhưng cần được tiếp cận thận trọng."
+msgstr "Các loài cây gây nguy hiểm cho các đệ. Chúng có giá trị với thuộc địa, nhưng cần được tiếp cận thận trọng."
 
 #. STRINGS.CODEX.PLANT_TYPES.HOSTILE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.HOSTILE.TITLE"
@@ -50329,7 +50329,7 @@ msgctxt "STRINGS.CODEX.PLANT_TYPES.LARGE.DESCRIPTION"
 msgid ""
 "Plants that are too large for standard-sized farming tiles. They must be "
 "planted in <link=\"WIDEFARMTILE\">Wide Hydroponic Farm</link> instead."
-msgstr "Các loài cây quá lớn so với ô trồng trọt tiêu chuẩn. Thay vào đó, chúng phải được trồng trong <link=\"WIDEFARMTILE\">Nông trại thủy canh rộng</link>."
+msgstr "Các loài cây quá lớn so với ô trồng trọt tiêu chuẩn. Thay vào đó, chúng phải được trồng trong <link=\"WIDEFARMTILE\">nông trại thủy canh rộng</link>."
 
 #. STRINGS.CODEX.PLANT_TYPES.LARGE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LARGE.TITLE"
@@ -50341,7 +50341,7 @@ msgctxt "STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.DESCRIPTION"
 msgid ""
 "Plants that can be harvested for <link=\"FOOD\">Food</link>, supplying "
 "essential calories for my growing colony."
-msgstr "Các loài cây có thể thu hoạch để lấy <link=\"FOOD\">thức ăn</link>, cung cấp lượng calo thiết yếu cho căn cứ đang phát triển của tôi."
+msgstr "Các loài cây có thể thu hoạch để lấy <link=\"FOOD\">thức ăn</link>, cung cấp lượng calo thiết yếu cho thuộc địa đang phát triển."
 
 #. STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.TITLE"
@@ -50366,7 +50366,7 @@ msgctxt "STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.DESCRIPTION"
 msgid ""
 "Plants that grow down from the ceiling, grow up walls and across ceilings, "
 "or cling to backwalls."
-msgstr "Các loài cây mọc rủ từ trần, mọc lên tường và bò dọc trần, hoặc bám vào tường nền."
+msgstr "Các loài cây mọc rủ từ trần, mọc lên tường và bò dọc theo trần, hoặc bám vào tường nền."
 
 #. STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.TITLE"
@@ -52010,7 +52010,7 @@ msgid ""
 "when built side-by-side with others of the same type.\n"
 "\n"
 "Once built, support buildings function independently."
-msgstr "Công trình hỗ trợ là các công cụ tối ưu hóa tốc độ làm việc cho những công trình phù hợp nằm trong phạm vi và tầm nhìn. Một số công trình có hiệu ứng cộng dồn khi được xây cạnh các công trình cùng loại.\n\nSau khi xây xong, công trình hỗ trợ hoạt động độc lập."
+msgstr "Công trình hỗ trợ là các công cụ tối ưu hóa tốc độ làm việc của những công trình phù hợp nằm trong phạm vi và tầm nhìn. Một số công trình có hiệu ứng cộng dồn khi được xây cạnh các công trình cùng loại.\n\nSau khi xây xong, công trình hỗ trợ hoạt động độc lập."
 
 #. STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.FLAVOUR
 msgctxt "STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.FLAVOUR"
