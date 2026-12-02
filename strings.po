@@ -50286,7 +50286,7 @@ msgstr "Các loài cây tạo ra hạt giống để các đệ hoặc <link=\"S
 #. STRINGS.CODEX.PLANT_TYPES.FARMABLE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FARMABLE.TITLE"
 msgid "<link=\"PLANTCATEGORYFARMABLE\">Farmable</link>"
-msgstr "<link=\"PLANTCATEGORYFARMABLE\">Có thể trồng</link>"
+msgstr "<link=\"PLANTCATEGORYFARMABLE\">Cây trồng được</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.DESCRIPTION"
