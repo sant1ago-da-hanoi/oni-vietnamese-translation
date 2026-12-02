@@ -14195,9 +14195,9 @@ msgid ""
 "Improves Duplicant <link=\"SPACENAVIGATION\">Piloting</link> ability, and "
 "increases <link=\"MORALE\">Morale</link>."
 msgstr ""
-"Phải được nối với nguồn <link=\"POWER\">Điện</link>."
-""
-"Cải thiện khả năng <link=\"SPACENAVIGATION\">Điều khiển tàu</link> của đệ và tăng <link=\"MORALE\">Tinh thần</link>."
+"Phải nối với nguồn <link=\"POWER\">điện</link>.\n"
+"\n"
+"Cải thiện khả năng <link=\"SPACENAVIGATION\">điều khiển tàu</link> của đệ và tăng <link=\"MORALE\">tinh thần</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL"
@@ -19232,7 +19232,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.FORGETOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.FORGETOOLS.NAME"
 msgid "<link=\"FORGETOOLS\">Forge Tools</link>"
-msgstr "<link=\"FORGETOOLS\">Dụng cụ rèn</link>"
+msgstr "<link=\"FORGETOOLS\">Bộ dụng cụ rèn</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.FOSSILDIG.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.FOSSILDIG.DESC"
@@ -21809,7 +21809,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.NAME"
 msgid "<link=\"KITCHENTOOLS\">Cooking Tools</link>"
-msgstr "<link=\"KITCHENTOOLS\">Dụng cụ nấu ăn</link>"
+msgstr "<link=\"KITCHENTOOLS\">Bộ dụng cụ nấu ăn</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.LADDER.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.LADDER.DESC"
@@ -29827,8 +29827,8 @@ msgid ""
 "\n"
 "This building does not require Duplicant operation."
 msgstr ""
-"Tăng nhẹ tốc độ <link=\"RESEARCH\">Nghiên cứu</link> tại các công trình tương thích."
-""
+"Tăng nhẹ tốc độ <link=\"RESEARCH\">nghiên cứu</link> tại các công trình tương thích.\n"
+"\n"
 "Công trình này không cần đệ vận hành."
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.EFFECT_RESEARCH
@@ -29846,7 +29846,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.NAME"
 msgid "<link=\"RESEARCHARCHIVES\">Study Tools</link>"
-msgstr "<link=\"RESEARCHARCHIVES\">Dụng cụ học tập</link>"
+msgstr "<link=\"RESEARCHARCHIVES\">Bộ dụng cụ học tập</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHCENTER.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHCENTER.DESC"
@@ -30717,8 +30717,8 @@ msgid ""
 "\n"
 "No artistic skill is required."
 msgstr ""
-"Cho phép đệ tận hưởng một buổi chơi giúp tăng <link=\"MORALE\">Tinh thần</link> trong giờ nghỉ."
-""
+"Cho phép đệ tận hưởng một buổi chơi giúp tăng <link=\"MORALE\">tinh thần</link> trong giờ nghỉ.\n"
+"\n"
 "Không cần kỹ năng nghệ thuật."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.DESC
@@ -30726,11 +30726,11 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.DESC
 msgid "It has the strength of a billion billion tiny grains of sand."
 msgstr "Nó có sức mạnh của một tỷ tỷ hạt cát li ti."
 
+
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME"
 msgid "Fortress of Sanditude"
-msgstr "Pháo đài Cátitude"
-
+msgstr "Pháo đài Cát-titude"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC"
 msgid "Its twin turrets are taller than the Duplicant who built them."
@@ -33382,11 +33382,9 @@ msgid ""
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
 msgstr ""
-"Phân phối <link=\"MILK\">sữa</link> tới <link=\"CREATURES\">sinh vật</link> "
-"thủy sinh.\n"
+"Phân phối <link=\"MILK\">Brackene</link> tới <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
 "\n"
-"Uống từ đài phun giúp cải thiện đáng kể tâm trạng <link=\"CREATURES\">sinh "
-"vật</link>."
+"Việc tiếp cận vòi phun cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.EFFECT_DLC5
 msgctxt "STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.EFFECT_DLC5"
@@ -33397,8 +33395,8 @@ msgid ""
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
 msgstr ""
-"Phân phối <link=\"MILK\">Brackene</link> hoặc <link=\"INK\">Mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh."
-""
+"Phân phối <link=\"MILK\">Brackene</link> hoặc <link=\"INK\">mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
+"\n"
 "Việc tiếp cận vòi phun cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.NAME
@@ -34421,7 +34419,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.NAME"
 msgid "<link=\"WORKSHOPTOOLS\">Workshop Tools</link>"
-msgstr "<link=\"WORKSHOPTOOLS\">Dụng cụ xưởng</link>"
+msgstr "<link=\"WORKSHOPTOOLS\">Bộ dụng cụ xưởng</link>"
 
 #. STRINGS.BUILDINGS.REPAIRABLE.DISABLE_AUTOREPAIR.NAME
 msgctxt "STRINGS.BUILDINGS.REPAIRABLE.DISABLE_AUTOREPAIR.NAME"
