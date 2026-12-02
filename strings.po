@@ -66299,14 +66299,14 @@ msgid ""
 "\n"
 "In time it will mature into a fully grown<link=\"SQUIRREL\">Merpip</link>."
 msgstr ""
-"Một chú Mipsqueak ướt sũng.\n"
+"Một chú Pip thủy sinh con ướt sũng.\n"
 "\n"
 "Lớn lên, nó sẽ trở thành <link=\"SQUIRREL\">Pip thủy sinh</link>."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME"
 msgid "<link=\"SQUIRREL\">Mipsqueak</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Pip thủy sinh con</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.DESC"
