@@ -104515,7 +104515,7 @@ msgstr "Cao su"
 #. STRINGS.MISC.TAGS.SAND
 msgctxt "STRINGS.MISC.TAGS.SAND"
 msgid "Sand"
-msgstr ""
+msgstr "Cát"
 
 #. STRINGS.MISC.TAGS.SEED
 msgctxt "STRINGS.MISC.TAGS.SEED"
@@ -104686,7 +104686,7 @@ msgstr ""
 #. STRINGS.MISC.TUTORIAL.DONT_SHOW_AGAIN_TOOLTIP
 msgctxt "STRINGS.MISC.TUTORIAL.DONT_SHOW_AGAIN_TOOLTIP"
 msgid "Modify this in game settings"
-msgstr ""
+msgstr "Thay đổi mục này trong phần cài đặt trò chơi"
 
 #. STRINGS.NAMEGEN.COLONY.ADJECTIVE.ACIDIC
 msgctxt "STRINGS.NAMEGEN.COLONY.ADJECTIVE.ACIDIC"
