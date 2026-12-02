@@ -56948,14 +56948,14 @@ msgstr "Túi gai"
 #. STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER1"
 msgid "<smallcaps>Pictured: \"Merpip\" Pip variant</smallcaps>"
-msgstr "<smallcaps>Trong hình: biến thể Pip \"Merpip\"</smallcaps>"
+msgstr "<smallcaps>Trong hình: biến thể Pip \"Pip thủy sinh\"</smallcaps>"
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER2
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER2"
 msgid ""
 "Merpips are skilled swimmers with poweful tails that enable them to navigate "
 "liquid environments in search of aquatic seeds to bury."
-msgstr "Merpip là những tay bơi cừ khôi, có chiếc đuôi mạnh mẽ giúp chúng di chuyển trong môi trường nước để tìm và vùi hạt giống thủy sinh."
+msgstr "Pip thủy sinh là những tay bơi cừ khôi, có chiếc đuôi mạnh mẽ giúp chúng di chuyển trong môi trường nước để tìm và vùi hạt giống thủy sinh."
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.SUBTITLE
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.SUBTITLE"
@@ -56965,7 +56965,7 @@ msgstr "Hình thái sinh vật"
 #. STRINGS.CODEX.VARIANT_AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.TITLE"
 msgid "Merpip"
-msgstr "Merpip"
+msgstr "Pip thủy sinh"
 
 #. STRINGS.CODEX.VARIANT_DELICACY.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.VARIANT_DELICACY.BODY.CONTAINER1"
@@ -66299,6 +66299,9 @@ msgid ""
 "\n"
 "In time it will mature into a fully grown<link=\"SQUIRREL\">Merpip</link>."
 msgstr ""
+"Một chú Mipsqueak ướt sũng.\n"
+"\n"
+"Lớn lên, nó sẽ trở thành <link=\"SQUIRREL\">Pip thủy sinh</link>."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME"
@@ -66316,16 +66319,21 @@ msgid ""
 "<link=\"ELEMENTSLIQUID\">Liquid</link> environments whenever they can find a "
 "suitable area with enough space."
 msgstr ""
+"Pip thủy sinh là loài sinh vật dưới nước không hung dữ, sống nhờ "
+"<link=\"CAVIAR\">trứng cá</link> và <link=\"CRITTERCATEGORYMOLTING\">da sinh vật</link>.\n"
+"\n"
+"Chúng thường chôn <link=\"PLANTS\">hạt giống</link> cây thủy sinh trong "
+"môi trường <link=\"ELEMENTSLIQUID\">chất lỏng</link> khi tìm được nơi đủ rộng."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.EGG_NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.EGG_NAME"
 msgid "<link=\"SQUIRREL\">Merpip Egg</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Trứng Pip thủy sinh</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.NAME"
 msgid "<link=\"SQUIRREL\">Merpip</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Pip thủy sinh</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.SUBTITLE
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.SUBTITLE"
