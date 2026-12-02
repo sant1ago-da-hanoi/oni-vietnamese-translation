@@ -41118,12 +41118,12 @@ msgid ""
 "environment is, they will consider both "
 "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> and "
 "<link=\"CRITTERCATEGORYLAND\">Land</link>-based critters.\r\n"
-msgstr ""
+msgstr "Các sinh vật lơ lửng hoặc bay khắp thế giới. Phần lớn chúng hiền lành, nhưng một số loài <link=\"CRITTERCATEGORYHOSTILE\">hung dữ</link> và cần được tiếp cận hết sức thận trọng.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính cả sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link> và sinh vật <link=\"CRITTERCATEGORYLAND\">trên cạn</link>.\r\n"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AIRBORNE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AIRBORNE.TITLE"
 msgid "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.DESCRIPTION"
@@ -41136,12 +41136,12 @@ msgid ""
 "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> and "
 "<link=\"CRITTERCATEGORYLAND\">Land</link>-based critters, and ignore "
 "<link=\"CRITTERCATEGORYAQUATIC\">Aquatic</link> species."
-msgstr ""
+msgstr "Nhóm sinh vật đa năng có thể sống thoải mái cả trên cạn lẫn trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link> và <link=\"CRITTERCATEGORYLAND\">trên cạn</link>, nhưng bỏ qua các loài <link=\"CRITTERCATEGORYAQUATIC\">dưới nước</link>."
 
 #. STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.TITLE"
 msgid "<link=\"CRITTERCATEGORYAMPHIBIOUS\">Amphibious</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYAMPHIBIOUS\">Lưỡng cư</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AQUATIC.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AQUATIC.DESCRIPTION"
@@ -41153,12 +41153,12 @@ msgid ""
 "When calculating how <link=\"CREATURES::GUIDE::MOOD\">Crowded</link> their "
 "environment is, aquatic critters will consider only their fellow pool "
 "inhabitants."
-msgstr ""
+msgstr "Các sinh vật tiến hóa để phát triển mạnh trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>. Nếu bị đưa lên cạn, chúng sẽ quẫy đạp cho đến khi tìm được đường trở lại hồ nước.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, sinh vật dưới nước chỉ tính những sinh vật khác cùng sống trong hồ."
 
 #. STRINGS.CODEX.CRITTER_TYPES.AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AQUATIC.TITLE"
 msgid "<link=\"CRITTERCATEGORYAQUATIC\">Aquatic</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYAQUATIC\">Dưới nước</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.DESCRIPTION"
@@ -41168,24 +41168,24 @@ msgid ""
 "If carnivores feel that their habitat is too "
 "<link=\"CREATURES::GUIDE::MOOD\">Crowded</link>, they will cull excess prey "
 "critters until the population becomes tolerable once more."
-msgstr ""
+msgstr "Các sinh vật ăn những sinh vật nhỏ hơn trong môi trường sống.\n\nNếu cảm thấy nơi ở quá <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link>, sinh vật ăn thịt sẽ loại bớt con mồi cho đến khi số lượng trở lại mức chấp nhận được."
 
 #. STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.TITLE"
 msgid "<link=\"CRITTERCATEGORYCARNIVORE\">Carnivores</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYCARNIVORE\">Ăn thịt</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.CLEANSING.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CLEANSING.DESCRIPTION"
 msgid ""
 "Critters who eliminate or reduce <link=\"DISEASE\">Germs</link> from certain "
 "elements of their environments."
-msgstr ""
+msgstr "Các sinh vật loại bỏ hoặc làm giảm <link=\"DISEASE\">vi khuẩn</link> trong một số thành phần của môi trường sống."
 
 #. STRINGS.CODEX.CRITTER_TYPES.CLEANSING.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CLEANSING.TITLE"
 msgid "<link=\"CRITTERCATEGORYCLEANSING\">Purifying</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYCLEANSING\">Thanh lọc</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.DESCRIPTION"
@@ -41197,12 +41197,12 @@ msgid ""
 "\n"
 "Maintaining populations of these critters in the right areas can reduce the "
 "burden of farming or ranching work borne by my Duplicants."
-msgstr ""
+msgstr "Các sinh vật có tập tính tự nhiên phù hợp với việc trồng trọt và chăn nuôi, nếu được hướng dẫn đúng cách. Một số giúp ấp trứng, số khác gieo <link=\"PLANTS\">hạt giống</link> hoặc thu hoạch <link=\"PLANTCATEGORYMAKESORISFOOD\">cây trồng</link>.\n\nDuy trì số lượng các sinh vật này ở đúng nơi có thể giảm bớt khối lượng công việc trồng trọt hoặc chăn nuôi cho các đệ của tôi."
 
 #. STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.TITLE"
 msgid "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Farm-Friendly</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Bạn của nhà nông</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.HOSTILE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.HOSTILE.DESCRIPTION"
@@ -41212,12 +41212,12 @@ msgid ""
 "\n"
 "Other critters become dangerous only when their eggs are nearby, triggering "
 "their protective instincts."
-msgstr ""
+msgstr "Một số loài vốn hung dữ với đệ và các sinh vật sống khác, nên luôn phải được tiếp cận thận trọng.\n\nNhững sinh vật khác chỉ trở nên nguy hiểm khi trứng của chúng ở gần, khơi dậy bản năng bảo vệ."
 
 #. STRINGS.CODEX.CRITTER_TYPES.HOSTILE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.HOSTILE.TITLE"
 msgid "<link=\"CRITTERCATEGORYHOSTILE\">Hostile</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYHOSTILE\">Hung dữ</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.LAND.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.LAND.DESCRIPTION"
@@ -41230,12 +41230,12 @@ msgid ""
 "When calculating how <link=\"CREATURES::GUIDE::MOOD\">Crowded</link> their "
 "environment is, they will consider both <link=\"CRITTERCATEGORYLAND\">Land</"
 "link>-based and <link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> critters."
-msgstr ""
+msgstr "Sinh vật sống trên cạn có thể sống sót trong thời gian ngắn ở các hồ <link=\"ELEMENTSLIQUID\">nước</link>, cho những <link=\"RANCHING1\">người chăn nuôi</link> tinh mắt cơ hội cứu chúng trước khi chết đuối.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính cả sinh vật <link=\"CRITTERCATEGORYLAND\">trên cạn</link> và <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link>."
 
 #. STRINGS.CODEX.CRITTER_TYPES.LAND.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.LAND.TITLE"
 msgid "<link=\"CRITTERCATEGORYLAND\">Land</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYLAND\">Trên cạn</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION"
@@ -41245,7 +41245,7 @@ msgid ""
 "\n"
 "Particular foods or environments may be required in order to encourage "
 "replenishment of the critter's resources."
-msgstr ""
+msgstr "Sinh vật cho ra các tài nguyên <link=\"ELEMENTSLIQUID\">chất lỏng</link>, có thể vắt tại <link=\"MILKINGSTATION\">Trạm vắt sữa</link>.\n\nĐể chúng hồi phục tài nguyên, có thể cần cho chúng ăn những loại thức ăn nhất định hoặc đưa chúng vào môi trường phù hợp."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION_DLC5
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION_DLC5"
@@ -41256,12 +41256,12 @@ msgid ""
 "\n"
 "Particular foods or environments may be required in order to encourage "
 "replenishment of the critter's resources."
-msgstr ""
+msgstr "Sinh vật cho ra các tài nguyên <link=\"ELEMENTSLIQUID\">chất lỏng</link>, có thể vắt tại <link=\"MILKINGSTATION\">Trạm vắt sữa</link> hoặc <link=\"UNDERWATERMILKINGSTATION\">Trạm vắt sữa thủy sinh</link>.\n\nĐể chúng hồi phục tài nguyên, có thể cần cho chúng ăn những loại thức ăn nhất định hoặc đưa chúng vào môi trường phù hợp."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MILKABLE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MILKABLE.TITLE"
 msgid "<link=\"CRITTERCATEGORYMILKABLE\">Milkable</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYMILKABLE\">Có thể vắt sữa</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.MOLTING.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MOLTING.DESCRIPTION"
@@ -41269,12 +41269,12 @@ msgid ""
 "Critters who regularly shed their exoskeletons. These molted objects can be "
 "retrieved by my Duplicants and processed into useful "
 "<link=\"ELEMENTSSOLID\">Solid</link> materials."
-msgstr ""
+msgstr "Các sinh vật thường xuyên lột xác. Đệ có thể thu nhặt lớp vỏ chúng bỏ lại rồi xử lý thành các vật liệu <link=\"ELEMENTSSOLID\">rắn</link> hữu ích."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MOLTING.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MOLTING.TITLE"
 msgid "<link=\"CRITTERCATEGORYMOLTING\">Molting</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYMOLTING\">Lột xác</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.POLLINATOR.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.POLLINATOR.DESCRIPTION"
@@ -41282,12 +41282,12 @@ msgid ""
 "Critters who instinctively tend to <link=\"PLANTS\">Plants</link> and help "
 "them grow faster. Some pollinators have strong bonds with specific types of "
 "plants, while others have a broader interest."
-msgstr ""
+msgstr "Các sinh vật theo bản năng chăm sóc <link=\"PLANTS\">cây</link> và giúp cây lớn nhanh hơn. Một số loài thụ phấn gắn bó mạnh mẽ với một số loại cây, trong khi những loài khác quan tâm đến nhiều loại cây hơn."
 
 #. STRINGS.CODEX.CRITTER_TYPES.POLLINATOR.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.POLLINATOR.TITLE"
 msgid "<link=\"CRITTERCATEGORYPOLLINATOR\">Pollinators</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYPOLLINATOR\">Thụ phấn</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.PRODUCES_LIGHT.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.PRODUCES_LIGHT.DESCRIPTION"
@@ -41297,24 +41297,24 @@ msgid ""
 "\n"
 "These bright critters may also fulfil some <link=\"PLANTS\">Plants'</link> "
 "light requirements for growth."
-msgstr ""
+msgstr "Các sinh vật tạo ra <link=\"LIGHT\">ánh sáng</link>, cải thiện <link=\"MORALE\">tinh thần</link> của các đệ và giúp họ làm việc nhanh hơn.\n\nNhững sinh vật phát sáng này cũng có thể đáp ứng một phần nhu cầu ánh sáng để <link=\"PLANTS\">cây</link> phát triển."
 
 #. STRINGS.CODEX.CRITTER_TYPES.PRODUCES_LIGHT.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.PRODUCES_LIGHT.TITLE"
 msgid "<link=\"CRITTERCATEGORYLIGHTPRODUCING\">Light-Producing</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYLIGHTPRODUCING\">Phát sáng</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.PRODUCES_OXYGEN.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.PRODUCES_OXYGEN.DESCRIPTION"
 msgid ""
 "Critters who release <link=\"OXYGEN\">Oxygen</link> into their environments, "
 "creating pockets of breathable air for my Duplicants."
-msgstr ""
+msgstr "Các sinh vật thải <link=\"OXYGEN\">oxy</link> vào môi trường, tạo ra những túi không khí có thể hít thở cho các đệ của tôi."
 
 #. STRINGS.CODEX.CRITTER_TYPES.PRODUCES_OXYGEN.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.PRODUCES_OXYGEN.TITLE"
 msgid "<link=\"CRITTERCATEGORYOXYGENPRODUCING\">Oxygen-Producing</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYOXYGENPRODUCING\">Tạo oxy</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.DESCRIPTION"
@@ -41325,7 +41325,7 @@ msgid ""
 "\n"
 "Particular <link=\"FOOD\">Foods</link> or environments may be required in "
 "order to encourage regrowth."
-msgstr ""
+msgstr "Các sinh vật tạo ra vật liệu <link=\"ELEMENTSSOLID\">rắn</link>, có thể thường xuyên thu hoạch tại <link=\"SHEARINGSTATION\">Trạm xén lông</link>.\n\nCó thể cần cho chúng ăn <link=\"FOOD\">thức ăn</link> đặc biệt hoặc đưa chúng vào môi trường phù hợp để khuyến khích vật liệu mọc lại."
 
 #. STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.DESCRIPTION_DLC5
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.DESCRIPTION_DLC5"
@@ -41337,17 +41337,17 @@ msgid ""
 "\n"
 "Particular <link=\"FOOD\">Foods</link> or environments may be required in "
 "order to encourage regrowth. "
-msgstr ""
+msgstr "Các sinh vật tạo ra vật liệu <link=\"ELEMENTSSOLID\">rắn</link>, có thể thường xuyên thu hoạch tại <link=\"SHEARINGSTATION\">Trạm xén lông</link> hoặc <link=\"UNDERWATERSHEARINGSTATION\">Trạm xén lông dưới nước</link>.\n\nCó thể cần cho chúng ăn <link=\"FOOD\">thức ăn</link> đặc biệt hoặc đưa chúng vào môi trường phù hợp để khuyến khích vật liệu mọc lại."
 
 #. STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.TITLE"
 msgid "<link=\"CRITTERCATEGORYSHEARABLE\">Shearable</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYSHEARABLE\">Có thể xén</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.TITLE"
 msgid "<link=\"CREATURES::TYPES\">Critters by Type</link>"
-msgstr ""
+msgstr "<link=\"CREATURES::TYPES\">Sinh vật theo loại</link>"
 
 #. STRINGS.CODEX.CRITTERDELIVERY.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.CRITTERDELIVERY.BODY.CONTAINER1"
@@ -43919,7 +43919,7 @@ msgstr "Thành phần nấu ăn"
 #. STRINGS.CODEX.HEADERS.REFERENCES
 msgctxt "STRINGS.CODEX.HEADERS.REFERENCES"
 msgid "Reference Materials"
-msgstr ""
+msgstr "Tài liệu tham khảo"
 
 #. STRINGS.CODEX.HEADERS.ROLE_PERKS
 msgctxt "STRINGS.CODEX.HEADERS.ROLE_PERKS"
@@ -50269,24 +50269,24 @@ msgid ""
 "Plants that produce <link=\"POLLENGERMS\">Floral Scent</link>, which is "
 "enjoyed by some Duplicants but will cause discomfort for those with the "
 "Allergies trait."
-msgstr ""
+msgstr "Các loài cây tạo ra <link=\"POLLENGERMS\">hương hoa</link>, được một số đệ yêu thích nhưng gây khó chịu cho những ai có đặc điểm Dị ứng."
 
 #. STRINGS.CODEX.PLANT_TYPES.ALLERGEN.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.ALLERGEN.TITLE"
 msgid "<link=\"PLANTCATEGORYALLERGEN\">Scented</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYALLERGEN\">Có mùi</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.AQUATIC.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.AQUATIC.DESCRIPTION"
 msgid ""
 "Plants that require <link=\"ELEMENTSLIQUID\">Liquid</link> environments for "
 "growth."
-msgstr ""
+msgstr "Các loài cây cần môi trường <link=\"ELEMENTSLIQUID\">nước</link> để phát triển."
 
 #. STRINGS.CODEX.PLANT_TYPES.AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.AQUATIC.TITLE"
 msgid "<link=\"PLANTCATEGORYAQUATIC\">Aquatic</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYAQUATIC\">Dưới nước</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.CARNIVORE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.CARNIVORE.DESCRIPTION"
@@ -50295,12 +50295,12 @@ msgid ""
 "<link=\"CREATURES\">Critters</link>.\n"
 "\n"
 "They pose no danger to my Duplicants."
-msgstr ""
+msgstr "Các loài cây lớn lên nhờ bẫy và ăn những <link=\"CREATURES\">sinh vật</link> không đề phòng.\n\nChúng không gây nguy hiểm cho các đệ của tôi."
 
 #. STRINGS.CODEX.PLANT_TYPES.CARNIVORE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.CARNIVORE.TITLE"
 msgid "<link=\"PLANTCATEGORYCARNIVORE\">Carnivorous</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYCARNIVORE\">Ăn thịt</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.DECORATIVE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.DECORATIVE.DESCRIPTION"
@@ -50310,12 +50310,12 @@ msgid ""
 "<link=\"STRESS\">Stress</link>\n"
 "\n"
 "Only decorative plant seeds can be planted in pots."
-msgstr ""
+msgstr "Các loài cây đẹp mắt làm tăng <link=\"DECOR\">điểm trang trí</link> trong môi trường, cải thiện <link=\"MORALE\">tinh thần</link> của các đệ và giảm <link=\"STRESS\">căng thẳng</link>.\n\nChỉ hạt giống cây trang trí mới có thể trồng trong chậu."
 
 #. STRINGS.CODEX.PLANT_TYPES.DECORATIVE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.DECORATIVE.TITLE"
 msgid "<link=\"PLANTCATEGORYDECORATIVE\">Decor</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYDECORATIVE\">Trang trí</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.FARMABLE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FARMABLE.DESCRIPTION"
@@ -50323,72 +50323,72 @@ msgid ""
 "Plants that produce seeds which can be planted in <link=\"FARMTILE\">Farm "
 "Tiles</link> or other eligible <link=\"GROUPFARMBUILDING\">farm buildings</"
 "link> by Duplicants or <link=\"SQUIRRELSPECIES\">Pips</link>."
-msgstr ""
+msgstr "Các loài cây tạo ra hạt giống để các đệ hoặc <link=\"SQUIRRELSPECIES\">Pip</link> trồng trong <link=\"FARMTILE\">ô trồng trọt</link> hoặc các <link=\"GROUPFARMBUILDING\">công trình nông trại</link> phù hợp khác."
 
 #. STRINGS.CODEX.PLANT_TYPES.FARMABLE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FARMABLE.TITLE"
 msgid "<link=\"PLANTCATEGORYFARMABLE\">Farmable</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYFARMABLE\">Cây trồng được</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.DESCRIPTION"
 msgid ""
 "Edible single-serving plants that my Duplicants can discover by exploring "
 "the world. Forageable plants do not produce seeds, and cannot be farmed."
-msgstr ""
+msgstr "Các loài cây ăn được, mỗi cây chỉ cho một phần, mà các đệ có thể tìm thấy khi khám phá thế giới. Chúng không tạo hạt giống và không thể trồng trong nông trại."
 
 #. STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.TITLE"
 msgid "<link=\"PLANTCATEGORYFORAGEONLY\">Forageable</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYFORAGEONLY\">Cây mọc hoang</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.HOSTILE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.HOSTILE.DESCRIPTION"
 msgid ""
 "Plants that pose a danger to my Duplicants. They are valuable to my colony, "
 "but should be approached with caution."
-msgstr ""
+msgstr "Các loài cây gây nguy hiểm cho các đệ. Chúng có giá trị với thuộc địa, nhưng cần được tiếp cận thận trọng."
 
 #. STRINGS.CODEX.PLANT_TYPES.HOSTILE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.HOSTILE.TITLE"
 msgid "<link=\"PLANTCATEGORYHOSTILE\">Hostile</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYHOSTILE\">Hung dữ</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.LAND.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LAND.DESCRIPTION"
 msgid ""
 "Plants that must be grown on dry land. If the environment becomes flooded, "
 "growth will halt and the plant will eventually perish."
-msgstr ""
+msgstr "Các loài cây phải được trồng trên cạn. Nếu môi trường bị ngập, cây sẽ ngừng phát triển rồi chết dần."
 
 #. STRINGS.CODEX.PLANT_TYPES.LAND.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LAND.TITLE"
 msgid "<link=\"PLANTCATEGORYLAND\">Land</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYLAND\">Trên cạn</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.LARGE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LARGE.DESCRIPTION"
 msgid ""
 "Plants that are too large for standard-sized farming tiles. They must be "
 "planted in <link=\"WIDEFARMTILE\">Wide Hydroponic Farm</link> instead."
-msgstr ""
+msgstr "Các loài cây quá lớn so với ô trồng trọt tiêu chuẩn. Thay vào đó, chúng phải được trồng trong <link=\"WIDEFARMTILE\">nông trại thủy canh rộng</link>."
 
 #. STRINGS.CODEX.PLANT_TYPES.LARGE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LARGE.TITLE"
 msgid "<link=\"PLANTCATEGORYLARGE\">Oversized</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYLARGE\">Quá khổ</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.DESCRIPTION"
 msgid ""
 "Plants that can be harvested for <link=\"FOOD\">Food</link>, supplying "
 "essential calories for my growing colony."
-msgstr ""
+msgstr "Các loài cây có thể thu hoạch để lấy <link=\"FOOD\">thức ăn</link>, cung cấp lượng calo thiết yếu cho thuộc địa đang phát triển."
 
 #. STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.TITLE"
 msgid "<link=\"PLANTCATEGORYMAKESORISFOOD\">Edible</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYMAKESORISFOOD\">Ăn được</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.MEDICINAL.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MEDICINAL.DESCRIPTION"
@@ -50396,63 +50396,63 @@ msgid ""
 "Plants whose parts can be harvested and used as ingredients in "
 "<link=\"APOTHECARY\">medicine compounding</link>, to treat "
 "<link=\"DISEASE\">Disease</link>."
-msgstr ""
+msgstr "Các loài cây có bộ phận có thể thu hoạch và dùng làm nguyên liệu <link=\"APOTHECARY\">bào chế thuốc</link> để chữa <link=\"DISEASE\">bệnh</link>."
 
 #. STRINGS.CODEX.PLANT_TYPES.MEDICINAL.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MEDICINAL.TITLE"
 msgid "<link=\"PLANTCATEGORYMEDICINAL\">Medicinal</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYMEDICINAL\">Dược liệu</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.DESCRIPTION"
 msgid ""
 "Plants that grow down from the ceiling, grow up walls and across ceilings, "
 "or cling to backwalls."
-msgstr ""
+msgstr "Các loài cây mọc rủ từ trần, mọc lên tường và bò dọc theo trần, hoặc bám vào tường nền."
 
 #. STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.TITLE"
 msgid "<link=\"PLANTCATEGORYONCEILINGORWALLS\">Hanging and Vining</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYONCEILINGORWALLS\">Cây rủ và bám</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.PRODUCES_LIGHT.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.PRODUCES_LIGHT.DESCRIPTION"
 msgid ""
 "Plants that produce <link=\"LIGHT\">Light</link>, improving my Duplicants' "
 "<link=\"MORALE\">Morale</link> and helping them work faster."
-msgstr ""
+msgstr "Các loài cây tạo ra <link=\"LIGHT\">ánh sáng</link>, cải thiện <link=\"MORALE\">tinh thần</link> của các đệ và giúp họ làm việc nhanh hơn."
 
 #. STRINGS.CODEX.PLANT_TYPES.PRODUCES_LIGHT.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.PRODUCES_LIGHT.TITLE"
 msgid "<link=\"PLANTCATEGORYPRODUCESLIGHT\">Light-Producing</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYPRODUCESLIGHT\">Phát sáng</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.PRODUCES_OXYGEN.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.PRODUCES_OXYGEN.DESCRIPTION"
 msgid ""
 "Plants that produce <link=\"OXYGEN\">Oxygen</link>, either directly or by "
 "producing elements that off-gas into breathable air."
-msgstr ""
+msgstr "Các loài cây tạo ra <link=\"OXYGEN\">oxy</link>, trực tiếp hoặc bằng cách tạo ra các nguyên tố thoát khí thành không khí có thể hít thở."
 
 #. STRINGS.CODEX.PLANT_TYPES.PRODUCES_OXYGEN.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.PRODUCES_OXYGEN.TITLE"
 msgid "<link=\"PLANTCATEGORYPRODUCESOXYGEN\">Oxygen-Producing</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYPRODUCESOXYGEN\">Tạo oxy</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.TITLE"
 msgid "<link=\"PLANTS::TYPES\">Plants by Type</link>"
-msgstr ""
+msgstr "<link=\"PLANTS::TYPES\">Cây theo loại</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.WOOD.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.WOOD.DESCRIPTION"
 msgid "Plants that can be harvested for <link=\"BUILDINGWOOD\">Lumber</link>."
-msgstr ""
+msgstr "Các loài cây có thể thu hoạch để lấy <link=\"BUILDINGWOOD\">gỗ</link>."
 
 #. STRINGS.CODEX.PLANT_TYPES.WOOD.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.WOOD.TITLE"
 msgid "<link=\"PLANTCATEGORYWOOD\">Lumber</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYWOOD\">Gỗ</link>"
 
 #. STRINGS.CODEX.PLUGSLUG.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.PLUGSLUG.BODY.CONTAINER1"
@@ -52052,7 +52052,7 @@ msgid ""
 "when built side-by-side with others of the same type.\n"
 "\n"
 "Once built, support buildings function independently."
-msgstr ""
+msgstr "Công trình hỗ trợ là các công cụ tối ưu hóa tốc độ làm việc của những công trình phù hợp nằm trong phạm vi và tầm nhìn. Một số công trình có hiệu ứng cộng dồn khi được xây cạnh các công trình cùng loại.\n\nSau khi xây xong, công trình hỗ trợ hoạt động độc lập."
 
 #. STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.FLAVOUR
 msgctxt "STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.FLAVOUR"
@@ -52062,7 +52062,7 @@ msgstr ""
 #. STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.TITLE
 msgctxt "STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.TITLE"
 msgid "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Support Buildings</link>"
-msgstr ""
+msgstr "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Công trình hỗ trợ</link>"
 
 #. STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.TOILETTYPE.DESCRIPTION
 msgctxt "STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.TOILETTYPE.DESCRIPTION"
@@ -56990,24 +56990,24 @@ msgstr "Túi gai"
 #. STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER1"
 msgid "<smallcaps>Pictured: \"Merpip\" Pip variant</smallcaps>"
-msgstr ""
+msgstr "<smallcaps>Trong hình: biến thể Pip \"Pip thủy sinh\"</smallcaps>"
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER2
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER2"
 msgid ""
 "Merpips are skilled swimmers with poweful tails that enable them to navigate "
 "liquid environments in search of aquatic seeds to bury."
-msgstr ""
+msgstr "Pip thủy sinh là những tay bơi cừ khôi, có chiếc đuôi mạnh mẽ giúp chúng di chuyển trong môi trường nước để tìm và vùi hạt giống thủy sinh."
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.SUBTITLE
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.SUBTITLE"
 msgid "Critter Morph"
-msgstr ""
+msgstr "Hình thái sinh vật"
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.TITLE"
 msgid "Merpip"
-msgstr ""
+msgstr "Pip thủy sinh"
 
 #. STRINGS.CODEX.VARIANT_DELICACY.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.VARIANT_DELICACY.BODY.CONTAINER1"
@@ -66341,11 +66341,14 @@ msgid ""
 "\n"
 "In time it will mature into a fully grown<link=\"SQUIRREL\">Merpip</link>."
 msgstr ""
+"Một chú Pip thủy sinh con ướt sũng.\n"
+"\n"
+"Lớn lên, nó sẽ trở thành <link=\"SQUIRREL\">Pip thủy sinh</link>."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME"
 msgid "<link=\"SQUIRREL\">Mipsqueak</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Pip thủy sinh con</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.DESC"
@@ -66358,16 +66361,19 @@ msgid ""
 "<link=\"ELEMENTSLIQUID\">Liquid</link> environments whenever they can find a "
 "suitable area with enough space."
 msgstr ""
+"Pip thủy sinh là loài sinh vật hiền lành, ăn <link=\"CAVIAR\">trứng cá muối</link> và <link=\"CRITTERCATEGORYMOLTING\">da sinh vật</link>.\n"
+"\n"
+"Chúng thường chôn <link=\"PLANTS\">hạt giống</link> cây thủy sinh trong môi trường <link=\"ELEMENTSLIQUID\">chất lỏng</link> khi tìm được nơi thích hợp và đủ rộng."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.EGG_NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.EGG_NAME"
 msgid "<link=\"SQUIRREL\">Merpip Egg</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Trứng Pip thủy sinh</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.NAME"
 msgid "<link=\"SQUIRREL\">Merpip</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Pip thủy sinh</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.SUBTITLE
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.SUBTITLE"
