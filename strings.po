@@ -30719,7 +30719,7 @@ msgstr "Lời khẩn cầu"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.DESC"
 msgid "This royal Glo Squid is finally ready to come out of its shell."
-msgstr "Glo Squid hoàng gia này cuối cùng cũng sẵn sàng chui ra khỏi vỏ."
+msgstr "Con Mực phát quang hoàng gia này cuối cùng cũng sẵn sàng chui ra khỏi vỏ."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.NAME"
@@ -30729,7 +30729,7 @@ msgstr "Vua Clampum"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.DESC"
 msgid "A specially-trained Orehull helps its master navigate deep waters."
-msgstr "Một Orehull được huấn luyện đặc biệt giúp chủ nhân định hướng trong vùng nước sâu."
+msgstr "Một Cua quặng được huấn luyện đặc biệt giúp người chủ định hướng trong vùng nước sâu."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.NAME"
@@ -30739,7 +30739,7 @@ msgstr "Người dẫn đường"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.DESC"
 msgid "One of these Blowters is fighting to hold back a very large burp."
-msgstr "Một Blowter đang cố nhịn một cú ợ cực lớn."
+msgstr "Một con Cá phồng đang cố nhịn một cú ợ cực lớn."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.NAME"
