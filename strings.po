@@ -69916,7 +69916,9 @@ msgid ""
 "\n"
 "Their existence precedes ours"
 msgstr ""
-
+"{1} được in ra vào <b>ngày {0}</b>\n"
+"\n"
+"Sự tồn tại của họ có trước chúng ta"
 #. STRINGS.DUPLICANTS.ATTRIBUTES.AIRCONSUMPTIONRATE.DESC
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.AIRCONSUMPTIONRATE.DESC"
 msgid ""
@@ -71042,12 +71044,12 @@ msgstr "Phạm vi nhiệt độ khả thi"
 #. STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.DESC
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.DESC"
 msgid "Plant production relative to the base crop"
-msgstr ""
+msgstr "Sản lượng cây trồng so với cây trồng cơ bản"
 
 #. STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.NAME
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.NAME"
 msgid "Yield Amount"
-msgstr ""
+msgstr "Lượng thu hoạch"
 
 #. STRINGS.DUPLICANTS.CHOREGROUPS.ART.ARCHETYPE_NAME
 msgctxt "STRINGS.DUPLICANTS.CHOREGROUPS.ART.ARCHETYPE_NAME"
@@ -75381,7 +75383,7 @@ msgstr ""
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.NAME"
 msgid "Space Racer Ride"
-msgstr ""
+msgstr "Tàu lượn vũ trụ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP"
@@ -75390,6 +75392,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Đệ thấy can đảm hơn sau chuyến tàu lượn đầy phấn khích\n"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP_DLC1
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP_DLC1"
@@ -75398,11 +75403,14 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Đệ thấy tỉnh táo sau chuyến \"bay thử\" gần đây\n"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.NAME"
 msgid "Zooming"
-msgstr ""
+msgstr "Lao vun vút"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.TOOLTIP"
@@ -75411,11 +75419,14 @@ msgid ""
 "\n"
 "It's helping them release pent-up <style=\"KKeyword\">Stress</style>"
 msgstr ""
+"Đệ đang đi tàu lượn!\n"
+"\n"
+"Nó giúp đệ giải tỏa <style=\"KKeyword\">Stress</style> bị dồn nén"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.NAME"
 msgid "Turbo Space Racer Ride"
-msgstr ""
+msgstr "Tàu lượn vũ trụ tốc độ cao"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP"
@@ -75424,6 +75435,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Đệ vẫn còn lâng lâng sau chuyến đi ở tốc độ tối đa\n"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP_DLC1
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP_DLC1"
@@ -75432,6 +75446,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Chuyến \"bay thử\" ở tốc độ turbo khiến đệ muốn chơi tiếp"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ATEFROZENFOOD.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ATEFROZENFOOD.NAME"
@@ -77684,7 +77701,7 @@ msgstr "Đệ vừa chơi điện tử, cảm giác như Faker vậy"
 #. STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.NAME"
 msgid "Played in Sandpit"
-msgstr ""
+msgstr "Chơi trong hố cát"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.TOOLTIP"
@@ -77693,6 +77710,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Đệ thấy vui như đang ở bãi biển sau khi xây tượng cát\n"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.POPPEDEARDRUMS.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.POPPEDEARDRUMS.NAME"
@@ -78749,7 +78769,7 @@ msgstr "Môi trường độc hại"
 #. STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.NAME"
 msgid "Bouncy"
-msgstr ""
+msgstr "Nhún nhảy"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.TOOLTIP"
@@ -78759,6 +78779,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Bước chân của đệ trở nên tung tăng sau khi nhún nhảy trên bạt lò xo"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.UGLY_CRYING.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.UGLY_CRYING.NAME"
@@ -79910,11 +79933,13 @@ msgid ""
 "This {0} believes that dreams really do come true. That's why she's afraid "
 "to fall asleep."
 msgstr ""
+"{0} tin rằng những giấc mơ thật sự trở thành hiện thực. Vì vậy cô ấy sợ "
+"ngủ quên."
 
 #. STRINGS.DUPLICANTS.PERSONALITIES.ZOE.NAME
 msgctxt "STRINGS.DUPLICANTS.PERSONALITIES.ZOE.NAME"
 msgid "Zoe"
-msgstr ""
+msgstr "Zoe"
 
 #. STRINGS.DUPLICANTS.RACE
 msgctxt "STRINGS.DUPLICANTS.RACE"
