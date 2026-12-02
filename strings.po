@@ -41203,7 +41203,7 @@ msgid ""
 "\n"
 "Particular foods or environments may be required in order to encourage "
 "replenishment of the critter's resources."
-msgstr "Các sinh vật tạo ra tài nguyên <link=\"ELEMENTSLIQUID\">chất lỏng</link>, có thể thu hoạch tại <link=\"MILKINGSTATION\">Trạm vắt sữa</link>.\n\nCó thể cần cho chúng ăn thức ăn đặc biệt hoặc đưa chúng vào môi trường phù hợp để khuyến khích tài nguyên được bổ sung."
+msgstr "Sinh vật cho ra các tài nguyên <link=\"ELEMENTSLIQUID\">chất lỏng</link>, có thể vắt tại <link=\"MILKINGSTATION\">Trạm vắt sữa</link>.\n\nĐể chúng hồi phục tài nguyên, có thể cần cho chúng ăn những loại thức ăn nhất định hoặc đưa chúng vào môi trường phù hợp."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION_DLC5
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION_DLC5"
@@ -41214,7 +41214,7 @@ msgid ""
 "\n"
 "Particular foods or environments may be required in order to encourage "
 "replenishment of the critter's resources."
-msgstr "Các sinh vật tạo ra tài nguyên <link=\"ELEMENTSLIQUID\">chất lỏng</link>, có thể thu hoạch tại <link=\"MILKINGSTATION\">Trạm vắt sữa</link> hoặc <link=\"UNDERWATERMILKINGSTATION\">Trạm vắt sữa dưới nước</link>.\n\nCó thể cần cho chúng ăn thức ăn đặc biệt hoặc đưa chúng vào môi trường phù hợp để khuyến khích tài nguyên được bổ sung."
+msgstr "Sinh vật cho ra các tài nguyên <link=\"ELEMENTSLIQUID\">chất lỏng</link>, có thể vắt tại <link=\"MILKINGSTATION\">Trạm vắt sữa</link> hoặc <link=\"UNDERWATERMILKINGSTATION\">Trạm vắt sữa thủy sinh</link>.\n\nĐể chúng hồi phục tài nguyên, có thể cần cho chúng ăn những loại thức ăn nhất định hoặc đưa chúng vào môi trường phù hợp."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MILKABLE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MILKABLE.TITLE"
@@ -41227,7 +41227,7 @@ msgid ""
 "Critters who regularly shed their exoskeletons. These molted objects can be "
 "retrieved by my Duplicants and processed into useful "
 "<link=\"ELEMENTSSOLID\">Solid</link> materials."
-msgstr "Các sinh vật thường xuyên lột bỏ bộ xương ngoài. Các phần bị lột này có thể được đệ của tôi thu nhặt và xử lý thành vật liệu <link=\"ELEMENTSSOLID\">rắn</link> hữu ích."
+msgstr "Các sinh vật thường xuyên lột xác. Đệ có thể thu nhặt lớp vỏ chúng bỏ lại rồi xử lý thành các vật liệu <link=\"ELEMENTSSOLID\">rắn</link> hữu ích."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MOLTING.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MOLTING.TITLE"
