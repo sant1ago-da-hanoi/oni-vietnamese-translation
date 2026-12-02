@@ -41111,7 +41111,7 @@ msgid ""
 "When calculating how <link=\"CREATURES::GUIDE::MOOD\">Crowded</link> their "
 "environment is, aquatic critters will consider only their fellow pool "
 "inhabitants."
-msgstr "Các sinh vật tiến hóa để phát triển mạnh trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>. Nếu bị đưa lên cạn, chúng sẽ quẫy đạp cho đến khi tìm được đường trở lại hồ nước.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, sinh vật dưới nước chỉ tính những cư dân khác trong cùng hồ."
+msgstr "Các sinh vật tiến hóa để phát triển mạnh trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>. Nếu bị đưa lên cạn, chúng sẽ quẫy đạp cho đến khi tìm được đường trở lại hồ nước.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, sinh vật dưới nước chỉ tính những sinh vật khác cùng sống trong hồ."
 
 #. STRINGS.CODEX.CRITTER_TYPES.AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AQUATIC.TITLE"
