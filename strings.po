@@ -66319,7 +66319,7 @@ msgid ""
 "<link=\"ELEMENTSLIQUID\">Liquid</link> environments whenever they can find a "
 "suitable area with enough space."
 msgstr ""
-"Pip thủy sinh là loài sinh vật không hung dữ, ăn <link=\"CAVIAR\">trứng cá muối</link> và <link=\"CRITTERCATEGORYMOLTING\">da sinh vật</link>.\n"
+"Pip thủy sinh là loài sinh vật hiền lành, ăn <link=\"CAVIAR\">trứng cá muối</link> và <link=\"CRITTERCATEGORYMOLTING\">da sinh vật</link>.\n"
 "\n"
 "Chúng thường chôn <link=\"PLANTS\">hạt giống</link> cây thủy sinh trong môi trường <link=\"ELEMENTSLIQUID\">chất lỏng</link> khi tìm được nơi thích hợp và đủ rộng."
 
