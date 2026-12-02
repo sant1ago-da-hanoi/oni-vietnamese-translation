@@ -41160,7 +41160,7 @@ msgstr "Các sinh vật có tập tính tự nhiên phù hợp với việc tr�
 #. STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.TITLE"
 msgid "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Farm-Friendly</link>"
-msgstr "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Thân thiện với nông trại</link>"
+msgstr "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Bạn của nhà nông</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.HOSTILE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.HOSTILE.DESCRIPTION"
