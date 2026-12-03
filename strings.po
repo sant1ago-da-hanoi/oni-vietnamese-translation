@@ -30839,7 +30839,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFIS
 msgid ""
 "The sculptor declined to include the critter's sixth limb, citing artistic "
 "liberty."
-msgstr "Nhà điêu khắc đã không thêm chi thứ sáu của sinh vật, viện lý do tự do nghệ thuật."
+msgstr "Nhà điêu khắc không thêm chi thứ sáu của sinh vật, viện lý do tự do nghệ thuật."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFISH_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFISH_SIMPLE.NAME"
@@ -30851,7 +30851,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTO
 msgid ""
 "Celebrates a possible future reunion between the sculptor and their long-"
 "departed friend."
-msgstr "Tôn vinh khả năng một ngày nào đó nhà điêu khắc sẽ đoàn tụ với người bạn đã ra đi từ lâu."
+msgstr "Mừng trước khả năng nhà điêu khắc sẽ đoàn tụ với người bạn đã rời xa từ lâu."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTONE_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTONE_SIMPLE.NAME"
@@ -32465,10 +32465,7 @@ msgid ""
 "least <b>{0}%</b> full and remains above <b>{1}% (Base Limit)</b>\n"
 "\n"
 "Slide to adjust this threshold"
-msgstr ""
-"Gửi <b><style=\"logic_on\">Tín hiệu xanh</style></b> khi kho đầy ít nhất <b>{0}%</b> và vẫn cao hơn <b>{1}% (Giới hạn cơ sở)</b>"
-""
-"Trượt để điều chỉnh ngưỡng này"
+msgstr "Gửi <b><style=\"logic_on\">Tín hiệu xanh</style></b> khi kho đầy ít nhất <b>{0}%</b> và vẫn cao hơn <b>{1}% (Giới hạn cơ sở)</b>\n\nTrượt để điều chỉnh ngưỡng này"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DEACTIVATE_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DEACTIVATE_TOOLTIP"
@@ -32477,10 +32474,7 @@ msgid ""
 "percentage is below <b>{0}%</b>\n"
 "\n"
 "Slide to adjust this threshold"
-msgstr ""
-"Gửi <b><style=\"logic_off\">Tín hiệu đỏ</style></b> khi phần trăm khối lượng trong kho dưới <b>{0}%</b>"
-""
-"Trượt để điều chỉnh ngưỡng này"
+msgstr "Gửi <b><style=\"logic_off\">Tín hiệu đỏ</style></b> khi phần trăm khối lượng trong kho dưới <b>{0}%</b>\n\nTrượt để điều chỉnh ngưỡng này"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DESC"
@@ -33220,9 +33214,7 @@ msgid ""
 "\n"
 "Increases Duplicant <link=\"MORALE\">Morale</link> and improves their "
 "athleticism."
-msgstr "Giúp đệ hồi phục sau stress của cuộc sống thuộc địa.\n"
-"\n"
-"Tăng <link=\"MORALE\">tinh thần</link> và cải thiện thể lực của đệ."
+msgstr "Dùng <link=\"RUBBER\">cao su</link> giúp đệ hồi phục sau căng thẳng của cuộc sống thuộc địa.\n\nTăng <link=\"MORALE\">tinh thần</link> và cải thiện thể lực của đệ."
 
 #. STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.NAME"
@@ -33390,9 +33382,7 @@ msgid ""
 "\n"
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
-msgstr "Phân phối <link=\"MILK\">sữa Brackene</link> hoặc <link=\"INK\">mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
-"\n"
-"Việc tiếp cận vòi phun cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
+msgstr "Phân phối <link=\"MILK\">Brackene</link> hoặc <link=\"INK\">mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n\nTiếp cận vòi phun sẽ cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.NAME"
@@ -34395,10 +34385,7 @@ msgid ""
 "Increases the fabrication speed for compatible buildings placed nearby.\n"
 "\n"
 "This building does not require Duplicant operation."
-msgstr ""
-"Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n"
-"\n"
-"Công trình này không cần đệ vận hành."
+msgstr "Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n\nCông trình này không cần đệ vận hành."
 
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.EFFECT_RESEARCH
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.EFFECT_RESEARCH"
@@ -34406,10 +34393,7 @@ msgid ""
 "Increases the fabrication speed for compatible buildings placed nearby.\n"
 "\n"
 "<b>Compatible buildings:</b>{LIST}"
-msgstr ""
-"Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n"
-"\n"
-"<b>Công trình tương thích:</b>{LIST}"
+msgstr "Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n\n<b>Công trình tương thích:</b>{LIST}"
 
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.NAME"
