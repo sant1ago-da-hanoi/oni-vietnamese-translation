@@ -14195,30 +14195,33 @@ msgid ""
 "Improves Duplicant <link=\"SPACENAVIGATION\">Piloting</link> ability, and "
 "increases <link=\"MORALE\">Morale</link>."
 msgstr ""
+"Phải nối với nguồn <link=\"POWER\">điện</link>.\n"
+"\n"
+"Cải thiện khả năng <link=\"SPACENAVIGATION\">điều khiển tàu</link> của đệ và tăng <link=\"MORALE\">tinh thần</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL"
 msgid "{attrib}: {amount} (Normal)"
-msgstr ""
+msgstr "{attrib}: {amount} (Bình thường)"
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if Turbo Mode is on for less than "
 "{percent} of their ride"
-msgstr ""
+msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật chế độ Turbo trong chưa đến {percent} quãng đường."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO"
 msgid "{attrib}: {amount} (Turbo Mode)"
-msgstr ""
+msgstr "{attrib}: {amount} (chế độ Turbo)"
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if Turbo Mode is on for at least "
 "{percent} of their ride"
-msgstr ""
+msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật chế độ Turbo trong ít nhất {percent} quãng đường."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.NAME"
@@ -14430,7 +14433,7 @@ msgstr "Chi tiết hoạt động"
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.DESC"
 msgid "Soak up some relaxing sun rays."
-msgstr "Đắm mình trong một số tia nắng thư giãn."
+msgstr "Thư giãn dưới những tia nắng ấm áp."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.EFFECT"
@@ -14439,38 +14442,38 @@ msgid ""
 "\n"
 "Increases Duplicant <link=\"MORALE\">Morale</link>."
 msgstr ""
-"Chỗ đệ tắm <link=\"LIGHT\">nắng mặt trời</link>.\n"
+"Đệ có thể thư giãn khi nằm dưới <link=\"LIGHT\">ánh nắng</link>.\n"
 "\n"
 "Tăng <link=\"MORALE\">tinh thần</link> cho đệ."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH"
 msgid "{attrib}: {amount} (Bright Light)"
-msgstr "{attrib}: {amount} (ánh sáng)"
+msgstr "{attrib}: {amount} (Ánh sáng mạnh)"
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if this building is in at least {lux} "
 "light."
-msgstr "Đệ sẽ được {amount} {attrib} nếu công trình này ở trong {lux} mờ."
+msgstr "Đệ nhận {amount} {attrib} nếu công trình này có ít nhất {lux} ánh sáng."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW"
 msgid "{attrib}: {amount} (Dim Light)"
-msgstr "{attrib}: {amount} (ánh sáng mờ)"
+msgstr "{attrib}: {amount} (Ánh sáng yếu)"
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if this building is in light dimmer "
 "than {lux}."
-msgstr "Đệ sẽ được {amount} {attrib} nếu công trình này ở trong {lux}."
+msgstr "Đệ nhận {amount} {attrib} nếu công trình này có ánh sáng yếu hơn {lux}."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.NAME"
 msgid "<link=\"BEACHCHAIR\">Beach Chair</link>"
-msgstr "<link=\"BEACHCHAIR\">Ghế bãi biển</link>"
+msgstr "<link=\"BEACHCHAIR\">Ghế tắm nắng</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.BED.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BED.DESC"
@@ -14588,7 +14591,7 @@ msgstr "<link=\"BEEHIVE\">Tổ ong cánh cứng</link>"
 #. STRINGS.BUILDINGS.PREFABS.BEEHIVE.SUBTITLE
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEEHIVE.SUBTITLE"
 msgid "Uranium-Refining Hostile Critter Home"
-msgstr ""
+msgstr "Nơi ở của sinh vật thù địch tinh luyện uranium"
 
 #. STRINGS.BUILDINGS.PREFABS.BIODIESELENGINE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BIODIESELENGINE.DESC"
@@ -16813,7 +16816,7 @@ msgstr "Lò bức xạ thử nghiệm"
 #. STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.COQUINA_RECIPE_DESCRIPTION
 msgctxt "STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.COQUINA_RECIPE_DESCRIPTION"
 msgid "Converts {1} to {0}"
-msgstr ""
+msgstr "Chuyển {1} thành {0}"
 
 #. STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.DESC"
@@ -16839,7 +16842,9 @@ msgid ""
 "\n"
 "Duplicants will not fabricate items unless recipes are queued and "
 "ingredients have been discovered."
-msgstr ""
+msgstr "Nghiền <link=\"REFINEDCARBON\">Carbon tinh luyện</link> thành <link=\"DIAMOND\">Kim cương</link>, và <link=\"COQUINA\">đá vỏ sò</link> thành <link=\"PEARL\">Ngọc trai</link>."
+""
+"Đệ sẽ không chế tạo vật phẩm nếu chưa xếp hàng công thức và phát hiện đủ nguyên liệu."
 
 #. STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.NAME"
@@ -19199,7 +19204,7 @@ msgstr "<link=\"FOODREHYDRATOR\">Máy bù nước</link>"
 #. STRINGS.BUILDINGS.PREFABS.FORGETOOLS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.FORGETOOLS.DESC"
 msgid "Things get done faster when there's safety equipment within reach."
-msgstr ""
+msgstr "Mọi việc sẽ xong nhanh hơn khi có thiết bị an toàn trong tầm tay."
 
 #. STRINGS.BUILDINGS.PREFABS.FORGETOOLS.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.FORGETOOLS.EFFECT"
@@ -19208,6 +19213,9 @@ msgid ""
 "\n"
 "This building does not require Duplicant operation."
 msgstr ""
+"Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n"
+"\n"
+"Công trình này không cần đệ vận hành."
 
 #. STRINGS.BUILDINGS.PREFABS.FORGETOOLS.EFFECT_RESEARCH
 msgctxt "STRINGS.BUILDINGS.PREFABS.FORGETOOLS.EFFECT_RESEARCH"
@@ -19216,11 +19224,14 @@ msgid ""
 "\n"
 "<b>Compatible buildings:</b>{LIST}"
 msgstr ""
+"Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n"
+"\n"
+"<b>Công trình tương thích:</b>{LIST}"
 
 #. STRINGS.BUILDINGS.PREFABS.FORGETOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.FORGETOOLS.NAME"
 msgid "<link=\"FORGETOOLS\">Forge Tools</link>"
-msgstr ""
+msgstr "<link=\"FORGETOOLS\">Bộ dụng cụ rèn</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.FOSSILDIG.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.FOSSILDIG.DESC"
@@ -21770,7 +21781,7 @@ msgstr "<link=\"KILN\">Lò nung</link>"
 #. STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.DESC"
 msgid "The secret to keeping tools clean is to never, ever, touch them."
-msgstr ""
+msgstr "Bí quyết giữ dụng cụ sạch là không bao giờ, tuyệt đối không bao giờ, chạm vào chúng."
 
 #. STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.EFFECT"
@@ -21779,6 +21790,9 @@ msgid ""
 "\n"
 "This building does not require Duplicant operation."
 msgstr ""
+"Tăng tốc độ hoàn thành đơn hàng của các trạm nấu ăn ở gần.\n"
+"\n"
+"Công trình này không cần đệ vận hành."
 
 #. STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.EFFECT_RESEARCH
 msgctxt "STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.EFFECT_RESEARCH"
@@ -21787,11 +21801,14 @@ msgid ""
 "\n"
 "<b>Eligible buildings:</b>{LIST}"
 msgstr ""
+"Tăng tốc độ hoàn thành đơn hàng của các trạm nấu ăn ở gần.\n"
+"\n"
+"<b>Công trình đủ điều kiện:</b>{LIST}"
 
 #. STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.NAME"
 msgid "<link=\"KITCHENTOOLS\">Cooking Tools</link>"
-msgstr ""
+msgstr "<link=\"KITCHENTOOLS\">Bộ dụng cụ nấu ăn</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.LADDER.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.LADDER.DESC"
@@ -29799,7 +29816,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.DESC"
 msgid ""
 "Gathering several of these reference materials in one place will speed "
 "things up even more."
-msgstr ""
+msgstr "Tập hợp nhiều tài liệu tham khảo này ở một nơi sẽ còn tăng tốc hơn nữa."
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.EFFECT"
@@ -29809,6 +29826,9 @@ msgid ""
 "\n"
 "This building does not require Duplicant operation."
 msgstr ""
+"Tăng nhẹ tốc độ <link=\"RESEARCH\">nghiên cứu</link> tại các công trình tương thích.\n"
+"\n"
+"Công trình này không cần đệ vận hành."
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.EFFECT_RESEARCH
 msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.EFFECT_RESEARCH"
@@ -29817,12 +29837,14 @@ msgid ""
 "compatible buildings.\n"
 "\n"
 "<b>Compatible buildings:</b>{LIST}"
-msgstr ""
+msgstr "Tăng nhẹ tốc độ <link=\"RESEARCH\">nghiên cứu</link> tại các công trình tương thích.\n"
+"\n"
+"<b>Công trình tương thích:</b>{LIST}"
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.NAME"
 msgid "<link=\"RESEARCHARCHIVES\">Study Tools</link>"
-msgstr ""
+msgstr "<link=\"RESEARCHARCHIVES\">Bộ dụng cụ học tập</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHCENTER.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHCENTER.DESC"
@@ -30678,12 +30700,12 @@ msgstr "<link=\"RUSTDEOXIDIZER\">Máy khử gỉ sắt</link>"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.ART_QUALITY
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.ART_QUALITY"
 msgid "Art Quality"
-msgstr ""
+msgstr "Độ tinh xảo"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.DESC"
 msgid "Sand art is naturally unstable and will eventually collapse."
-msgstr ""
+msgstr "Tác phẩm cát vốn mong manh, rồi sẽ đến lúc đổ sụp."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.EFFECT"
@@ -30693,150 +30715,153 @@ msgid ""
 "\n"
 "No artistic skill is required."
 msgstr ""
+"Cho phép đệ tận hưởng một buổi chơi giúp tăng <link=\"MORALE\">tinh thần</link> trong giờ nghỉ.\n"
+"\n"
+"Không cần kỹ năng nghệ thuật."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.DESC"
 msgid "It has the strength of a billion billion tiny grains of sand."
-msgstr ""
+msgstr "Nó bền chắc nhờ hàng tỷ tỷ hạt cát nhỏ li ti."
+
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME"
 msgid "Fortress of Sanditude"
-msgstr ""
-
+msgstr "Pháo đài Cát Lực"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC"
 msgid "Its twin turrets are taller than the Duplicant who built them."
-msgstr ""
+msgstr "Hai tháp canh cao hơn cả đệ đã xây nên chúng."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.NAME"
 msgid "Sand Castle"
-msgstr ""
+msgstr "Lâu đài cát"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.DESC"
 msgid ""
 "A simple collection of turrets, unbound by the constraints of architecture."
-msgstr ""
+msgstr "Một cụm tháp canh đơn sơ, không bị giới hạn bởi khuôn phép kiến trúc."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.NAME"
 msgid "Sand Castle"
-msgstr ""
+msgstr "Lâu đài cát"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.DESC"
 msgid ""
 "An aquatic critter gazes beseechingly up toward the sky, hoping for treats."
-msgstr ""
+msgstr "Một sinh vật thủy sinh ngước nhìn trời đầy khẩn khoản, mong được cho đồ ăn ngon."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.NAME"
 msgid "The Beseechment"
-msgstr ""
+msgstr "Lời khẩn cầu"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.DESC"
 msgid "This royal Glo Squid is finally ready to come out of its shell."
-msgstr ""
+msgstr "Vị Mực phát quang hoàng gia này cuối cùng cũng sẵn sàng chui ra khỏi vỏ."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.NAME"
 msgid "Clampum King"
-msgstr ""
+msgstr "Vua Clampum"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.DESC"
 msgid "A specially-trained Orehull helps its master navigate deep waters."
-msgstr ""
+msgstr "Một Cua quặng được huấn luyện đặc biệt giúp chủ nhân tìm đường qua vùng nước sâu."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.NAME"
 msgid "The Guide"
-msgstr ""
+msgstr "Người dẫn đường"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.DESC"
 msgid "One of these Blowters is fighting to hold back a very large burp."
-msgstr ""
+msgstr "Một con Cá phồng đang cố nhịn một cú ợ thật lớn."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.NAME"
 msgid "Fishy Kiss"
-msgstr ""
+msgstr "Nụ hôn cá"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.DESC"
 msgid "A pair of Seaquines prepare to engage in a deepsea disco dance-off."
-msgstr ""
+msgstr "Một cặp cá ngựa chuẩn bị so tài nhảy disco dưới đáy biển."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.NAME"
 msgid "A Deep Bow"
-msgstr ""
+msgstr "Cú cúi chào sâu"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.DESC"
 msgid ""
 "A series of artfully arranged aquatic shapes dreamed up by a happy Duplicant."
-msgstr ""
+msgstr "Một loạt hình khối thủy sinh được sắp đặt đầy nghệ thuật, do một đệ vui tính nghĩ ra."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.NAME"
 msgid "Shell-ebrate"
-msgstr ""
+msgstr "Mừng vỏ ốc"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.DESC"
 msgid "This grainy character looks like they're winning a game of Limbo."
-msgstr ""
+msgstr "Nhân vật lấm hạt này trông như sắp thắng cuộc thi chui gầm Limbo."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.NAME"
 msgid "The Sandman"
-msgstr ""
+msgstr "Người cát"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSERVE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSERVE.DESC"
 msgid ""
 "Something about the way this sand has been sculpted makes Duplicants' mouths "
 "water."
-msgstr ""
+msgstr "Cách nặn cát này khiến các đệ thèm chảy nước miếng."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSERVE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSERVE.NAME"
 msgid "Sweet Stuff"
-msgstr ""
+msgstr "Món ngọt ngào"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFISH_SIMPLE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFISH_SIMPLE.DESC"
 msgid ""
 "The sculptor declined to include the critter's sixth limb, citing artistic "
 "liberty."
-msgstr ""
+msgstr "Nhà điêu khắc không thêm chi thứ sáu của sinh vật, viện lý do tự do nghệ thuật."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFISH_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFISH_SIMPLE.NAME"
 msgid "Five-Pointed Starnacle"
-msgstr ""
+msgstr "Sao-vỏ năm cánh"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTONE_SIMPLE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTONE_SIMPLE.DESC"
 msgid ""
 "Celebrates a possible future reunion between the sculptor and their long-"
 "departed friend."
-msgstr ""
+msgstr "Mừng trước khả năng nhà điêu khắc sẽ đoàn tụ với người bạn đã rời xa từ lâu."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTONE_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTONE_SIMPLE.NAME"
 msgid "Welcome Back"
-msgstr ""
+msgstr "Mừng trở lại"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.NAME"
 msgid "<link=\"SANDBOXBUILDING\">Sandpit</link>"
-msgstr ""
+msgstr "<link=\"SANDBOXBUILDING\">Hố cát</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.SAUNA.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SAUNA.DESC"
@@ -32440,7 +32465,7 @@ msgid ""
 "least <b>{0}%</b> full and remains above <b>{1}% (Base Limit)</b>\n"
 "\n"
 "Slide to adjust this threshold"
-msgstr ""
+msgstr "Gửi <b><style=\"logic_on\">Tín hiệu xanh</style></b> khi kho đầy ít nhất <b>{0}%</b> và vẫn cao hơn <b>{1}% (Giới hạn cơ sở)</b>\n\nTrượt để điều chỉnh ngưỡng này"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DEACTIVATE_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DEACTIVATE_TOOLTIP"
@@ -32449,7 +32474,7 @@ msgid ""
 "percentage is below <b>{0}%</b>\n"
 "\n"
 "Slide to adjust this threshold"
-msgstr ""
+msgstr "Gửi <b><style=\"logic_off\">Tín hiệu đỏ</style></b> khi phần trăm khối lượng trong kho dưới <b>{0}%</b>\n\nTrượt để điều chỉnh ngưỡng này"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DESC"
@@ -32494,17 +32519,17 @@ msgstr "<link=\"STORAGELOCKERSMART\">Thùng chứa thông minh</link>"
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.SIDESCREEN_ACTIVATE
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.SIDESCREEN_ACTIVATE"
 msgid "High Threshold:"
-msgstr ""
+msgstr "Ngưỡng cao:"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.SIDESCREEN_DEACTIVATE
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.SIDESCREEN_DEACTIVATE"
 msgid "Low Threshold:"
-msgstr ""
+msgstr "Ngưỡng thấp:"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.SIDESCREEN_TITLE
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.SIDESCREEN_TITLE"
 msgid "Logic Parameters"
-msgstr ""
+msgstr "Thông số logic"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGETILE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGETILE.DESC"
@@ -33179,7 +33204,7 @@ msgstr "<link=\"TOURISTMODULE\">Khoang quan sát</link>"
 #. STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.DESC"
 msgid "It's impossible to stay upset while bouncing."
-msgstr ""
+msgstr "Không thể buồn bực khi đang nhún nhảy."
 
 #. STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.EFFECT"
@@ -33189,12 +33214,12 @@ msgid ""
 "\n"
 "Increases Duplicant <link=\"MORALE\">Morale</link> and improves their "
 "athleticism."
-msgstr ""
+msgstr "Dùng <link=\"RUBBER\">cao su</link> giúp đệ hồi phục sau căng thẳng của cuộc sống thuộc địa.\n\nTăng <link=\"MORALE\">tinh thần</link> và cải thiện thể lực của đệ."
 
 #. STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.NAME"
 msgid "<link=\"TRAMPOLINE\">Trampoline</link>"
-msgstr ""
+msgstr "<link=\"TRAMPOLINE\">Bạt nhún</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.TRAVELTUBE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.TRAVELTUBE.DESC"
@@ -33345,12 +33370,9 @@ msgid ""
 "\n"
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
-msgstr ""
-"Phân phối <link=\"MILK\">sữa</link> tới <link=\"CREATURES\">sinh vật</link> "
-"thủy sinh.\n"
+msgstr "Phân phối <link=\"MILK\">sữa Brackene</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
 "\n"
-"Uống từ đài phun giúp cải thiện đáng kể tâm trạng <link=\"CREATURES\">sinh "
-"vật</link>."
+"Việc tiếp cận vòi phun cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.EFFECT_DLC5
 msgctxt "STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.EFFECT_DLC5"
@@ -33360,7 +33382,7 @@ msgid ""
 "\n"
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
-msgstr ""
+msgstr "Phân phối <link=\"MILK\">Brackene</link> hoặc <link=\"INK\">mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n\nTiếp cận vòi phun sẽ cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.NAME"
@@ -34355,7 +34377,7 @@ msgstr "<link=\"WOODTILE\">Ô gỗ</link>"
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.DESC"
 msgid "It really is an attractive collection."
-msgstr ""
+msgstr "Đúng là một bộ sưu tập bắt mắt."
 
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.EFFECT"
@@ -34363,7 +34385,7 @@ msgid ""
 "Increases the fabrication speed for compatible buildings placed nearby.\n"
 "\n"
 "This building does not require Duplicant operation."
-msgstr ""
+msgstr "Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n\nCông trình này không cần đệ vận hành."
 
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.EFFECT_RESEARCH
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.EFFECT_RESEARCH"
@@ -34371,12 +34393,12 @@ msgid ""
 "Increases the fabrication speed for compatible buildings placed nearby.\n"
 "\n"
 "<b>Compatible buildings:</b>{LIST}"
-msgstr ""
+msgstr "Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n\n<b>Công trình tương thích:</b>{LIST}"
 
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.NAME"
 msgid "<link=\"WORKSHOPTOOLS\">Workshop Tools</link>"
-msgstr ""
+msgstr "<link=\"WORKSHOPTOOLS\">Bộ dụng cụ xưởng</link>"
 
 #. STRINGS.BUILDINGS.REPAIRABLE.DISABLE_AUTOREPAIR.NAME
 msgctxt "STRINGS.BUILDINGS.REPAIRABLE.DISABLE_AUTOREPAIR.NAME"
