@@ -13804,7 +13804,7 @@ msgstr ""
 "\n"
 "Đệ phải có <link=\"ROLES\">kỹ năng</link> dược sĩ để chế tạo thuốc.\n"
 "\n"
-"Cần chọn công thức."
+"Đệ chỉ chế tạo khi đã xếp công thức."
 
 #. STRINGS.BUILDINGS.PREFABS.ADVANCEDAPOTHECARY.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.ADVANCEDAPOTHECARY.NAME"
@@ -13814,7 +13814,7 @@ msgstr "<link=\"ADVANCEDAPOTHECARY\">Dược sĩ phóng xạ</link>"
 #. STRINGS.BUILDINGS.PREFABS.ADVANCEDCRAFTINGTABLE.BIONIC_COMPONENT_RECIPE_DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.ADVANCEDCRAFTINGTABLE.BIONIC_COMPONENT_RECIPE_DESC"
 msgid "Converts {0} to {1}"
-msgstr "Chuyển đổi {0} thành {1}"
+msgstr "Chuyển {0} thành {1}"
 
 #. STRINGS.BUILDINGS.PREFABS.ADVANCEDCRAFTINGTABLE.BIONIC_OVERCLOCK_RECIPE_DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.ADVANCEDCRAFTINGTABLE.BIONIC_OVERCLOCK_RECIPE_DESC"
@@ -13823,7 +13823,7 @@ msgid ""
 "\n"
 "<b>!! WARNING: SYSTEM DAMAGE RISK !!</b>"
 msgstr ""
-"Chuyển đổi {0} thành {1}\n"
+"Chuyển {0} thành {1}\n"
 "\n"
 "<b>!! CẢNH BÁO: NGUY CƠ HƯ HỎNG HỆ THỐNG !!</b>"
 
@@ -13854,7 +13854,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.ADVANCEDCRAFTINGTABLE.GENERIC_RECIPE_DESCRIPTION
 msgctxt "STRINGS.BUILDINGS.PREFABS.ADVANCEDCRAFTINGTABLE.GENERIC_RECIPE_DESCRIPTION"
 msgid "Converts {0} to {1}"
-msgstr "Chuyển đổi {0} thành {1}"
+msgstr "Chuyển {0} thành {1}"
 
 #. STRINGS.BUILDINGS.PREFABS.ADVANCEDCRAFTINGTABLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.ADVANCEDCRAFTINGTABLE.NAME"
@@ -13878,11 +13878,11 @@ msgid ""
 "Duplicants must possess the Advanced Medical Care <link=\"ROLES\">Skill</"
 "link> to treat peers."
 msgstr ""
-"Cho phép bọn đệ quản lý các phương pháp điều trị mạnh mẽ cho bọn đệ bị "
+"Cho phép đệ quản lý các phương pháp điều trị mạnh mẽ cho đệ bị "
 "bệnh.\n"
 "\n"
-"Bọn đệ phải có <link=\"ROLES\">kỹ năng</link> chăm sóc Y tế nâng cao để chữa "
-"trị cho bọn đệ khác."
+"Đệ phải có <link=\"ROLES\">kỹ năng</link> chăm sóc Y tế nâng cao để chữa "
+"trị cho đệ khác."
 
 #. STRINGS.BUILDINGS.PREFABS.ADVANCEDDOCTORSTATION.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.ADVANCEDDOCTORSTATION.NAME"
@@ -13943,7 +13943,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.AIRBORNECREATURELURE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.AIRBORNECREATURELURE.NAME"
 msgid "<link=\"AIRBORNECREATURELURE\">Airborne Critter Lure</link>"
-msgstr "<link=\"AIRBORNECREATURELURE\">Mồi giả</link>"
+msgstr "<link=\"AIRBORNECREATURELURE\">Mồi dụ sinh vật bay</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.AIRBORNECRITTERCONDO.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.AIRBORNECRITTERCONDO.DESC"
@@ -13963,13 +13963,13 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.AIRBORNECRITTERCONDO.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.AIRBORNECRITTERCONDO.NAME"
 msgid "<link=\"AIRBORNECRITTERCONDO\">Airborne Critter Condo</link>"
-msgstr "<link=\"AIRBORNECRITTERCONDO\">Chuồng sinh vật bay</link>"
+msgstr "<link=\"AIRBORNECRITTERCONDO\">Chuồng treo cho sinh vật bay</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.AIRCONDITIONER.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.AIRCONDITIONER.DESC"
 msgid "A thermo regulator doesn't remove heat, but relocates it to a new area."
 msgstr ""
-"Máy điều hòa nhiệt độ không hoàn toàn loại bỏ nhiệt, mà là đưa lượng nhiệt "
+"Bộ điều nhiệt độ không hoàn toàn loại bỏ nhiệt, mà là đưa lượng nhiệt "
 "đó đến một chỗ khác."
 
 #. STRINGS.BUILDINGS.PREFABS.AIRCONDITIONER.EFFECT
@@ -13985,7 +13985,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.AIRCONDITIONER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.AIRCONDITIONER.NAME"
 msgid "<link=\"AIRCONDITIONER\">Thermo Regulator</link>"
-msgstr "<link=\"AIRCONDITIONER\">Máy điều hòa nhiệt</link>"
+msgstr "<link=\"AIRCONDITIONER\">Bộ điều nhiệt</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.AIRFILTER.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.AIRFILTER.DESC"
@@ -14006,7 +14006,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.AIRFILTER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.AIRFILTER.NAME"
 msgid "<link=\"AIRFILTER\">Deodorizer</link>"
-msgstr "<link=\"AIRFILTER\">Máy lọc oxy</link>"
+msgstr "<link=\"AIRFILTER\">Máy khử mùi</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.ALGAEDISTILLERY.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.ALGAEDISTILLERY.DESC"
@@ -14051,7 +14051,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.ALGAEHABITAT.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.ALGAEHABITAT.NAME"
 msgid "<link=\"ALGAEHABITAT\">Algae Terrarium</link>"
-msgstr "<link=\"ALGAEHABITAT\">Tảo cạn</link>"
+msgstr "<link=\"ALGAEHABITAT\">Bể nuôi tảo</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.ALGAEHABITAT.SIDESCREEN_TITLE
 msgctxt "STRINGS.BUILDINGS.PREFABS.ALGAEHABITAT.SIDESCREEN_TITLE"
@@ -14083,7 +14083,7 @@ msgstr ""
 "\n"
 "Đệ phải có <link=\"ROLES\">kỹ năng</link> dược sĩ để chế tạo thuốc.\n"
 "\n"
-"Cần chọn công thức."
+"Đệ chỉ chế tạo khi đã xếp công thức."
 
 #. STRINGS.BUILDINGS.PREFABS.APOTHECARY.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.APOTHECARY.NAME"
@@ -14232,12 +14232,12 @@ msgstr ""
 msgctxt "STRINGS.BUILDINGS.PREFABS.AUTOMINER.DESC"
 msgid ""
 "A robo-miner's range can be viewed at any time by selecting the building."
-msgstr "Có thể xem phạm vi của bobot đào mỏ bất cứ lúc nào bằng cách chọn nó."
+msgstr "Chọn công trình để xem phạm vi hoạt động của robot đào mỏ bất cứ lúc nào."
 
 #. STRINGS.BUILDINGS.PREFABS.AUTOMINER.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.AUTOMINER.EFFECT"
 msgid "Automatically digs out all materials in a set range."
-msgstr "Tự động đào tất cả khoáng sản trong một phạm vi đặt máy."
+msgstr "Tự động đào mọi vật liệu trong phạm vi được thiết lập."
 
 #. STRINGS.BUILDINGS.PREFABS.AUTOMINER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.AUTOMINER.NAME"
@@ -14270,7 +14270,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.BATTERY.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.BATTERY.NAME"
 msgid "<link=\"BATTERY\">Battery</link>"
-msgstr "<link=\"BATTERY\">Pin tiểu</link>"
+msgstr "<link=\"BATTERY\">Pin</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.BATTERYMEDIUM.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BATTERYMEDIUM.DESC"
@@ -14330,50 +14330,50 @@ msgstr ""
 "Hao phí dần theo thời gian.\n"
 "\n"
 "Phải xây dựng trên bệ phóng tên lửa trước."
+#. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.DESC
+msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.DESC"
+msgid "Soak up some relaxing sun rays."
+msgstr "Thư giãn dưới những tia nắng ấm áp."
 
-#. STRINGS.BUILDINGS.PREFABS.BATTERYMODULE.NAME
-msgctxt "STRINGS.BUILDINGS.PREFABS.BATTERYMODULE.NAME"
-msgid "<link=\"BATTERYMODULE\">Battery Module</link>"
-msgstr "<link=\"BATTERYMODULE\">Khoang trữ điện</link>"
-
-#. STRINGS.BUILDINGS.PREFABS.BATTERYSMART.ACTIVATE_TOOLTIP
-msgctxt "STRINGS.BUILDINGS.PREFABS.BATTERYSMART.ACTIVATE_TOOLTIP"
+#. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.EFFECT
+msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.EFFECT"
 msgid ""
-"Sends a <b><style=\"logic_on\">Green Signal</style></b> when battery is less "
-"than <b>{0}%</b> charged, until it is <b>{1}% (High Threshold)</b> charged"
-msgstr ""
-"Gửi <b><style=\"logic_on\">tín hiệu xanh</style></b> khi pin được sạc ít hơn "
-"<b>{0}%</b>, cho đến khi pin được sạc tới <b>{1}% (ngưỡng cao)</b> dung lượng"
-
-#. STRINGS.BUILDINGS.PREFABS.BATTERYSMART.DEACTIVATE_TOOLTIP
-msgctxt "STRINGS.BUILDINGS.PREFABS.BATTERYSMART.DEACTIVATE_TOOLTIP"
-msgid ""
-"Sends a <b><style=\"logic_off\">Red Signal</style></b> when battery is "
-"<b>{0}%</b> charged, until it is less than <b>{1}% (Low Threshold)</b> "
-"charged"
-msgstr ""
-"<b><style=\"logic_off\">Tín hiệu đỏ</style></b> khi pin được sạc <b>{0}%</"
-"b>, cho đến khi pin còn nhỏ hơn <b>{1}% (ngưỡng thấp)</b> dung lượng"
-
-#. STRINGS.BUILDINGS.PREFABS.BATTERYSMART.DESC
-msgctxt "STRINGS.BUILDINGS.PREFABS.BATTERYSMART.DESC"
-msgid ""
-"Smart batteries send a <b><style=\"logic_on\">Green Signal</style></b> when "
-"they require charging."
-msgstr ""
-"Pin thông minh gửi <b><style=\"logic_on\">tín hiệu xanh</style></b> khi "
-"chúng yêu cầu sạc."
-
-#. STRINGS.BUILDINGS.PREFABS.BATTERYSMART.EFFECT
-msgctxt "STRINGS.BUILDINGS.PREFABS.BATTERYSMART.EFFECT"
-msgid ""
-"Stores <link=\"POWER\">Power</link> from generators, then provides that "
-"power to buildings.\n"
+"Duplicants can relax by lounging in <link=\"LIGHT\">Sunlight</link>.\n"
 "\n"
-"Sends a <b><style=\"logic_on\">Green Signal</style></b> or "
-"<b><style=\"logic_off\">Red Signal</style></b> based on the configuration of "
-"the Logic Activation Parameters.\n"
+"Increases Duplicant <link=\"MORALE\">Morale</link>."
+msgstr ""
+"Đệ có thể thư giãn khi nằm dưới <link=\"LIGHT\">ánh nắng</link>.\n"
 "\n"
+"Tăng <link=\"MORALE\">tinh thần</link> cho đệ."
+
+#. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH
+msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH"
+msgid "{attrib}: {amount} (Bright Light)"
+msgstr "{attrib}: {amount} (Ánh sáng mạnh)"
+
+#. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH_TOOLTIP
+msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH_TOOLTIP"
+msgid ""
+"Duplicants will gain {amount} {attrib} if this building is in at least {lux} "
+"light."
+msgstr "Đệ nhận {amount} {attrib} nếu công trình này có ít nhất {lux} ánh sáng."
+
+#. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW
+msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW"
+msgid "{attrib}: {amount} (Dim Light)"
+msgstr "{attrib}: {amount} (Ánh sáng yếu)"
+
+#. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW_TOOLTIP
+msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW_TOOLTIP"
+msgid ""
+"Duplicants will gain {amount} {attrib} if this building is in light dimmer "
+"than {lux}."
+msgstr "Đệ nhận {amount} {attrib} nếu công trình này có ánh sáng yếu hơn {lux}."
+
+#. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.NAME
+msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.NAME"
+msgid "<link=\"BEACHCHAIR\">Beach Chair</link>"
+msgstr "<link=\"BEACHCHAIR\">Ghế tắm nắng</link>"
 "Very slightly loses charge over time."
 msgstr ""
 "Tích <link=\"POWER\">điện</link> từ máy phát, sau đó cung cấp cho các công "
