@@ -7764,7 +7764,7 @@ msgstr ""
 #. STRINGS.BUILDING.STATUSITEMS.BREATHINGSTATIONCHARGES.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BREATHINGSTATIONCHARGES.NAME"
 msgid "Breath Charges {Current}/{Max}"
-msgstr ""
+msgstr "Lượt thở {Current}/{Max}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BREATHINGSTATIONCHARGES.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BREATHINGSTATIONCHARGES.TOOLTIP"
@@ -7777,6 +7777,11 @@ msgid ""
 "Charges are automatically refilled via connected <style=\"KKeyword\">Gas "
 "Pipes</style>"
 msgstr ""
+"Công trình này chứa được tối đa {Max} lượt <style=\"KKeyword\">oxy</style>\n"
+"\n"
+"Đang chứa: {Current}/{Max}\n"
+"\n"
+"Các lượt thở được tự động nạp đầy qua <style=\"KKeyword\">ống khí</style> đã nối"
 
 #. STRINGS.BUILDING.STATUSITEMS.BROADCASTEROUTOFRANGE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BROADCASTEROUTOFRANGE.NAME"
@@ -7823,24 +7828,24 @@ msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.BOOST_LIN
 msgid ""
 "\n"
 "    • {BOOST_PROVIDER_NAME}: {BOOST_EFFECT}"
-msgstr ""
+msgstr "\n    • {BOOST_PROVIDER_NAME}: {BOOST_EFFECT}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.COUNT_TEXT
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.COUNT_TEXT"
 msgid "x{COUNT}"
-msgstr ""
+msgstr "x{COUNT}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.NAME"
 msgid "Optimized {COUNT_TEXT}"
-msgstr ""
+msgstr "Đã tối ưu {COUNT_TEXT}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGBOOSTEDBYSUPPORTBUILDING.TOOLTIP"
 msgid ""
 "One or more support buildings are increasing this building's speed:"
 "{BOOSTS_LIST}"
-msgstr ""
+msgstr "Một hoặc nhiều công trình hỗ trợ đang tăng tốc độ của công trình này:{BOOSTS_LIST}"
 
 #. STRINGS.BUILDING.STATUSITEMS.BUILDINGDISABLED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.BUILDINGDISABLED.NAME"
@@ -9288,7 +9293,7 @@ msgstr "Thu vào"
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPECONDENSEDDAMAGED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPECONDENSEDDAMAGED.NAME"
 msgid "Cold Damage"
-msgstr ""
+msgstr "Hư hại do lạnh"
 
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPECONDENSEDDAMAGED.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPECONDENSEDDAMAGED.TOOLTIP"
@@ -9298,6 +9303,9 @@ msgid ""
 "\n"
 "It requires repair"
 msgstr ""
+"<style=\"KKeyword\">Khí</style> trong ống này quá lạnh và đã gây hư hại\n"
+"\n"
+"Ống cần được sửa chữa"
 
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPEEMPTY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPEEMPTY.NAME"
@@ -9312,7 +9320,7 @@ msgstr "Không có <style=\"KKeyword\">khí</style> nào trong đường ống n
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPENETWORKNOSINK.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPENETWORKNOSINK.NAME"
 msgid "Pipe Network Requires Building Intake"
-msgstr ""
+msgstr "Mạng ống cần đầu hút của công trình"
 
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPENETWORKNOSINK.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPENETWORKNOSINK.TOOLTIP"
@@ -9323,6 +9331,10 @@ msgid ""
 "\n"
 "View intakes and outputs in the Ventilation Overlay {Hotkey/Overlay7}"
 msgstr ""
+"Mạng ống này phải nối với <style=\"KKeyword\">đầu hút của công trình</style> hoặc "
+"<style=\"KKeyword\">van</style> thì chất trong ống mới chảy được\n"
+"\n"
+"Xem các đầu hút và đầu ra trong sơ đồ thông khí {Hotkey/Overlay7}"
 
 #. STRINGS.BUILDING.STATUSITEMS.GASPIPEOBSTRUCTED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.GASPIPEOBSTRUCTED.NAME"
@@ -10097,7 +10109,7 @@ msgstr "Không thể chuyển nhiều hơn nữa"
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEBOILEDDAMAGED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEBOILEDDAMAGED.NAME"
 msgid "Boiling Damage"
-msgstr ""
+msgstr "Hư hại do sôi"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEBOILEDDAMAGED.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEBOILEDDAMAGED.TOOLTIP"
@@ -10107,6 +10119,9 @@ msgid ""
 "\n"
 "It requires repair"
 msgstr ""
+"<style=\"KKeyword\">Chất lỏng</style> trong ống này quá nóng và đã gây hư hại\n"
+"\n"
+"Ống cần được sửa chữa"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEEMPTY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEEMPTY.NAME"
@@ -10121,7 +10136,7 @@ msgstr "Không có <style=\"KKeyword\">chất lỏng</style> nào trong ống"
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEFROZENDAMAGED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEFROZENDAMAGED.NAME"
 msgid "Freezing Damage"
-msgstr ""
+msgstr "Hư hại do đóng băng"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEFROZENDAMAGED.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEFROZENDAMAGED.TOOLTIP"
@@ -10131,11 +10146,14 @@ msgid ""
 "\n"
 "It requires repair"
 msgstr ""
+"<style=\"KKeyword\">Chất lỏng</style> trong ống này quá lạnh và đã gây hư hại\n"
+"\n"
+"Ống cần được sửa chữa"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPENETWORKNOSINK.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPENETWORKNOSINK.NAME"
 msgid "Pipe Network Requires Building Intake"
-msgstr ""
+msgstr "Mạng ống cần đầu hút của công trình"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPENETWORKNOSINK.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPENETWORKNOSINK.TOOLTIP"
@@ -10146,6 +10164,10 @@ msgid ""
 "\n"
 "View intakes and outputs in the Plumbing Overlay {Hotkey/Overlay6}"
 msgstr ""
+"Mạng ống này phải nối với <style=\"KKeyword\">đầu hút của công trình</style> hoặc "
+"<style=\"KKeyword\">van</style> thì chất trong ống mới chảy được\n"
+"\n"
+"Xem các đầu hút và đầu ra trong sơ đồ đường ống {Hotkey/Overlay6}"
 
 #. STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEOBSTRUCTED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.LIQUIDPIPEOBSTRUCTED.NAME"
@@ -11131,22 +11153,22 @@ msgstr "Công trình cần chất làm mát"
 #. STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDCRITTERS.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDCRITTERS.NAME"
 msgid "No Critters Discovered"
-msgstr ""
+msgstr "Chưa phát hiện sinh vật nào"
 
 #. STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDCRITTERS.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDCRITTERS.TOOLTIP"
 msgid "No eligible critters have been discovered yet"
-msgstr ""
+msgstr "Chưa phát hiện sinh vật phù hợp nào"
 
 #. STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDELEMENTS.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDELEMENTS.NAME"
 msgid "No Elements Discovered"
-msgstr ""
+msgstr "Chưa phát hiện nguyên tố nào"
 
 #. STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDELEMENTS.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NODISCOVEREDELEMENTS.TOOLTIP"
 msgid "No eligible resource types have been discovered yet"
-msgstr ""
+msgstr "Chưa phát hiện loại tài nguyên phù hợp nào"
 
 #. STRINGS.BUILDING.STATUSITEMS.NOFILTERELEMENTSELECTED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.NOFILTERELEMENTSELECTED.NAME"
@@ -11617,7 +11639,7 @@ msgstr ""
 #. STRINGS.BUILDING.STATUSITEMS.OUTPUTPIPEFULL_LAVATORY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.OUTPUTPIPEFULL_LAVATORY.NAME"
 msgid "Output Pipe Full"
-msgstr ""
+msgstr "Ống đầu ra đầy"
 
 #. STRINGS.BUILDING.STATUSITEMS.OUTPUTPIPEFULL_LAVATORY.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.OUTPUTPIPEFULL_LAVATORY.TOOLTIP"
@@ -11627,6 +11649,10 @@ msgid ""
 "\n"
 "Blockage must be cleared before contents can be flushed"
 msgstr ""
+"<style=\"KKeyword\">Nước ô nhiễm</style> dư thừa từ những lần đệ sử dụng đã làm tắc "
+"<style=\"KKeyword\">ống</style> đầu ra này\n"
+"\n"
+"Phải dọn chỗ tắc thì chất trong ống mới xả ra được"
 
 #. STRINGS.BUILDING.STATUSITEMS.OUTPUTTILEBLOCKED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.OUTPUTTILEBLOCKED.NAME"
@@ -11827,7 +11853,7 @@ msgstr "Ống này đang nhận {Contents}"
 #. STRINGS.BUILDING.STATUSITEMS.PIPE.TOOLTIP_EMPTY
 msgctxt "STRINGS.BUILDING.STATUSITEMS.PIPE.TOOLTIP_EMPTY"
 msgid "This pipe is empty"
-msgstr ""
+msgstr "Ống này đang rỗng"
 
 #. STRINGS.BUILDING.STATUSITEMS.PIPECONTENTS.CONTENTS
 msgctxt "STRINGS.BUILDING.STATUSITEMS.PIPECONTENTS.CONTENTS"
@@ -12323,18 +12349,18 @@ msgstr "Tên lửa này đã hết nhiên liệu và không thể di chuyển"
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXLOOKINGSANDY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXLOOKINGSANDY.NAME"
 msgid "Beachy"
-msgstr ""
+msgstr "Không khí biển"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXLOOKINGSANDY.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXLOOKINGSANDY.TOOLTIP"
 msgid ""
 "This sculpture makes Duplicants feel like they're on vacation somewhere nice"
-msgstr ""
+msgstr "Tác phẩm điêu khắc này khiến các đệ có cảm giác đang nghỉ dưỡng ở một nơi tuyệt đẹp"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTURECOLLAPSED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTURECOLLAPSED.NAME"
 msgid "Collapsed Sand Art"
-msgstr ""
+msgstr "Tác phẩm cát đã sụp đổ"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTURECOLLAPSED.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTURECOLLAPSED.TOOLTIP"
@@ -12343,11 +12369,14 @@ msgid ""
 "\n"
 "Duplicants can resculpt it during their downtime"
 msgstr ""
+"Tác phẩm điêu khắc bằng cát này đã khô và sụp đổ\n"
+"\n"
+"Các đệ có thể tạc lại nó trong lúc rảnh"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTUREUNSTABLE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTUREUNSTABLE.NAME"
 msgid "Unstable Sand Art"
-msgstr ""
+msgstr "Tác phẩm cát chưa ổn định"
 
 #. STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTUREUNSTABLE.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SANDBOXSCULPTUREUNSTABLE.TOOLTIP"
@@ -12356,6 +12385,9 @@ msgid ""
 "\n"
 "It will dry out and collapse in {TIME}"
 msgstr ""
+"Tác phẩm điêu khắc này làm bằng cát ướt\n"
+"\n"
+"Nó sẽ khô và sụp đổ sau {TIME}"
 
 #. STRINGS.BUILDING.STATUSITEMS.SKILL_POINTS_AVAILABLE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SKILL_POINTS_AVAILABLE.NAME"
@@ -12522,12 +12554,12 @@ msgstr "Chọn một công thức để bắt đầu chế tạo"
 #. STRINGS.BUILDING.STATUSITEMS.STEAMTURBINE_ACTIVE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.STEAMTURBINE_ACTIVE.NAME"
 msgid "Active"
-msgstr ""
+msgstr "Hoạt động"
 
 #. STRINGS.BUILDING.STATUSITEMS.STEAMTURBINE_ACTIVE.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.STEAMTURBINE_ACTIVE.TOOLTIP"
 msgid "This turbine is running"
-msgstr ""
+msgstr "Tuabin này đang chạy"
 
 #. STRINGS.BUILDING.STATUSITEMS.STORAGELOCKER.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.STORAGELOCKER.NAME"
@@ -12744,29 +12776,29 @@ msgstr ""
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGACTIVE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGACTIVE.NAME"
 msgid "Buildings optimized: {COUNT}"
-msgstr ""
+msgstr "Công trình đã tối ưu: {COUNT}"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGACTIVE.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGACTIVE.TOOLTIP"
 msgid ""
 "This support building is currently providing the {BOOST_NAME} effect to the "
 "following buildings:{BUILDING_LIST}"
-msgstr ""
+msgstr "Công trình hỗ trợ này đang cung cấp hiệu ứng {BOOST_NAME} cho các công trình sau:{BUILDING_LIST}"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGINACTIVE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGINACTIVE.NAME"
 msgid "Inactive"
-msgstr ""
+msgstr "Không hoạt động"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGINACTIVE.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGINACTIVE.TOOLTIP"
 msgid "This building will resume function once its requirements are met"
-msgstr ""
+msgstr "Công trình này sẽ hoạt động lại khi đáp ứng đủ yêu cầu"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGNORECEPTORS.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGNORECEPTORS.NAME"
 msgid "Idle"
-msgstr ""
+msgstr "Rảnh rỗi"
 
 #. STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGNORECEPTORS.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SUPPORTBUILDINGNORECEPTORS.TOOLTIP"
@@ -12775,6 +12807,9 @@ msgid ""
 "    • No compatible buildings nearby\n"
 "    • Compatible buildings are already optimized by another support building"
 msgstr ""
+"Công trình này đang rảnh vì một trong các lý do sau:\n"
+"    • Không có công trình tương thích nào ở gần\n"
+"    • Các công trình tương thích đã được một công trình hỗ trợ khác tối ưu"
 
 #. STRINGS.BUILDING.STATUSITEMS.SWITCHSTATUSACTIVE.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.SWITCHSTATUSACTIVE.NAME"
@@ -13004,7 +13039,7 @@ msgstr ""
 #. STRINGS.BUILDING.STATUSITEMS.TRAMPOLINEBOUNCESREMAINING.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.TRAMPOLINEBOUNCESREMAINING.NAME"
 msgid "{BouncesLeft} Visits Remaining"
-msgstr ""
+msgstr "Còn {BouncesLeft} lượt sử dụng"
 
 #. STRINGS.BUILDING.STATUSITEMS.TRAMPOLINEBOUNCESREMAINING.TOOLTIP
 msgctxt "STRINGS.BUILDING.STATUSITEMS.TRAMPOLINEBOUNCESREMAINING.TOOLTIP"
@@ -13012,6 +13047,8 @@ msgid ""
 "{BouncesLeft} more Duplicants can enjoy this amenity before its "
 "<style=\"KKeyword\">Rubber</style> surface will require maintenance"
 msgstr ""
+"Còn {BouncesLeft} đệ có thể tận hưởng tiện nghi này trước khi bề mặt "
+"<style=\"KKeyword\">cao su</style> cần bảo trì"
 
 #. STRINGS.BUILDING.STATUSITEMS.TRANSITTUBEENTRANCEWAXREADY.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.TRANSITTUBEENTRANCEWAXREADY.NAME"
@@ -13199,6 +13236,11 @@ msgid ""
 "    • Duplicants who spend at least <b>{1}</b> of their ride in Turbo Mode "
 "gain extra <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Công trình này đang hoạt động với mức <style=\"KKeyword\">điện</style> tối đa\n"
+"\n"
+"    • Mức tiêu thụ <style=\"KKeyword\">điện</style>: <b>{0}</b>\n"
+"    • Đệ dành ít nhất <b>{1}</b> chuyến đi ở Chế độ tăng tốc sẽ nhận thêm "
+"<style=\"KKeyword\">tinh thần</style>"
 
 #. STRINGS.BUILDING.STATUSITEMS.UNASSIGNED.NAME
 msgctxt "STRINGS.BUILDING.STATUSITEMS.UNASSIGNED.NAME"
@@ -14152,9 +14194,10 @@ msgid ""
 "\n"
 "Improves Duplicant <link=\"SPACENAVIGATION\">Piloting</link> ability, and "
 "increases <link=\"MORALE\">Morale</link>."
-msgstr "Phải được nối với nguồn <link=\"POWER\">Điện</link>."
-""
-"Cải thiện khả năng <link=\"SPACENAVIGATION\">Điều khiển tàu</link> của đệ và tăng <link=\"MORALE\">Tinh thần</link>."
+msgstr ""
+"Phải nối với nguồn <link=\"POWER\">điện</link>.\n"
+"\n"
+"Cải thiện khả năng <link=\"SPACENAVIGATION\">điều khiển tàu</link> của đệ và tăng <link=\"MORALE\">tinh thần</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL"
@@ -14166,19 +14209,19 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL_TOO
 msgid ""
 "Duplicants will gain {amount} {attrib} if Turbo Mode is on for less than "
 "{percent} of their ride"
-msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật Chế độ tăng tốc trong chưa tới {percent} thời gian chuyến đi"
+msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật chế độ Turbo trong chưa đến {percent} quãng đường."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO"
 msgid "{attrib}: {amount} (Turbo Mode)"
-msgstr "{attrib}: {amount} (Chế độ tăng tốc)"
+msgstr "{attrib}: {amount} (chế độ Turbo)"
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if Turbo Mode is on for at least "
 "{percent} of their ride"
-msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật Chế độ tăng tốc trong ít nhất {percent} thời gian chuyến đi"
+msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật chế độ Turbo trong ít nhất {percent} quãng đường."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.NAME"
@@ -14390,7 +14433,7 @@ msgstr "Chi tiết hoạt động"
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.DESC"
 msgid "Soak up some relaxing sun rays."
-msgstr "Đắm mình trong một số tia nắng thư giãn."
+msgstr "Thư giãn dưới những tia nắng ấm áp."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.EFFECT"
@@ -14399,38 +14442,38 @@ msgid ""
 "\n"
 "Increases Duplicant <link=\"MORALE\">Morale</link>."
 msgstr ""
-"Chỗ đệ tắm <link=\"LIGHT\">nắng mặt trời</link>.\n"
+"Đệ có thể thư giãn khi nằm dưới <link=\"LIGHT\">ánh nắng</link>.\n"
 "\n"
 "Tăng <link=\"MORALE\">tinh thần</link> cho đệ."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH"
 msgid "{attrib}: {amount} (Bright Light)"
-msgstr "{attrib}: {amount} (ánh sáng)"
+msgstr "{attrib}: {amount} (Ánh sáng mạnh)"
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if this building is in at least {lux} "
 "light."
-msgstr "Đệ sẽ được {amount} {attrib} nếu công trình này ở trong {lux} mờ."
+msgstr "Đệ nhận {amount} {attrib} nếu công trình này có ít nhất {lux} ánh sáng."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW"
 msgid "{attrib}: {amount} (Dim Light)"
-msgstr "{attrib}: {amount} (ánh sáng mờ)"
+msgstr "{attrib}: {amount} (Ánh sáng yếu)"
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if this building is in light dimmer "
 "than {lux}."
-msgstr "Đệ sẽ được {amount} {attrib} nếu công trình này ở trong {lux}."
+msgstr "Đệ nhận {amount} {attrib} nếu công trình này có ánh sáng yếu hơn {lux}."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.NAME"
 msgid "<link=\"BEACHCHAIR\">Beach Chair</link>"
-msgstr "<link=\"BEACHCHAIR\">Ghế bãi biển</link>"
+msgstr "<link=\"BEACHCHAIR\">Ghế tắm nắng</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.BED.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BED.DESC"
@@ -14548,7 +14591,7 @@ msgstr "<link=\"BEEHIVE\">Tổ ong cánh cứng</link>"
 #. STRINGS.BUILDINGS.PREFABS.BEEHIVE.SUBTITLE
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEEHIVE.SUBTITLE"
 msgid "Uranium-Refining Hostile Critter Home"
-msgstr "Nhà của sinh vật thù địch tinh luyện Uranium"
+msgstr "Nơi ở của sinh vật thù địch tinh luyện uranium"
 
 #. STRINGS.BUILDINGS.PREFABS.BIODIESELENGINE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BIODIESELENGINE.DESC"
@@ -19188,7 +19231,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.FORGETOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.FORGETOOLS.NAME"
 msgid "<link=\"FORGETOOLS\">Forge Tools</link>"
-msgstr "<link=\"FORGETOOLS\">Dụng cụ rèn</link>"
+msgstr "<link=\"FORGETOOLS\">Bộ dụng cụ rèn</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.FOSSILDIG.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.FOSSILDIG.DESC"
@@ -21765,7 +21808,7 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.KITCHENTOOLS.NAME"
 msgid "<link=\"KITCHENTOOLS\">Cooking Tools</link>"
-msgstr "<link=\"KITCHENTOOLS\">Dụng cụ nấu ăn</link>"
+msgstr "<link=\"KITCHENTOOLS\">Bộ dụng cụ nấu ăn</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.LADDER.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.LADDER.DESC"
@@ -29782,8 +29825,9 @@ msgid ""
 "compatible buildings.\n"
 "\n"
 "This building does not require Duplicant operation."
-msgstr "Tăng nhẹ tốc độ <link=\"RESEARCH\">Nghiên cứu</link> tại các công trình tương thích."
-""
+msgstr ""
+"Tăng nhẹ tốc độ <link=\"RESEARCH\">nghiên cứu</link> tại các công trình tương thích.\n"
+"\n"
 "Công trình này không cần đệ vận hành."
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.EFFECT_RESEARCH
@@ -29793,14 +29837,14 @@ msgid ""
 "compatible buildings.\n"
 "\n"
 "<b>Compatible buildings:</b>{LIST}"
-msgstr "Tăng nhẹ tốc độ <link=\"RESEARCH\">Nghiên cứu</link> tại các công trình tương thích."
-""
+msgstr "Tăng nhẹ tốc độ <link=\"RESEARCH\">nghiên cứu</link> tại các công trình tương thích.\n"
+"\n"
 "<b>Công trình tương thích:</b>{LIST}"
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.NAME"
 msgid "<link=\"RESEARCHARCHIVES\">Study Tools</link>"
-msgstr "<link=\"RESEARCHARCHIVES\">Dụng cụ học tập</link>"
+msgstr "<link=\"RESEARCHARCHIVES\">Bộ dụng cụ học tập</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHCENTER.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.RESEARCHCENTER.DESC"
@@ -30656,12 +30700,12 @@ msgstr "<link=\"RUSTDEOXIDIZER\">Máy khử gỉ sắt</link>"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.ART_QUALITY
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.ART_QUALITY"
 msgid "Art Quality"
-msgstr "Chất lượng nghệ thuật"
+msgstr "Độ tinh xảo"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.DESC"
 msgid "Sand art is naturally unstable and will eventually collapse."
-msgstr "Nghệ thuật trên cát vốn không ổn định và cuối cùng sẽ sụp đổ."
+msgstr "Tác phẩm cát vốn mong manh, rồi sẽ đến lúc đổ sụp."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.EFFECT"
@@ -30670,24 +30714,25 @@ msgid ""
 "session on their breaks.\n"
 "\n"
 "No artistic skill is required."
-msgstr "Cho phép đệ tận hưởng một buổi chơi giúp tăng <link=\"MORALE\">Tinh thần</link> trong giờ nghỉ."
-""
+msgstr ""
+"Cho phép đệ tận hưởng một buổi chơi giúp tăng <link=\"MORALE\">tinh thần</link> trong giờ nghỉ.\n"
+"\n"
 "Không cần kỹ năng nghệ thuật."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.DESC"
 msgid "It has the strength of a billion billion tiny grains of sand."
-msgstr "Nó có sức mạnh của một tỷ tỷ hạt cát li ti."
+msgstr "Nó bền chắc nhờ hàng tỷ tỷ hạt cát nhỏ li ti."
+
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME"
 msgid "Fortress of Sanditude"
-msgstr "Pháo đài Cátitude"
-
+msgstr "Pháo đài Cát Lực"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC"
 msgid "Its twin turrets are taller than the Duplicant who built them."
-msgstr "Hai tháp canh của nó cao hơn cả đệ đã xây nên chúng."
+msgstr "Hai tháp canh cao hơn cả đệ đã xây nên chúng."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.NAME"
@@ -30698,7 +30743,7 @@ msgstr "Lâu đài cát"
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.DESC"
 msgid ""
 "A simple collection of turrets, unbound by the constraints of architecture."
-msgstr "Một cụm tháp canh đơn giản, không bị ràng buộc bởi giới hạn của kiến trúc."
+msgstr "Một cụm tháp canh đơn sơ, không bị giới hạn bởi khuôn phép kiến trúc."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.NAME"
@@ -30709,7 +30754,7 @@ msgstr "Lâu đài cát"
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.DESC"
 msgid ""
 "An aquatic critter gazes beseechingly up toward the sky, hoping for treats."
-msgstr "Một sinh vật thủy sinh ngước mắt khẩn cầu lên trời, mong được cho đồ ăn vặt."
+msgstr "Một sinh vật thủy sinh ngước nhìn trời đầy khẩn khoản, mong được cho đồ ăn ngon."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.NAME"
@@ -30719,7 +30764,7 @@ msgstr "Lời khẩn cầu"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.DESC"
 msgid "This royal Glo Squid is finally ready to come out of its shell."
-msgstr "Con Mực phát quang hoàng gia này cuối cùng cũng sẵn sàng chui ra khỏi vỏ."
+msgstr "Vị Mực phát quang hoàng gia này cuối cùng cũng sẵn sàng chui ra khỏi vỏ."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.NAME"
@@ -30729,7 +30774,7 @@ msgstr "Vua Clampum"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.DESC"
 msgid "A specially-trained Orehull helps its master navigate deep waters."
-msgstr "Một Cua quặng được huấn luyện đặc biệt giúp người chủ định hướng trong vùng nước sâu."
+msgstr "Một Cua quặng được huấn luyện đặc biệt giúp chủ nhân tìm đường qua vùng nước sâu."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.NAME"
@@ -30739,38 +30784,38 @@ msgstr "Người dẫn đường"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.DESC"
 msgid "One of these Blowters is fighting to hold back a very large burp."
-msgstr "Một con Cá phồng đang cố nhịn một cú ợ cực lớn."
+msgstr "Một con Cá phồng đang cố nhịn một cú ợ thật lớn."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.NAME"
 msgid "Fishy Kiss"
-msgstr "Nụ hôn tanh tưởi"
+msgstr "Nụ hôn cá"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.DESC"
 msgid "A pair of Seaquines prepare to engage in a deepsea disco dance-off."
-msgstr "Một cặp cá ngựa chuẩn bị đấu nhảy disco dưới đáy biển."
+msgstr "Một cặp Seaquine chuẩn bị so tài nhảy disco dưới đáy biển."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.NAME"
 msgid "A Deep Bow"
-msgstr "Một cú cúi chào sâu"
+msgstr "Cú cúi chào sâu"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.DESC"
 msgid ""
 "A series of artfully arranged aquatic shapes dreamed up by a happy Duplicant."
-msgstr "Một loạt hình khối thủy sinh được sắp đặt đầy nghệ thuật, do một đệ vui vẻ nghĩ ra."
+msgstr "Một loạt hình khối thủy sinh được sắp đặt đầy nghệ thuật, do một đệ vui tính nghĩ ra."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.NAME"
 msgid "Shell-ebrate"
-msgstr "Vỏ ốc vui vẻ"
+msgstr "Mừng vỏ ốc"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.DESC"
 msgid "This grainy character looks like they're winning a game of Limbo."
-msgstr "Nhân vật đầy hạt này trông như đang thắng một ván Limbo."
+msgstr "Nhân vật lấm hạt này trông như sắp thắng cuộc thi chui gầm Limbo."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.NAME"
@@ -30782,7 +30827,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSER
 msgid ""
 "Something about the way this sand has been sculpted makes Duplicants' mouths "
 "water."
-msgstr "Cách lớp cát này được tạo hình khiến đệ chảy nước miếng."
+msgstr "Cách nặn cát này khiến các đệ thèm chảy nước miếng."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSERVE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSERVE.NAME"
@@ -30794,7 +30839,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFIS
 msgid ""
 "The sculptor declined to include the critter's sixth limb, citing artistic "
 "liberty."
-msgstr "Nhà điêu khắc đã không thêm chi thứ sáu của sinh vật, viện lý do tự do nghệ thuật."
+msgstr "Nhà điêu khắc không thêm chi thứ sáu của sinh vật, viện lý do tự do nghệ thuật."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFISH_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_STARFISH_SIMPLE.NAME"
@@ -30806,7 +30851,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTO
 msgid ""
 "Celebrates a possible future reunion between the sculptor and their long-"
 "departed friend."
-msgstr "Tôn vinh khả năng một ngày nào đó nhà điêu khắc sẽ đoàn tụ với người bạn đã ra đi từ lâu."
+msgstr "Mừng trước khả năng nhà điêu khắc sẽ đoàn tụ với người bạn đã rời xa từ lâu."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTONE_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_TOMBSTONE_SIMPLE.NAME"
@@ -32420,9 +32465,7 @@ msgid ""
 "least <b>{0}%</b> full and remains above <b>{1}% (Base Limit)</b>\n"
 "\n"
 "Slide to adjust this threshold"
-msgstr "Gửi <b><style=\"logic_on\">Tín hiệu xanh</style></b> khi kho đầy ít nhất <b>{0}%</b> và vẫn cao hơn <b>{1}% (Giới hạn cơ sở)</b>"
-""
-"Trượt để điều chỉnh ngưỡng này"
+msgstr "Gửi <b><style=\"logic_on\">Tín hiệu xanh</style></b> khi kho đầy ít nhất <b>{0}%</b> và vẫn cao hơn <b>{1}% (Giới hạn cơ sở)</b>\n\nTrượt để điều chỉnh ngưỡng này"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DEACTIVATE_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DEACTIVATE_TOOLTIP"
@@ -32431,9 +32474,7 @@ msgid ""
 "percentage is below <b>{0}%</b>\n"
 "\n"
 "Slide to adjust this threshold"
-msgstr "Gửi <b><style=\"logic_off\">Tín hiệu đỏ</style></b> khi phần trăm khối lượng trong kho dưới <b>{0}%</b>"
-""
-"Trượt để điều chỉnh ngưỡng này"
+msgstr "Gửi <b><style=\"logic_off\">Tín hiệu đỏ</style></b> khi phần trăm khối lượng trong kho dưới <b>{0}%</b>\n\nTrượt để điều chỉnh ngưỡng này"
 
 #. STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.STORAGELOCKERSMART.DESC"
@@ -33173,9 +33214,7 @@ msgid ""
 "\n"
 "Increases Duplicant <link=\"MORALE\">Morale</link> and improves their "
 "athleticism."
-msgstr "Dùng <link=\"RUBBER\">Cao su</link> để giúp đệ hồi phục sau stress của cuộc sống thuộc địa."
-""
-"Tăng <link=\"MORALE\">Tinh thần</link> và cải thiện thể lực của đệ."
+msgstr "Dùng <link=\"RUBBER\">cao su</link> giúp đệ hồi phục sau căng thẳng của cuộc sống thuộc địa.\n\nTăng <link=\"MORALE\">tinh thần</link> và cải thiện thể lực của đệ."
 
 #. STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.NAME"
@@ -33331,12 +33370,9 @@ msgid ""
 "\n"
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
-msgstr ""
-"Phân phối <link=\"MILK\">sữa</link> tới <link=\"CREATURES\">sinh vật</link> "
-"thủy sinh.\n"
+msgstr "Phân phối <link=\"MILK\">sữa Brackene</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
 "\n"
-"Uống từ đài phun giúp cải thiện đáng kể tâm trạng <link=\"CREATURES\">sinh "
-"vật</link>."
+"Việc tiếp cận vòi phun cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.EFFECT_DLC5
 msgctxt "STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.EFFECT_DLC5"
@@ -33346,9 +33382,7 @@ msgid ""
 "\n"
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
-msgstr "Phân phối <link=\"MILK\">Brackene</link> hoặc <link=\"INK\">Mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh."
-""
-"Việc tiếp cận vòi phun cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
+msgstr "Phân phối <link=\"MILK\">Brackene</link> hoặc <link=\"INK\">mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n\nTiếp cận vòi phun sẽ cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
 #. STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.UNDERWATERMILKFEEDER.NAME"
@@ -34351,10 +34385,7 @@ msgid ""
 "Increases the fabrication speed for compatible buildings placed nearby.\n"
 "\n"
 "This building does not require Duplicant operation."
-msgstr ""
-"Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n"
-"\n"
-"Công trình này không cần đệ vận hành."
+msgstr "Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n\nCông trình này không cần đệ vận hành."
 
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.EFFECT_RESEARCH
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.EFFECT_RESEARCH"
@@ -34362,15 +34393,12 @@ msgid ""
 "Increases the fabrication speed for compatible buildings placed nearby.\n"
 "\n"
 "<b>Compatible buildings:</b>{LIST}"
-msgstr ""
-"Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n"
-"\n"
-"<b>Công trình tương thích:</b>{LIST}"
+msgstr "Tăng tốc độ chế tạo các công trình tương thích được đặt gần đó.\n\n<b>Công trình tương thích:</b>{LIST}"
 
 #. STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.WORKSHOPTOOLS.NAME"
 msgid "<link=\"WORKSHOPTOOLS\">Workshop Tools</link>"
-msgstr "<link=\"WORKSHOPTOOLS\">Dụng cụ xưởng</link>"
+msgstr "<link=\"WORKSHOPTOOLS\">Bộ dụng cụ xưởng</link>"
 
 #. STRINGS.BUILDINGS.REPAIRABLE.DISABLE_AUTOREPAIR.NAME
 msgctxt "STRINGS.BUILDINGS.REPAIRABLE.DISABLE_AUTOREPAIR.NAME"
@@ -41112,12 +41140,12 @@ msgid ""
 "environment is, they will consider both "
 "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> and "
 "<link=\"CRITTERCATEGORYLAND\">Land</link>-based critters.\r\n"
-msgstr ""
+msgstr "Các sinh vật lơ lửng hoặc bay khắp thế giới. Phần lớn chúng hiền lành, nhưng một số loài <link=\"CRITTERCATEGORYHOSTILE\">hung dữ</link> và cần được tiếp cận hết sức thận trọng.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính cả sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link> và sinh vật <link=\"CRITTERCATEGORYLAND\">trên cạn</link>.\r\n"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AIRBORNE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AIRBORNE.TITLE"
 msgid "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.DESCRIPTION"
@@ -41130,12 +41158,12 @@ msgid ""
 "<link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> and "
 "<link=\"CRITTERCATEGORYLAND\">Land</link>-based critters, and ignore "
 "<link=\"CRITTERCATEGORYAQUATIC\">Aquatic</link> species."
-msgstr ""
+msgstr "Nhóm sinh vật đa năng có thể sống thoải mái cả trên cạn lẫn trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính sinh vật <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link> và <link=\"CRITTERCATEGORYLAND\">trên cạn</link>, nhưng bỏ qua các loài <link=\"CRITTERCATEGORYAQUATIC\">dưới nước</link>."
 
 #. STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AMPHIBIOUS.TITLE"
 msgid "<link=\"CRITTERCATEGORYAMPHIBIOUS\">Amphibious</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYAMPHIBIOUS\">Lưỡng cư</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.AQUATIC.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AQUATIC.DESCRIPTION"
@@ -41147,12 +41175,12 @@ msgid ""
 "When calculating how <link=\"CREATURES::GUIDE::MOOD\">Crowded</link> their "
 "environment is, aquatic critters will consider only their fellow pool "
 "inhabitants."
-msgstr ""
+msgstr "Các sinh vật tiến hóa để phát triển mạnh trong môi trường <link=\"ELEMENTSLIQUID\">nước</link>. Nếu bị đưa lên cạn, chúng sẽ quẫy đạp cho đến khi tìm được đường trở lại hồ nước.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, sinh vật dưới nước chỉ tính những sinh vật khác cùng sống trong hồ."
 
 #. STRINGS.CODEX.CRITTER_TYPES.AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.AQUATIC.TITLE"
 msgid "<link=\"CRITTERCATEGORYAQUATIC\">Aquatic</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYAQUATIC\">Dưới nước</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.DESCRIPTION"
@@ -41162,24 +41190,24 @@ msgid ""
 "If carnivores feel that their habitat is too "
 "<link=\"CREATURES::GUIDE::MOOD\">Crowded</link>, they will cull excess prey "
 "critters until the population becomes tolerable once more."
-msgstr ""
+msgstr "Các sinh vật ăn những sinh vật nhỏ hơn trong môi trường sống.\n\nNếu cảm thấy nơi ở quá <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link>, sinh vật ăn thịt sẽ loại bớt con mồi cho đến khi số lượng trở lại mức chấp nhận được."
 
 #. STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CARNIVORE.TITLE"
 msgid "<link=\"CRITTERCATEGORYCARNIVORE\">Carnivores</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYCARNIVORE\">Ăn thịt</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.CLEANSING.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CLEANSING.DESCRIPTION"
 msgid ""
 "Critters who eliminate or reduce <link=\"DISEASE\">Germs</link> from certain "
 "elements of their environments."
-msgstr ""
+msgstr "Các sinh vật loại bỏ hoặc làm giảm <link=\"DISEASE\">vi khuẩn</link> trong một số thành phần của môi trường sống."
 
 #. STRINGS.CODEX.CRITTER_TYPES.CLEANSING.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.CLEANSING.TITLE"
 msgid "<link=\"CRITTERCATEGORYCLEANSING\">Purifying</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYCLEANSING\">Thanh lọc</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.DESCRIPTION"
@@ -41191,12 +41219,12 @@ msgid ""
 "\n"
 "Maintaining populations of these critters in the right areas can reduce the "
 "burden of farming or ranching work borne by my Duplicants."
-msgstr ""
+msgstr "Các sinh vật có tập tính tự nhiên phù hợp với việc trồng trọt và chăn nuôi, nếu được hướng dẫn đúng cách. Một số giúp ấp trứng, số khác gieo <link=\"PLANTS\">hạt giống</link> hoặc thu hoạch <link=\"PLANTCATEGORYMAKESORISFOOD\">cây trồng</link>.\n\nDuy trì số lượng các sinh vật này ở đúng nơi có thể giảm bớt khối lượng công việc trồng trọt hoặc chăn nuôi cho các đệ của tôi."
 
 #. STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.FARM_FRIENDLY.TITLE"
 msgid "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Farm-Friendly</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYFARMFRIENDLY\">Bạn của nhà nông</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.HOSTILE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.HOSTILE.DESCRIPTION"
@@ -41206,12 +41234,12 @@ msgid ""
 "\n"
 "Other critters become dangerous only when their eggs are nearby, triggering "
 "their protective instincts."
-msgstr ""
+msgstr "Một số loài vốn hung dữ với đệ và các sinh vật sống khác, nên luôn phải được tiếp cận thận trọng.\n\nNhững sinh vật khác chỉ trở nên nguy hiểm khi trứng của chúng ở gần, khơi dậy bản năng bảo vệ."
 
 #. STRINGS.CODEX.CRITTER_TYPES.HOSTILE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.HOSTILE.TITLE"
 msgid "<link=\"CRITTERCATEGORYHOSTILE\">Hostile</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYHOSTILE\">Hung dữ</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.LAND.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.LAND.DESCRIPTION"
@@ -41224,12 +41252,12 @@ msgid ""
 "When calculating how <link=\"CREATURES::GUIDE::MOOD\">Crowded</link> their "
 "environment is, they will consider both <link=\"CRITTERCATEGORYLAND\">Land</"
 "link>-based and <link=\"CRITTERCATEGORYAIRBORNE\">Airborne</link> critters."
-msgstr ""
+msgstr "Sinh vật sống trên cạn có thể sống sót trong thời gian ngắn ở các hồ <link=\"ELEMENTSLIQUID\">nước</link>, cho những <link=\"RANCHING1\">người chăn nuôi</link> tinh mắt cơ hội cứu chúng trước khi chết đuối.\n\nKhi tính mức độ <link=\"CREATURES::GUIDE::MOOD\">Đông đúc</link> của môi trường, chúng tính cả sinh vật <link=\"CRITTERCATEGORYLAND\">trên cạn</link> và <link=\"CRITTERCATEGORYAIRBORNE\">Bay trên không</link>."
 
 #. STRINGS.CODEX.CRITTER_TYPES.LAND.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.LAND.TITLE"
 msgid "<link=\"CRITTERCATEGORYLAND\">Land</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYLAND\">Trên cạn</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION"
@@ -41239,7 +41267,7 @@ msgid ""
 "\n"
 "Particular foods or environments may be required in order to encourage "
 "replenishment of the critter's resources."
-msgstr ""
+msgstr "Sinh vật cho ra các tài nguyên <link=\"ELEMENTSLIQUID\">chất lỏng</link>, có thể vắt tại <link=\"MILKINGSTATION\">Trạm vắt sữa</link>.\n\nĐể chúng hồi phục tài nguyên, có thể cần cho chúng ăn những loại thức ăn nhất định hoặc đưa chúng vào môi trường phù hợp."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION_DLC5
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MILKABLE.DESCRIPTION_DLC5"
@@ -41250,12 +41278,12 @@ msgid ""
 "\n"
 "Particular foods or environments may be required in order to encourage "
 "replenishment of the critter's resources."
-msgstr ""
+msgstr "Sinh vật cho ra các tài nguyên <link=\"ELEMENTSLIQUID\">chất lỏng</link>, có thể vắt tại <link=\"MILKINGSTATION\">Trạm vắt sữa</link> hoặc <link=\"UNDERWATERMILKINGSTATION\">Trạm vắt sữa thủy sinh</link>.\n\nĐể chúng hồi phục tài nguyên, có thể cần cho chúng ăn những loại thức ăn nhất định hoặc đưa chúng vào môi trường phù hợp."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MILKABLE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MILKABLE.TITLE"
 msgid "<link=\"CRITTERCATEGORYMILKABLE\">Milkable</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYMILKABLE\">Có thể vắt sữa</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.MOLTING.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MOLTING.DESCRIPTION"
@@ -41263,12 +41291,12 @@ msgid ""
 "Critters who regularly shed their exoskeletons. These molted objects can be "
 "retrieved by my Duplicants and processed into useful "
 "<link=\"ELEMENTSSOLID\">Solid</link> materials."
-msgstr ""
+msgstr "Các sinh vật thường xuyên lột xác. Đệ có thể thu nhặt lớp vỏ chúng bỏ lại rồi xử lý thành các vật liệu <link=\"ELEMENTSSOLID\">rắn</link> hữu ích."
 
 #. STRINGS.CODEX.CRITTER_TYPES.MOLTING.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.MOLTING.TITLE"
 msgid "<link=\"CRITTERCATEGORYMOLTING\">Molting</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYMOLTING\">Lột xác</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.POLLINATOR.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.POLLINATOR.DESCRIPTION"
@@ -41276,12 +41304,12 @@ msgid ""
 "Critters who instinctively tend to <link=\"PLANTS\">Plants</link> and help "
 "them grow faster. Some pollinators have strong bonds with specific types of "
 "plants, while others have a broader interest."
-msgstr ""
+msgstr "Các sinh vật theo bản năng chăm sóc <link=\"PLANTS\">cây</link> và giúp cây lớn nhanh hơn. Một số loài thụ phấn gắn bó mạnh mẽ với một số loại cây, trong khi những loài khác quan tâm đến nhiều loại cây hơn."
 
 #. STRINGS.CODEX.CRITTER_TYPES.POLLINATOR.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.POLLINATOR.TITLE"
 msgid "<link=\"CRITTERCATEGORYPOLLINATOR\">Pollinators</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYPOLLINATOR\">Thụ phấn</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.PRODUCES_LIGHT.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.PRODUCES_LIGHT.DESCRIPTION"
@@ -41291,24 +41319,24 @@ msgid ""
 "\n"
 "These bright critters may also fulfil some <link=\"PLANTS\">Plants'</link> "
 "light requirements for growth."
-msgstr ""
+msgstr "Các sinh vật tạo ra <link=\"LIGHT\">ánh sáng</link>, cải thiện <link=\"MORALE\">tinh thần</link> của các đệ và giúp họ làm việc nhanh hơn.\n\nNhững sinh vật phát sáng này cũng có thể đáp ứng một phần nhu cầu ánh sáng để <link=\"PLANTS\">cây</link> phát triển."
 
 #. STRINGS.CODEX.CRITTER_TYPES.PRODUCES_LIGHT.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.PRODUCES_LIGHT.TITLE"
 msgid "<link=\"CRITTERCATEGORYLIGHTPRODUCING\">Light-Producing</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYLIGHTPRODUCING\">Phát sáng</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.PRODUCES_OXYGEN.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.PRODUCES_OXYGEN.DESCRIPTION"
 msgid ""
 "Critters who release <link=\"OXYGEN\">Oxygen</link> into their environments, "
 "creating pockets of breathable air for my Duplicants."
-msgstr ""
+msgstr "Các sinh vật thải <link=\"OXYGEN\">oxy</link> vào môi trường, tạo ra những túi không khí có thể hít thở cho các đệ của tôi."
 
 #. STRINGS.CODEX.CRITTER_TYPES.PRODUCES_OXYGEN.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.PRODUCES_OXYGEN.TITLE"
 msgid "<link=\"CRITTERCATEGORYOXYGENPRODUCING\">Oxygen-Producing</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYOXYGENPRODUCING\">Tạo oxy</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.DESCRIPTION
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.DESCRIPTION"
@@ -41319,7 +41347,7 @@ msgid ""
 "\n"
 "Particular <link=\"FOOD\">Foods</link> or environments may be required in "
 "order to encourage regrowth."
-msgstr ""
+msgstr "Các sinh vật tạo ra vật liệu <link=\"ELEMENTSSOLID\">rắn</link>, có thể thường xuyên thu hoạch tại <link=\"SHEARINGSTATION\">Trạm xén lông</link>.\n\nCó thể cần cho chúng ăn <link=\"FOOD\">thức ăn</link> đặc biệt hoặc đưa chúng vào môi trường phù hợp để khuyến khích vật liệu mọc lại."
 
 #. STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.DESCRIPTION_DLC5
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.DESCRIPTION_DLC5"
@@ -41331,17 +41359,17 @@ msgid ""
 "\n"
 "Particular <link=\"FOOD\">Foods</link> or environments may be required in "
 "order to encourage regrowth. "
-msgstr ""
+msgstr "Các sinh vật tạo ra vật liệu <link=\"ELEMENTSSOLID\">rắn</link>, có thể thường xuyên thu hoạch tại <link=\"SHEARINGSTATION\">Trạm xén lông</link> hoặc <link=\"UNDERWATERSHEARINGSTATION\">Trạm xén lông dưới nước</link>.\n\nCó thể cần cho chúng ăn <link=\"FOOD\">thức ăn</link> đặc biệt hoặc đưa chúng vào môi trường phù hợp để khuyến khích vật liệu mọc lại."
 
 #. STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.SHEARABLE.TITLE"
 msgid "<link=\"CRITTERCATEGORYSHEARABLE\">Shearable</link>"
-msgstr ""
+msgstr "<link=\"CRITTERCATEGORYSHEARABLE\">Có thể xén</link>"
 
 #. STRINGS.CODEX.CRITTER_TYPES.TITLE
 msgctxt "STRINGS.CODEX.CRITTER_TYPES.TITLE"
 msgid "<link=\"CREATURES::TYPES\">Critters by Type</link>"
-msgstr ""
+msgstr "<link=\"CREATURES::TYPES\">Sinh vật theo loại</link>"
 
 #. STRINGS.CODEX.CRITTERDELIVERY.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.CRITTERDELIVERY.BODY.CONTAINER1"
@@ -43913,7 +43941,7 @@ msgstr "Thành phần nấu ăn"
 #. STRINGS.CODEX.HEADERS.REFERENCES
 msgctxt "STRINGS.CODEX.HEADERS.REFERENCES"
 msgid "Reference Materials"
-msgstr ""
+msgstr "Tài liệu tham khảo"
 
 #. STRINGS.CODEX.HEADERS.ROLE_PERKS
 msgctxt "STRINGS.CODEX.HEADERS.ROLE_PERKS"
@@ -50263,24 +50291,24 @@ msgid ""
 "Plants that produce <link=\"POLLENGERMS\">Floral Scent</link>, which is "
 "enjoyed by some Duplicants but will cause discomfort for those with the "
 "Allergies trait."
-msgstr ""
+msgstr "Các loài cây tạo ra <link=\"POLLENGERMS\">hương hoa</link>, được một số đệ yêu thích nhưng gây khó chịu cho những ai có đặc điểm Dị ứng."
 
 #. STRINGS.CODEX.PLANT_TYPES.ALLERGEN.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.ALLERGEN.TITLE"
 msgid "<link=\"PLANTCATEGORYALLERGEN\">Scented</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYALLERGEN\">Có mùi</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.AQUATIC.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.AQUATIC.DESCRIPTION"
 msgid ""
 "Plants that require <link=\"ELEMENTSLIQUID\">Liquid</link> environments for "
 "growth."
-msgstr ""
+msgstr "Các loài cây cần môi trường <link=\"ELEMENTSLIQUID\">nước</link> để phát triển."
 
 #. STRINGS.CODEX.PLANT_TYPES.AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.AQUATIC.TITLE"
 msgid "<link=\"PLANTCATEGORYAQUATIC\">Aquatic</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYAQUATIC\">Dưới nước</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.CARNIVORE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.CARNIVORE.DESCRIPTION"
@@ -50289,12 +50317,12 @@ msgid ""
 "<link=\"CREATURES\">Critters</link>.\n"
 "\n"
 "They pose no danger to my Duplicants."
-msgstr ""
+msgstr "Các loài cây lớn lên nhờ bẫy và ăn những <link=\"CREATURES\">sinh vật</link> không đề phòng.\n\nChúng không gây nguy hiểm cho các đệ của tôi."
 
 #. STRINGS.CODEX.PLANT_TYPES.CARNIVORE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.CARNIVORE.TITLE"
 msgid "<link=\"PLANTCATEGORYCARNIVORE\">Carnivorous</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYCARNIVORE\">Ăn thịt</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.DECORATIVE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.DECORATIVE.DESCRIPTION"
@@ -50304,12 +50332,12 @@ msgid ""
 "<link=\"STRESS\">Stress</link>\n"
 "\n"
 "Only decorative plant seeds can be planted in pots."
-msgstr ""
+msgstr "Các loài cây đẹp mắt làm tăng <link=\"DECOR\">điểm trang trí</link> trong môi trường, cải thiện <link=\"MORALE\">tinh thần</link> của các đệ và giảm <link=\"STRESS\">căng thẳng</link>.\n\nChỉ hạt giống cây trang trí mới có thể trồng trong chậu."
 
 #. STRINGS.CODEX.PLANT_TYPES.DECORATIVE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.DECORATIVE.TITLE"
 msgid "<link=\"PLANTCATEGORYDECORATIVE\">Decor</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYDECORATIVE\">Trang trí</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.FARMABLE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FARMABLE.DESCRIPTION"
@@ -50317,72 +50345,72 @@ msgid ""
 "Plants that produce seeds which can be planted in <link=\"FARMTILE\">Farm "
 "Tiles</link> or other eligible <link=\"GROUPFARMBUILDING\">farm buildings</"
 "link> by Duplicants or <link=\"SQUIRRELSPECIES\">Pips</link>."
-msgstr ""
+msgstr "Các loài cây tạo ra hạt giống để các đệ hoặc <link=\"SQUIRRELSPECIES\">Pip</link> trồng trong <link=\"FARMTILE\">ô trồng trọt</link> hoặc các <link=\"GROUPFARMBUILDING\">công trình nông trại</link> phù hợp khác."
 
 #. STRINGS.CODEX.PLANT_TYPES.FARMABLE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FARMABLE.TITLE"
 msgid "<link=\"PLANTCATEGORYFARMABLE\">Farmable</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYFARMABLE\">Cây trồng được</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.DESCRIPTION"
 msgid ""
 "Edible single-serving plants that my Duplicants can discover by exploring "
 "the world. Forageable plants do not produce seeds, and cannot be farmed."
-msgstr ""
+msgstr "Các loài cây ăn được, mỗi cây chỉ cho một phần, mà các đệ có thể tìm thấy khi khám phá thế giới. Chúng không tạo hạt giống và không thể trồng trong nông trại."
 
 #. STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.FORAGE_ONLY.TITLE"
 msgid "<link=\"PLANTCATEGORYFORAGEONLY\">Forageable</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYFORAGEONLY\">Cây mọc hoang</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.HOSTILE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.HOSTILE.DESCRIPTION"
 msgid ""
 "Plants that pose a danger to my Duplicants. They are valuable to my colony, "
 "but should be approached with caution."
-msgstr ""
+msgstr "Các loài cây gây nguy hiểm cho các đệ. Chúng có giá trị với thuộc địa, nhưng cần được tiếp cận thận trọng."
 
 #. STRINGS.CODEX.PLANT_TYPES.HOSTILE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.HOSTILE.TITLE"
 msgid "<link=\"PLANTCATEGORYHOSTILE\">Hostile</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYHOSTILE\">Hung dữ</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.LAND.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LAND.DESCRIPTION"
 msgid ""
 "Plants that must be grown on dry land. If the environment becomes flooded, "
 "growth will halt and the plant will eventually perish."
-msgstr ""
+msgstr "Các loài cây phải được trồng trên cạn. Nếu môi trường bị ngập, cây sẽ ngừng phát triển rồi chết dần."
 
 #. STRINGS.CODEX.PLANT_TYPES.LAND.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LAND.TITLE"
 msgid "<link=\"PLANTCATEGORYLAND\">Land</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYLAND\">Trên cạn</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.LARGE.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LARGE.DESCRIPTION"
 msgid ""
 "Plants that are too large for standard-sized farming tiles. They must be "
 "planted in <link=\"WIDEFARMTILE\">Wide Hydroponic Farm</link> instead."
-msgstr ""
+msgstr "Các loài cây quá lớn so với ô trồng trọt tiêu chuẩn. Thay vào đó, chúng phải được trồng trong <link=\"WIDEFARMTILE\">nông trại thủy canh rộng</link>."
 
 #. STRINGS.CODEX.PLANT_TYPES.LARGE.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.LARGE.TITLE"
 msgid "<link=\"PLANTCATEGORYLARGE\">Oversized</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYLARGE\">Quá khổ</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.DESCRIPTION"
 msgid ""
 "Plants that can be harvested for <link=\"FOOD\">Food</link>, supplying "
 "essential calories for my growing colony."
-msgstr ""
+msgstr "Các loài cây có thể thu hoạch để lấy <link=\"FOOD\">thức ăn</link>, cung cấp lượng calo thiết yếu cho thuộc địa đang phát triển."
 
 #. STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MAKES_OR_IS_FOOD.TITLE"
 msgid "<link=\"PLANTCATEGORYMAKESORISFOOD\">Edible</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYMAKESORISFOOD\">Ăn được</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.MEDICINAL.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MEDICINAL.DESCRIPTION"
@@ -50390,63 +50418,63 @@ msgid ""
 "Plants whose parts can be harvested and used as ingredients in "
 "<link=\"APOTHECARY\">medicine compounding</link>, to treat "
 "<link=\"DISEASE\">Disease</link>."
-msgstr ""
+msgstr "Các loài cây có bộ phận có thể thu hoạch và dùng làm nguyên liệu <link=\"APOTHECARY\">bào chế thuốc</link> để chữa <link=\"DISEASE\">bệnh</link>."
 
 #. STRINGS.CODEX.PLANT_TYPES.MEDICINAL.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.MEDICINAL.TITLE"
 msgid "<link=\"PLANTCATEGORYMEDICINAL\">Medicinal</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYMEDICINAL\">Dược liệu</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.DESCRIPTION"
 msgid ""
 "Plants that grow down from the ceiling, grow up walls and across ceilings, "
 "or cling to backwalls."
-msgstr ""
+msgstr "Các loài cây mọc rủ từ trần, mọc lên tường và bò dọc theo trần, hoặc bám vào tường nền."
 
 #. STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.ON_CEILING_OR_WALLS.TITLE"
 msgid "<link=\"PLANTCATEGORYONCEILINGORWALLS\">Hanging and Vining</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYONCEILINGORWALLS\">Cây rủ và bám</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.PRODUCES_LIGHT.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.PRODUCES_LIGHT.DESCRIPTION"
 msgid ""
 "Plants that produce <link=\"LIGHT\">Light</link>, improving my Duplicants' "
 "<link=\"MORALE\">Morale</link> and helping them work faster."
-msgstr ""
+msgstr "Các loài cây tạo ra <link=\"LIGHT\">ánh sáng</link>, cải thiện <link=\"MORALE\">tinh thần</link> của các đệ và giúp họ làm việc nhanh hơn."
 
 #. STRINGS.CODEX.PLANT_TYPES.PRODUCES_LIGHT.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.PRODUCES_LIGHT.TITLE"
 msgid "<link=\"PLANTCATEGORYPRODUCESLIGHT\">Light-Producing</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYPRODUCESLIGHT\">Phát sáng</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.PRODUCES_OXYGEN.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.PRODUCES_OXYGEN.DESCRIPTION"
 msgid ""
 "Plants that produce <link=\"OXYGEN\">Oxygen</link>, either directly or by "
 "producing elements that off-gas into breathable air."
-msgstr ""
+msgstr "Các loài cây tạo ra <link=\"OXYGEN\">oxy</link>, trực tiếp hoặc bằng cách tạo ra các nguyên tố thoát khí thành không khí có thể hít thở."
 
 #. STRINGS.CODEX.PLANT_TYPES.PRODUCES_OXYGEN.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.PRODUCES_OXYGEN.TITLE"
 msgid "<link=\"PLANTCATEGORYPRODUCESOXYGEN\">Oxygen-Producing</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYPRODUCESOXYGEN\">Tạo oxy</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.TITLE"
 msgid "<link=\"PLANTS::TYPES\">Plants by Type</link>"
-msgstr ""
+msgstr "<link=\"PLANTS::TYPES\">Cây theo loại</link>"
 
 #. STRINGS.CODEX.PLANT_TYPES.WOOD.DESCRIPTION
 msgctxt "STRINGS.CODEX.PLANT_TYPES.WOOD.DESCRIPTION"
 msgid "Plants that can be harvested for <link=\"BUILDINGWOOD\">Lumber</link>."
-msgstr ""
+msgstr "Các loài cây có thể thu hoạch để lấy <link=\"BUILDINGWOOD\">gỗ</link>."
 
 #. STRINGS.CODEX.PLANT_TYPES.WOOD.TITLE
 msgctxt "STRINGS.CODEX.PLANT_TYPES.WOOD.TITLE"
 msgid "<link=\"PLANTCATEGORYWOOD\">Lumber</link>"
-msgstr ""
+msgstr "<link=\"PLANTCATEGORYWOOD\">Gỗ</link>"
 
 #. STRINGS.CODEX.PLUGSLUG.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.PLUGSLUG.BODY.CONTAINER1"
@@ -52046,7 +52074,7 @@ msgid ""
 "when built side-by-side with others of the same type.\n"
 "\n"
 "Once built, support buildings function independently."
-msgstr ""
+msgstr "Công trình hỗ trợ là các công cụ tối ưu hóa tốc độ làm việc của những công trình phù hợp nằm trong phạm vi và tầm nhìn. Một số công trình có hiệu ứng cộng dồn khi được xây cạnh các công trình cùng loại.\n\nSau khi xây xong, công trình hỗ trợ hoạt động độc lập."
 
 #. STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.FLAVOUR
 msgctxt "STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.FLAVOUR"
@@ -52056,7 +52084,7 @@ msgstr ""
 #. STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.TITLE
 msgctxt "STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.SUPPORTBUILDING.TITLE"
 msgid "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Support Buildings</link>"
-msgstr ""
+msgstr "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Công trình hỗ trợ</link>"
 
 #. STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.TOILETTYPE.DESCRIPTION
 msgctxt "STRINGS.CODEX.ROOM_REQUIREMENT_CLASS.TOILETTYPE.DESCRIPTION"
@@ -56984,24 +57012,24 @@ msgstr "Túi gai"
 #. STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER1"
 msgid "<smallcaps>Pictured: \"Merpip\" Pip variant</smallcaps>"
-msgstr ""
+msgstr "<smallcaps>Trong hình: biến thể Pip \"Pip thủy sinh\"</smallcaps>"
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER2
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.BODY.CONTAINER2"
 msgid ""
 "Merpips are skilled swimmers with poweful tails that enable them to navigate "
 "liquid environments in search of aquatic seeds to bury."
-msgstr ""
+msgstr "Pip thủy sinh là những tay bơi cừ khôi, có chiếc đuôi mạnh mẽ giúp chúng di chuyển trong môi trường nước để tìm và vùi hạt giống thủy sinh."
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.SUBTITLE
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.SUBTITLE"
 msgid "Critter Morph"
-msgstr ""
+msgstr "Hình thái sinh vật"
 
 #. STRINGS.CODEX.VARIANT_AQUATIC.TITLE
 msgctxt "STRINGS.CODEX.VARIANT_AQUATIC.TITLE"
 msgid "Merpip"
-msgstr ""
+msgstr "Pip thủy sinh"
 
 #. STRINGS.CODEX.VARIANT_DELICACY.BODY.CONTAINER1
 msgctxt "STRINGS.CODEX.VARIANT_DELICACY.BODY.CONTAINER1"
@@ -66335,11 +66363,14 @@ msgid ""
 "\n"
 "In time it will mature into a fully grown<link=\"SQUIRREL\">Merpip</link>."
 msgstr ""
+"Một chú Pip thủy sinh con ướt sũng.\n"
+"\n"
+"Lớn lên, nó sẽ trở thành <link=\"SQUIRREL\">Pip thủy sinh</link>."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.BABY.NAME"
 msgid "<link=\"SQUIRREL\">Mipsqueak</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Pip thủy sinh con</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.DESC
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.DESC"
@@ -66352,16 +66383,19 @@ msgid ""
 "<link=\"ELEMENTSLIQUID\">Liquid</link> environments whenever they can find a "
 "suitable area with enough space."
 msgstr ""
+"Pip thủy sinh là loài sinh vật hiền lành, ăn <link=\"CAVIAR\">trứng cá muối</link> và <link=\"CRITTERCATEGORYMOLTING\">da sinh vật</link>.\n"
+"\n"
+"Chúng thường chôn <link=\"PLANTS\">hạt giống</link> cây thủy sinh trong môi trường <link=\"ELEMENTSLIQUID\">chất lỏng</link> khi tìm được nơi thích hợp và đủ rộng."
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.EGG_NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.EGG_NAME"
 msgid "<link=\"SQUIRREL\">Merpip Egg</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Trứng Pip thủy sinh</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.NAME
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.NAME"
 msgid "<link=\"SQUIRREL\">Merpip</link>"
-msgstr ""
+msgstr "<link=\"SQUIRREL\">Pip thủy sinh</link>"
 
 #. STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.SUBTITLE
 msgctxt "STRINGS.CREATURES.SPECIES.SQUIRREL.VARIANT_AQUATIC.SUBTITLE"
@@ -69910,7 +69944,9 @@ msgid ""
 "\n"
 "Their existence precedes ours"
 msgstr ""
-
+"{1} được in ra vào <b>ngày {0}</b>\n"
+"\n"
+"Sự tồn tại của họ có trước chúng ta"
 #. STRINGS.DUPLICANTS.ATTRIBUTES.AIRCONSUMPTIONRATE.DESC
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.AIRCONSUMPTIONRATE.DESC"
 msgid ""
@@ -71036,12 +71072,12 @@ msgstr "Phạm vi nhiệt độ khả thi"
 #. STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.DESC
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.DESC"
 msgid "Plant production relative to the base crop"
-msgstr ""
+msgstr "Sản lượng cây trồng so với cây trồng cơ bản"
 
 #. STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.NAME
 msgctxt "STRINGS.DUPLICANTS.ATTRIBUTES.YIELDFACTOR.NAME"
 msgid "Yield Amount"
-msgstr ""
+msgstr "Lượng thu hoạch"
 
 #. STRINGS.DUPLICANTS.CHOREGROUPS.ART.ARCHETYPE_NAME
 msgctxt "STRINGS.DUPLICANTS.CHOREGROUPS.ART.ARCHETYPE_NAME"
@@ -75375,7 +75411,7 @@ msgstr ""
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.NAME"
 msgid "Space Racer Ride"
-msgstr ""
+msgstr "Tàu lượn vũ trụ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP"
@@ -75384,6 +75420,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Đệ thấy can đảm hơn sau chuyến tàu lượn đầy phấn khích\n"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP_DLC1
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTER.TOOLTIP_DLC1"
@@ -75392,11 +75431,14 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Đệ thấy tỉnh táo sau chuyến \"bay thử\" gần đây\n"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.NAME"
 msgid "Zooming"
-msgstr ""
+msgstr "Lao vun vút"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERSPINNING.TOOLTIP"
@@ -75405,11 +75447,14 @@ msgid ""
 "\n"
 "It's helping them release pent-up <style=\"KKeyword\">Stress</style>"
 msgstr ""
+"Đệ đang đi tàu lượn!\n"
+"\n"
+"Nó giúp đệ giải tỏa <style=\"KKeyword\">Stress</style> bị dồn nén"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.NAME"
 msgid "Turbo Space Racer Ride"
-msgstr ""
+msgstr "Tàu lượn vũ trụ tốc độ cao"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP"
@@ -75418,6 +75463,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Đệ vẫn còn lâng lâng sau chuyến đi ở tốc độ tối đa\n"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP_DLC1
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ASTRONAUTTRAININGCENTERTURBO.TOOLTIP_DLC1"
@@ -75426,6 +75474,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Chuyến \"bay thử\" ở tốc độ turbo khiến đệ muốn chơi tiếp"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.ATEFROZENFOOD.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.ATEFROZENFOOD.NAME"
@@ -77678,7 +77729,7 @@ msgstr "Đệ vừa chơi điện tử, cảm giác như Faker vậy"
 #. STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.NAME"
 msgid "Played in Sandpit"
-msgstr ""
+msgstr "Chơi trong hố cát"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.PLAYEDSANDBOX.TOOLTIP"
@@ -77687,6 +77738,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Đệ thấy vui như đang ở bãi biển sau khi xây tượng cát\n"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.POPPEDEARDRUMS.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.POPPEDEARDRUMS.NAME"
@@ -78743,7 +78797,7 @@ msgstr "Môi trường độc hại"
 #. STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.NAME"
 msgid "Bouncy"
-msgstr "<link=\"TRAMPOLINE\">Bạt nhún</link>"
+msgstr "Nhún nhảy"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.TOOLTIP
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.TRAMPOLINE.TOOLTIP"
@@ -78753,6 +78807,9 @@ msgid ""
 "\n"
 "Leisure activities increase Duplicants' <style=\"KKeyword\">Morale</style>"
 msgstr ""
+"Bước chân của đệ trở nên tung tăng sau khi nhún nhảy trên bạt lò xo"
+"\n"
+"Hoạt động giải trí làm tăng <style=\"KKeyword\">Tinh thần</style> của các đệ"
 
 #. STRINGS.DUPLICANTS.MODIFIERS.UGLY_CRYING.NAME
 msgctxt "STRINGS.DUPLICANTS.MODIFIERS.UGLY_CRYING.NAME"
@@ -79904,11 +79961,13 @@ msgid ""
 "This {0} believes that dreams really do come true. That's why she's afraid "
 "to fall asleep."
 msgstr ""
+"{0} tin rằng những giấc mơ thật sự trở thành hiện thực. Vì vậy cô ấy sợ "
+"ngủ quên."
 
 #. STRINGS.DUPLICANTS.PERSONALITIES.ZOE.NAME
 msgctxt "STRINGS.DUPLICANTS.PERSONALITIES.ZOE.NAME"
 msgid "Zoe"
-msgstr ""
+msgstr "Zoe"
 
 #. STRINGS.DUPLICANTS.RACE
 msgctxt "STRINGS.DUPLICANTS.RACE"
@@ -95757,7 +95816,7 @@ msgstr "Phím BACKSPACE"
 #. STRINGS.INPUT.CAPS_LOCK
 msgctxt "STRINGS.INPUT.CAPS_LOCK"
 msgid "Caps Lock"
-msgstr ""
+msgstr "Phím CAPS LOCK"
 
 #. STRINGS.INPUT.CTRL
 msgctxt "STRINGS.INPUT.CTRL"
@@ -95802,17 +95861,17 @@ msgstr "Chuột"
 #. STRINGS.INPUT.MOUSE_LEFT
 msgctxt "STRINGS.INPUT.MOUSE_LEFT"
 msgid "Left Mouse"
-msgstr ""
+msgstr "Chuột trái"
 
 #. STRINGS.INPUT.MOUSE_MIDDLE
 msgctxt "STRINGS.INPUT.MOUSE_MIDDLE"
 msgid "Middle Mouse"
-msgstr ""
+msgstr "Chuột giữa"
 
 #. STRINGS.INPUT.MOUSE_RIGHT
 msgctxt "STRINGS.INPUT.MOUSE_RIGHT"
 msgid "Right Mouse"
-msgstr ""
+msgstr "Chuột phải"
 
 #. STRINGS.INPUT.MOUSE_SCROLL_DOWN
 msgctxt "STRINGS.INPUT.MOUSE_SCROLL_DOWN"
@@ -96447,7 +96506,7 @@ msgstr "Lau chùi"
 #. STRINGS.INPUT_BINDINGS.ROOT.MOVERELOCATETO
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.MOVERELOCATETO"
 msgid "Move To/Relocate To"
-msgstr ""
+msgstr "Di chuyển đến/Di dời đến"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.NAME
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.NAME"
@@ -96587,7 +96646,7 @@ msgstr ""
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN16
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN16"
 msgid "Radiation Build Menu"
-msgstr ""
+msgstr "Menu xây dựng bức xạ"
 
 #. STRINGS.INPUT_BINDINGS.ROOT.PLAN2
 msgctxt "STRINGS.INPUT_BINDINGS.ROOT.PLAN2"
@@ -104484,7 +104543,7 @@ msgstr "Cao su"
 #. STRINGS.MISC.TAGS.SAND
 msgctxt "STRINGS.MISC.TAGS.SAND"
 msgid "Sand"
-msgstr ""
+msgstr "Cát"
 
 #. STRINGS.MISC.TAGS.SEED
 msgctxt "STRINGS.MISC.TAGS.SEED"
@@ -104655,7 +104714,7 @@ msgstr ""
 #. STRINGS.MISC.TUTORIAL.DONT_SHOW_AGAIN_TOOLTIP
 msgctxt "STRINGS.MISC.TUTORIAL.DONT_SHOW_AGAIN_TOOLTIP"
 msgid "Modify this in game settings"
-msgstr ""
+msgstr "Thay đổi mục này trong phần cài đặt trò chơi"
 
 #. STRINGS.NAMEGEN.COLONY.ADJECTIVE.ACIDIC
 msgctxt "STRINGS.NAMEGEN.COLONY.ADJECTIVE.ACIDIC"
@@ -111359,12 +111418,12 @@ msgstr "<link=\"REQUIREMENTCLASSSUBMERGIBLE\">Hoạt động dưới nước</li
 #. STRINGS.ROOMS.CRITERIA.SUPPORTBUILDING.CONFLICT_DESCRIPTION
 msgctxt "STRINGS.ROOMS.CRITERIA.SUPPORTBUILDING.CONFLICT_DESCRIPTION"
 msgid "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Support building</link>"
-msgstr ""
+msgstr "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Công trình hỗ trợ</link>"
 
 #. STRINGS.ROOMS.CRITERIA.SUPPORTBUILDING.NAME
 msgctxt "STRINGS.ROOMS.CRITERIA.SUPPORTBUILDING.NAME"
 msgid "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Support building</link>"
-msgstr ""
+msgstr "<link=\"REQUIREMENTCLASSSUPPORTBUILDING\">Công trình hỗ trợ</link>"
 
 #. STRINGS.ROOMS.CRITERIA.TOILETTYPE.CONFLICT_DESCRIPTION
 msgctxt "STRINGS.ROOMS.CRITERIA.TOILETTYPE.CONFLICT_DESCRIPTION"
@@ -112246,67 +112305,67 @@ msgstr "CO2, Carbon Dioxide, khí cacbonic, Cacbon đioxit"
 #. STRINGS.SEARCH_TERMS.COFFEE
 msgctxt "STRINGS.SEARCH_TERMS.COFFEE"
 msgid "Coffee, "
-msgstr ""
+msgstr "Coffee, cà phê, "
 
 #. STRINGS.SEARCH_TERMS.COLOUR.BLACK
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.BLACK"
 msgid "Black, Charcoal, Ebony, Onyx"
-msgstr ""
+msgstr "Black, Charcoal, Ebony, Onyx, đen, than, mun, mã não"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.BLUE
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.BLUE"
 msgid "Blue, Azure, Cobalt, Navy, Cyan"
-msgstr ""
+msgstr "Blue, Azure, Cobalt, Navy, Cyan, xanh dương, xanh da trời, xanh cô-ban, xanh navy, xanh lơ"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.BROWN
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.BROWN"
 msgid "Brown, Tan, Beige, Bronze"
-msgstr ""
+msgstr "Brown, Tan, Beige, Bronze, nâu, nâu vàng, be, đồng"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.GRAY
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.GRAY"
 msgid "Gray, Grey, Silver, Slate, Ash"
-msgstr ""
+msgstr "Gray, Grey, Silver, Slate, Ash, xám, bạc, đá phiến, tro"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.GREEN
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.GREEN"
 msgid "Green, Emerald, Lime, Olive"
-msgstr ""
+msgstr "Green, Emerald, Lime, Olive, xanh lá, lục bảo, xanh chanh, ô liu"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.NEON
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.NEON"
 msgid "Neon, Fluorescent, LED"
-msgstr ""
+msgstr "Neon, Fluorescent, LED, neon, huỳnh quang, đèn LED"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.ORANGE
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.ORANGE"
 msgid "Orange, Amber, Tangerine"
-msgstr ""
+msgstr "Orange, Amber, Tangerine, cam, hổ phách, quýt"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.PINK
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.PINK"
 msgid "Pink, Rose, Fuchsia, Flamingo"
-msgstr ""
+msgstr "Pink, Rose, Fuchsia, Flamingo, hồng, hồng hoa hồng, hồng cánh sen, hồng hạc"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.PURPLE
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.PURPLE"
 msgid "Purple, Violet, Magenta, Grape"
-msgstr ""
+msgstr "Purple, Violet, Magenta, Grape, tím, tím violet, tím magenta, tím nho"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.RED
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.RED"
 msgid "Red, Crimson, Scarlet, Ruby"
-msgstr ""
+msgstr "Red, Crimson, Scarlet, Ruby, đỏ, đỏ thẫm, đỏ tươi, đỏ ruby"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.WHITE
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.WHITE"
 msgid "White, Ivory, Cream, Snow"
-msgstr ""
+msgstr "White, Ivory, Cream, Snow, trắng, ngà, kem, tuyết"
 
 #. STRINGS.SEARCH_TERMS.COLOUR.YELLOW
 msgctxt "STRINGS.SEARCH_TERMS.COLOUR.YELLOW"
 msgid "Yellow, Gold, Golden, Lemon"
-msgstr ""
+msgstr "Yellow, Gold, Golden, Lemon, vàng, vàng kim, vàng óng, vàng chanh"
 
 #. STRINGS.SEARCH_TERMS.CRITTER
 msgctxt "STRINGS.SEARCH_TERMS.CRITTER"
@@ -112331,27 +112390,27 @@ msgstr "Dinosaur, Fossil, khủng long, hóa thạch"
 #. STRINGS.SEARCH_TERMS.DLC.AQUATIC
 msgctxt "STRINGS.SEARCH_TERMS.DLC.AQUATIC"
 msgid "Aquatic, Water"
-msgstr ""
+msgstr "Aquatic, Water, thủy sinh, nước"
 
 #. STRINGS.SEARCH_TERMS.DLC.FROSTY
 msgctxt "STRINGS.SEARCH_TERMS.DLC.FROSTY"
 msgid "Frosty, Ceres"
-msgstr ""
+msgstr "Frosty, Ceres, băng giá, Ceres"
 
 #. STRINGS.SEARCH_TERMS.DLC.NEUTRONIUM
 msgctxt "STRINGS.SEARCH_TERMS.DLC.NEUTRONIUM"
 msgid "Neutronium, Regal"
-msgstr ""
+msgstr "Neutronium, Regal, Neutronium, vương giả"
 
 #. STRINGS.SEARCH_TERMS.DLC.PREHISTORIC
 msgctxt "STRINGS.SEARCH_TERMS.DLC.PREHISTORIC"
 msgid "Prehistoric, Demolior"
-msgstr ""
+msgstr "Prehistoric, Demolior, tiền sử, Demolior"
 
 #. STRINGS.SEARCH_TERMS.DLC.SPACED_OUT
 msgctxt "STRINGS.SEARCH_TERMS.DLC.SPACED_OUT"
 msgid "Spaced, SO!"
-msgstr ""
+msgstr "Spaced, SO!, ngoài không gian, SO!"
 
 #. STRINGS.SEARCH_TERMS.FARM
 msgctxt "STRINGS.SEARCH_TERMS.FARM"
@@ -112423,42 +112482,42 @@ msgstr "Oxygen, Air, Oxy, không khí"
 #. STRINGS.SEARCH_TERMS.PATTERN.CHEVRON
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.CHEVRON"
 msgid "Chevron, Zigzag, Herringbone"
-msgstr ""
+msgstr "Chevron, Zigzag, Herringbone, chữ V, zích zắc, xương cá"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.CROSS
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.CROSS"
 msgid "Cross, Crosshatch, Plaid, Checker, Checkered"
-msgstr ""
+msgstr "Cross, Crosshatch, Plaid, Checker, Checkered, chữ thập, caro đan chéo, kẻ sọc caro, ô vuông, ca rô"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.DOTS
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.DOTS"
 msgid "Dots, Dotted, Polka, Spots, Spotted"
-msgstr ""
+msgstr "Dots, Dotted, Polka, Spots, Spotted, chấm, chấm bi, đốm"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.FLORAL
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.FLORAL"
 msgid "Floral, Flower, Flowers, Botanical"
-msgstr ""
+msgstr "Floral, Flower, Flowers, Botanical, hoa, hoa lá, thực vật"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.SOLID
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.SOLID"
 msgid "Solid, Plain"
-msgstr ""
+msgstr "Solid, Plain, đặc, trơn"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.STRIPES
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.STRIPES"
 msgid "Stripes, Striped, Lines, Bars"
-msgstr ""
+msgstr "Stripes, Striped, Lines, Bars, sọc, kẻ sọc, đường kẻ, thanh"
 
 #. STRINGS.SEARCH_TERMS.PATTERN.TRIANGLE
 msgctxt "STRINGS.SEARCH_TERMS.PATTERN.TRIANGLE"
 msgid "Triangle, Triangles, Geometric"
-msgstr ""
+msgstr "Triangle, Triangles, Geometric, tam giác, hình học"
 
 #. STRINGS.SEARCH_TERMS.PLANT
 msgctxt "STRINGS.SEARCH_TERMS.PLANT"
 msgid "Plant, Flora, Foliage, Botanical"
-msgstr ""
+msgstr "Plant, Flora, Foliage, Botanical, cây, thực vật, tán lá"
 
 #. STRINGS.SEARCH_TERMS.POWER
 msgctxt "STRINGS.SEARCH_TERMS.POWER"
@@ -112513,77 +112572,77 @@ msgstr "của, nhưng, cho, và, là, các, những"
 #. STRINGS.SEARCH_TERMS.THEME.BALLOON
 msgctxt "STRINGS.SEARCH_TERMS.THEME.BALLOON"
 msgid "Balloon, Inflatable"
-msgstr ""
+msgstr "Balloon, Inflatable, bóng bay, bơm hơi"
 
 #. STRINGS.SEARCH_TERMS.THEME.DICE
 msgctxt "STRINGS.SEARCH_TERMS.THEME.DICE"
 msgid "Dice"
-msgstr ""
+msgstr "Dice, xúc xắc"
 
 #. STRINGS.SEARCH_TERMS.THEME.DUPLICANT
 msgctxt "STRINGS.SEARCH_TERMS.THEME.DUPLICANT"
 msgid "Duplicant, Dupe"
-msgstr ""
+msgstr "Duplicant, Dupe, đệ"
 
 #. STRINGS.SEARCH_TERMS.THEME.FORMAL
 msgctxt "STRINGS.SEARCH_TERMS.THEME.FORMAL"
 msgid "Formal, Fancy"
-msgstr ""
+msgstr "Formal, Fancy, trang trọng, cầu kỳ"
 
 #. STRINGS.SEARCH_TERMS.THEME.FUTURISTIC
 msgctxt "STRINGS.SEARCH_TERMS.THEME.FUTURISTIC"
 msgid "Futuristic"
-msgstr ""
+msgstr "Futuristic, tương lai"
 
 #. STRINGS.SEARCH_TERMS.THEME.HANDS
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HANDS"
 msgid "Hands"
-msgstr ""
+msgstr "Hands, bàn tay"
 
 #. STRINGS.SEARCH_TERMS.THEME.HOCKEY
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HOCKEY"
 msgid "Hockey"
-msgstr ""
+msgstr "Hockey, khúc côn cầu"
 
 #. STRINGS.SEARCH_TERMS.THEME.HOLIDAY
 msgctxt "STRINGS.SEARCH_TERMS.THEME.HOLIDAY"
 msgid "Holiday, Vacation"
-msgstr ""
+msgstr "Holiday, Vacation, ngày lễ, kỳ nghỉ"
 
 #. STRINGS.SEARCH_TERMS.THEME.LAB
 msgctxt "STRINGS.SEARCH_TERMS.THEME.LAB"
 msgid "Science, Lab, Research"
-msgstr ""
+msgstr "Science, Lab, Research, khoa học, phòng thí nghiệm, nghiên cứu"
 
 #. STRINGS.SEARCH_TERMS.THEME.NAUTICAL
 msgctxt "STRINGS.SEARCH_TERMS.THEME.NAUTICAL"
 msgid "Nautical"
-msgstr ""
+msgstr "Nautical, hàng hải"
 
 #. STRINGS.SEARCH_TERMS.THEME.RETRO
 msgctxt "STRINGS.SEARCH_TERMS.THEME.RETRO"
 msgid "Retro"
-msgstr ""
+msgstr "Retro, hoài cổ"
 
 #. STRINGS.SEARCH_TERMS.THEME.SPACE
 msgctxt "STRINGS.SEARCH_TERMS.THEME.SPACE"
 msgid "Space, Planet, Cosmos, Star"
-msgstr ""
+msgstr "Space, Planet, Cosmos, Star, không gian, hành tinh, vũ trụ, ngôi sao"
 
 #. STRINGS.SEARCH_TERMS.THEME.SPORTS
 msgctxt "STRINGS.SEARCH_TERMS.THEME.SPORTS"
 msgid "Sports, Athletic"
-msgstr ""
+msgstr "Sports, Athletic, thể thao, điền kinh"
 
 #. STRINGS.SEARCH_TERMS.THEME.SUMMER
 msgctxt "STRINGS.SEARCH_TERMS.THEME.SUMMER"
 msgid "Summer, Hot"
-msgstr ""
+msgstr "Summer, Hot, mùa hè, nóng"
 
 #. STRINGS.SEARCH_TERMS.THEME.WINTER
 msgctxt "STRINGS.SEARCH_TERMS.THEME.WINTER"
 msgid "Winter, Cold"
-msgstr ""
+msgstr "Winter, Cold, mùa đông, lạnh"
 
 #. STRINGS.SEARCH_TERMS.TILE
 msgctxt "STRINGS.SEARCH_TERMS.TILE"
