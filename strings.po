@@ -16821,7 +16821,7 @@ msgstr "Chuyển {1} thành {0}"
 #. STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.DESC"
 msgid "It requires radbolts in order to function."
-msgstr "Cần có radbolt để công trình hoạt động."
+msgstr ""
 
 #. STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.EFFECT"
