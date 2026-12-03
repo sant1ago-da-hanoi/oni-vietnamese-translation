@@ -30722,17 +30722,17 @@ msgstr ""
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.DESC"
 msgid "It has the strength of a billion billion tiny grains of sand."
-msgstr "Nó có sức mạnh của một tỷ tỷ hạt cát li ti."
+msgstr "Nó bền chắc nhờ hàng tỷ tỷ hạt cát nhỏ li ti."
 
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME"
 msgid "Fortress of Sanditude"
-msgstr "Pháo đài cát"
+msgstr "Pháo đài Cát Lực"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC"
 msgid "Its twin turrets are taller than the Duplicant who built them."
-msgstr "Hai tháp canh của nó cao hơn cả đệ đã xây nên chúng."
+msgstr "Hai tháp canh cao hơn cả đệ đã xây nên chúng."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.NAME"
@@ -30743,7 +30743,7 @@ msgstr "Lâu đài cát"
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.DESC"
 msgid ""
 "A simple collection of turrets, unbound by the constraints of architecture."
-msgstr "Một cụm tháp canh đơn giản, không bị ràng buộc bởi giới hạn của kiến trúc."
+msgstr "Một cụm tháp canh đơn sơ, không bị giới hạn bởi khuôn phép kiến trúc."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_CASTLE_SIMPLE.NAME"
@@ -30754,7 +30754,7 @@ msgstr "Lâu đài cát"
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.DESC"
 msgid ""
 "An aquatic critter gazes beseechingly up toward the sky, hoping for treats."
-msgstr "Một sinh vật thủy sinh ngước mắt khẩn cầu lên trời, mong được cho đồ ăn vặt."
+msgstr "Một sinh vật thủy sinh ngước nhìn trời đầy khẩn khoản, mong được cho đồ ăn ngon."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_MERPIP.NAME"
@@ -30764,7 +30764,7 @@ msgstr "Lời khẩn cầu"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.DESC"
 msgid "This royal Glo Squid is finally ready to come out of its shell."
-msgstr "Con Mực phát quang hoàng gia này cuối cùng cũng sẵn sàng chui ra khỏi vỏ."
+msgstr "Vị Mực phát quang hoàng gia này cuối cùng cũng sẵn sàng chui ra khỏi vỏ."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEACLAMKING.NAME"
@@ -30774,7 +30774,7 @@ msgstr "Vua Clampum"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.DESC"
 msgid "A specially-trained Orehull helps its master navigate deep waters."
-msgstr "Một Cua quặng được huấn luyện đặc biệt giúp người chủ định hướng trong vùng nước sâu."
+msgstr "Một Cua quặng được huấn luyện đặc biệt giúp chủ nhân tìm đường qua vùng nước sâu."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKING.NAME"
@@ -30784,28 +30784,28 @@ msgstr "Người dẫn đường"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.DESC"
 msgid "One of these Blowters is fighting to hold back a very large burp."
-msgstr "Một con Cá phồng đang cố nhịn một cú ợ cực lớn."
+msgstr "Một con Cá phồng đang cố nhịn một cú ợ thật lớn."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEAKISSES.NAME"
 msgid "Fishy Kiss"
-msgstr "Nụ hôn tanh tưởi"
+msgstr "Nụ hôn cá"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.DESC"
 msgid "A pair of Seaquines prepare to engage in a deepsea disco dance-off."
-msgstr "Một cặp Seaquine chuẩn bị tham gia cuộc đấu nhảy disco dưới biển."
+msgstr "Một cặp Seaquine chuẩn bị so tài nhảy disco dưới đáy biển."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.NAME"
 msgid "A Deep Bow"
-msgstr "Cú cúi chào"
+msgstr "Cú cúi chào sâu"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.DESC"
 msgid ""
 "A series of artfully arranged aquatic shapes dreamed up by a happy Duplicant."
-msgstr "Một loạt hình khối thủy sinh được sắp đặt đầy nghệ thuật, do một đệ vui vẻ nghĩ ra."
+msgstr "Một loạt hình khối thủy sinh được sắp đặt đầy nghệ thuật, do một đệ vui tính nghĩ ra."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.NAME"
@@ -30815,7 +30815,7 @@ msgstr "Mừng vỏ ốc"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.DESC"
 msgid "This grainy character looks like they're winning a game of Limbo."
-msgstr "Nhân vật lấm hạt này trông như đang thắng một ván Limbo."
+msgstr "Nhân vật lấm hạt này trông như sắp thắng cuộc thi chui gầm Limbo."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.NAME"
@@ -30827,7 +30827,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSER
 msgid ""
 "Something about the way this sand has been sculpted makes Duplicants' mouths "
 "water."
-msgstr "Cách lớp cát này được tạo hình khiến đệ chảy nước miếng."
+msgstr "Cách nặn cát này khiến các đệ thèm chảy nước miếng."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSERVE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SOFTSERVE.NAME"
