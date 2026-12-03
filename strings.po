@@ -14209,7 +14209,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_NORMAL_TOO
 msgid ""
 "Duplicants will gain {amount} {attrib} if Turbo Mode is on for less than "
 "{percent} of their ride"
-msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật chế độ Turbo trong chưa tới {percent} thời gian chuyến đi"
+msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật chế độ Turbo trong chưa đến {percent} quãng đường."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO"
@@ -14221,7 +14221,7 @@ msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.MODEEFFECT_TURBO_TOOL
 msgid ""
 "Duplicants will gain {amount} {attrib} if Turbo Mode is on for at least "
 "{percent} of their ride"
-msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật chế độ Turbo trong ít nhất {percent} thời gian chuyến đi"
+msgstr "Đệ sẽ nhận {amount} {attrib} nếu bật chế độ Turbo trong ít nhất {percent} quãng đường."
 
 #. STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.NAME"
@@ -16821,7 +16821,7 @@ msgstr "Chuyển {1} thành {0}"
 #. STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.DESC"
 msgid "It requires radbolts in order to function."
-msgstr ""
+msgstr "Cần có radbolt để công trình hoạt động."
 
 #. STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.DIAMONDPRESS.EFFECT"
@@ -29837,9 +29837,8 @@ msgid ""
 "compatible buildings.\n"
 "\n"
 "<b>Compatible buildings:</b>{LIST}"
-msgstr ""
-"Tăng nhẹ tốc độ <link=\"RESEARCH\">Nghiên cứu</link> tại các công trình tương thích."
-""
+msgstr "Tăng nhẹ tốc độ <link=\"RESEARCH\">nghiên cứu</link> tại các công trình tương thích.\n"
+"\n"
 "<b>Công trình tương thích:</b>{LIST}"
 
 #. STRINGS.BUILDINGS.PREFABS.RESEARCHARCHIVES.NAME
@@ -30729,7 +30728,7 @@ msgstr "Nó có sức mạnh của một tỷ tỷ hạt cát li ti."
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_1.NAME"
 msgid "Fortress of Sanditude"
-msgstr "Pháo đài Cát-titude"
+msgstr "Pháo đài cát"
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDBOX_CASTLE_2.DESC"
 msgid "Its twin turrets are taller than the Duplicant who built them."
@@ -30800,7 +30799,7 @@ msgstr "Một cặp Seaquine chuẩn bị tham gia cuộc đấu nhảy disco d�
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SEALOVERS.NAME"
 msgid "A Deep Bow"
-msgstr "Một cú cúi chào sâu"
+msgstr "Cú cúi chào"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.DESC"
@@ -30811,12 +30810,12 @@ msgstr "Một loạt hình khối thủy sinh được sắp đặt đầy ngh�
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SHELL_SIMPLE.NAME"
 msgid "Shell-ebrate"
-msgstr "Vỏ ốc vui vẻ"
+msgstr "Mừng vỏ ốc"
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.DESC"
 msgid "This grainy character looks like they're winning a game of Limbo."
-msgstr "Nhân vật đầy hạt này trông như đang thắng một ván Limbo."
+msgstr "Nhân vật lấm hạt này trông như đang thắng một ván Limbo."
 
 #. STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.SANDBOXBUILDING.FACADES.SANDSCULPTURE_SNOWMAN.NAME"
@@ -33221,10 +33220,9 @@ msgid ""
 "\n"
 "Increases Duplicant <link=\"MORALE\">Morale</link> and improves their "
 "athleticism."
-msgstr ""
-"Dùng <link=\"RUBBER\">Cao su</link> để giúp đệ hồi phục sau stress của cuộc sống thuộc địa."
-""
-"Tăng <link=\"MORALE\">Tinh thần</link> và cải thiện thể lực của đệ."
+msgstr "Giúp đệ hồi phục sau stress của cuộc sống thuộc địa.\n"
+"\n"
+"Tăng <link=\"MORALE\">tinh thần</link> và cải thiện thể lực của đệ."
 
 #. STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.TRAMPOLINE.NAME"
@@ -33380,8 +33378,7 @@ msgid ""
 "\n"
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
-msgstr ""
-"Phân phối <link=\"MILK\">Brackene</link> tới <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
+msgstr "Phân phối <link=\"MILK\">sữa Brackene</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
 "\n"
 "Việc tiếp cận vòi phun cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
@@ -33393,8 +33390,7 @@ msgid ""
 "\n"
 "Accessing the fountain significantly improves <link=\"CREATURES\">Critters</"
 "link>' moods."
-msgstr ""
-"Phân phối <link=\"MILK\">Brackene</link> hoặc <link=\"INK\">mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
+msgstr "Phân phối <link=\"MILK\">sữa Brackene</link> hoặc <link=\"INK\">mực Squid</link> cho <link=\"CREATURES\">sinh vật</link> thủy sinh.\n"
 "\n"
 "Việc tiếp cận vòi phun cải thiện đáng kể tâm trạng của <link=\"CREATURES\">sinh vật</link>."
 
