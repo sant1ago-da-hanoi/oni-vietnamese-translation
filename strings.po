@@ -14433,7 +14433,7 @@ msgstr "Chi tiết hoạt động"
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.DESC"
 msgid "Soak up some relaxing sun rays."
-msgstr "Đắm mình trong một số tia nắng thư giãn."
+msgstr "Thư giãn dưới những tia nắng ấm áp."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.EFFECT
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.EFFECT"
@@ -14442,38 +14442,38 @@ msgid ""
 "\n"
 "Increases Duplicant <link=\"MORALE\">Morale</link>."
 msgstr ""
-"Chỗ đệ tắm <link=\"LIGHT\">nắng mặt trời</link>.\n"
+"Đệ có thể thư giãn khi nằm dưới <link=\"LIGHT\">ánh nắng</link>.\n"
 "\n"
 "Tăng <link=\"MORALE\">tinh thần</link> cho đệ."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH"
 msgid "{attrib}: {amount} (Bright Light)"
-msgstr "{attrib}: {amount} (ánh sáng)"
+msgstr "{attrib}: {amount} (Ánh sáng mạnh)"
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_HIGH_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if this building is in at least {lux} "
 "light."
-msgstr "Đệ sẽ được {amount} {attrib} nếu công trình này ở trong {lux} mờ."
+msgstr "Đệ nhận {amount} {attrib} nếu công trình này có ít nhất {lux} ánh sáng."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW"
 msgid "{attrib}: {amount} (Dim Light)"
-msgstr "{attrib}: {amount} (ánh sáng mờ)"
+msgstr "{attrib}: {amount} (Ánh sáng yếu)"
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW_TOOLTIP
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.LIGHTEFFECT_LOW_TOOLTIP"
 msgid ""
 "Duplicants will gain {amount} {attrib} if this building is in light dimmer "
 "than {lux}."
-msgstr "Đệ sẽ được {amount} {attrib} nếu công trình này ở trong {lux}."
+msgstr "Đệ nhận {amount} {attrib} nếu công trình này có ánh sáng yếu hơn {lux}."
 
 #. STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.NAME
 msgctxt "STRINGS.BUILDINGS.PREFABS.BEACHCHAIR.NAME"
 msgid "<link=\"BEACHCHAIR\">Beach Chair</link>"
-msgstr "<link=\"BEACHCHAIR\">Ghế bãi biển</link>"
+msgstr "<link=\"BEACHCHAIR\">Ghế tắm nắng</link>"
 
 #. STRINGS.BUILDINGS.PREFABS.BED.DESC
 msgctxt "STRINGS.BUILDINGS.PREFABS.BED.DESC"
